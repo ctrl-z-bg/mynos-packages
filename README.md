@@ -45,6 +45,7 @@ How it works: the MyNOS Reference Manual, 9.8 and appendix H.9, and
 | [`calc`](docs/calc.md) | a calculator of exact numbers: integers without limit, fractions, factors | GPL-2.0-or-later |
 | [`manual`](docs/manual.md) | the MyNOS Reference Manual inside MyNOS: `man pkg`, `man Gui`, and a window to read it | GPL-2.0-or-later |
 | [`scheme`](docs/scheme.md) | Scheme (R5RS): OCS by Ville-Pertti Keinonen, changed for OCaml 5 | BSD-2-Clause |
+| [`nettools`](docs/nettools.md) | `ssh`, `scp` and `sshd` (SSH 2 and SFTP in OCaml, OpenSSH's peers: Ed25519 keys, ChaCha20-Poly1305), `ssh-keygen`; `nc`, `dig`, `sntp`, `whois`, `portscan` | GPL-2.0-or-later |
 
 **Windows, for the graphical session**
 
@@ -87,5 +88,5 @@ licence in 2025 ([historicalsource/zork1](https://github.com/historicalsource/zo
 [zork2](https://github.com/historicalsource/zork2),
 [zork3](https://github.com/historicalsource/zork3)), unchanged; the
 games' names are trademarks, which the licence does not cover.
-Three packages give MyNOS's agent a tool: `wiki` (`wikipedia`), `calc`
-(`calculate`) and `bench` (`benchmark`).
+Four packages give MyNOS's agent a tool: `wiki` (`wikipedia`), `calc`
+(`calculate`), `bench` (`benchmark`) and `nettools` (`dns_lookup`).
