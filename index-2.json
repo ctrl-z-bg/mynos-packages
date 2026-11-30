@@ -529,6 +529,68 @@
      "compression": "gzip"
     }
    }
+  },
+  {
+   "name": "msx",
+   "version": "2.4",
+   "description": "An MSX1 or an MSX2, in a window and as a service (emu/1: msx<pid>, msx2<pid>): cartridges (MegaROMs too), the TMS9918A or the V9938, the PSG and the Konami SCC, on the MSX2 a memory mapper and the clock; C-BIOS with it, a real BIOS if you have one; a game with it (msx westen); type msx or msx2 [cartridge.rom]",
+   "license": "MIT; C-BIOS: BSD; the game: Apache-2.0",
+   "kind": "native",
+   "mynos": "1.0.1+266-308db5c",
+   "depends": [],
+   "programs": [
+    "msx",
+    "msx2"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/msx-2.4-aarch64-c572002f2ee9.tar.gz",
+     "size": 1806292,
+     "blake2b-256": "c572002f2ee9e705be7ff2d0ca130d36e5027a63fe82909368bb0a4a2015d9a1",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "zxspectrum",
+   "version": "1.3",
+   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes loaded at once, snapshots, the beeper, on the 128K its banks and the AY; two games with it (zxspectrum glazx, zxspectrum snake); type zxspectrum [file.tap], or zx128",
+   "license": "MIT; the ROM: Amstrad; the games: MIT",
+   "kind": "native",
+   "mynos": "1.0.1+266-308db5c",
+   "depends": [],
+   "programs": [
+    "zxspectrum",
+    "zx128"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/zxspectrum-1.3-aarch64-cabb2521543b.tar.gz",
+     "size": 1750912,
+     "blake2b-256": "cabb2521543b0301a3eb57c75d783b3457323773ef262f60141013860cceaca2",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "camlboy",
+   "version": "1.4",
+   "description": "A Game Boy, in a window and as a service (emu/1: camlboy<pid>): CAMLBOY, the emulator in OCaml by linoscope; full speed under KVM or on a PC, a third of it in QEMU without KVM; a game with it (camlboy tobutobugirl)",
+   "license": "MIT; the game: MIT and CC-BY-4.0",
+   "kind": "native",
+   "mynos": "1.0.1+266-308db5c",
+   "depends": [],
+   "programs": [
+    "camlboy"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/camlboy-1.4-aarch64-772fed40080b.tar.gz",
+     "size": 1789706,
+     "blake2b-256": "772fed40080bc442d911c5525d827f6160df56c834b0f6a380337d4b5588cd56",
+     "compression": "gzip"
+    }
+   }
   }
  ]
 }
