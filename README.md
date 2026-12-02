@@ -20,15 +20,27 @@ index.json                    the packages: name, version, description,
 packages/NAME-VERSION-HASH.tar  one archive per package and build (HASH: the
                               start of its BLAKE2b-256; the previous index's
                               archives stay, for caches that still serve it)
+index-2.json                  the same packages, and the native ones (format 2:
+                              the newer pkg reads it first; the older ones
+                              read index.json, which they understand)
 docs/NAME.md                  a package's documentation
 ```
+
+The native packages' archives, one per processor, are not in the
+repository: they are the assets of its release
+[`native`](https://github.com/ctrl-z-bg/mynos-packages/releases/tag/native),
+which `index-2.json` names by URL.
 
 An archive holds `package.json`, the program as OCaml bytecode, its
 sources in `src/`, its licence and its documentation. `pkg` checks the
 archive's size and hash against the index, installs first the packages
 it needs, then installs the bytecode if this MyNOS can run it, or
 compiles the sources inside MyNOS if it cannot. A package of data (a
-story, a game) has no program: the package it needs plays it.
+story, a game) has no program: the package it needs plays it. A native
+package (a program compiled for a processor: a port in C or C++, or an
+OCaml package compiled natively) has an archive for each processor it
+is built for; `pkg` takes this machine's, and does
+not list a package that has none.
 
 The packages are described and built in the main repository
 (`packages/NAME/spec`, `tools/pkg-build.sh`); this one is its output.
@@ -45,12 +57,14 @@ How it works: the MyNOS Reference Manual, 9.8 and appendix H.9, and
 | [`calc`](docs/calc.md) | a calculator of exact numbers: integers without limit, fractions, factors | GPL-2.0-or-later |
 | [`manual`](docs/manual.md) | the MyNOS Reference Manual inside MyNOS: `man pkg`, `man Gui`, and a window to read it | GPL-2.0-or-later |
 | [`scheme`](docs/scheme.md) | Scheme (R5RS): OCS by Ville-Pertti Keinonen, changed for OCaml 5 | BSD-2-Clause |
+| [`zeta`](docs/zeta.md) | Zeta, a language for Z80 games (MSX1, MSX2, ZX Spectrum 48K and 128K, from one source): `zt build` makes a cartridge or a snapshot, `zt run` plays it, `zt test` runs its scenarios; `zasm`, a Z80 assembler | GPL-2.0-or-later; the runtime: MIT (msxdsl) |
 | [`nettools`](docs/nettools.md) | `ssh`, `scp` and `sshd` (SSH 2 and SFTP in OCaml, OpenSSH's peers: Ed25519 keys, ChaCha20-Poly1305), `ssh-keygen`; `nc`, `dig`, `sntp`, `whois`, `portscan` | GPL-2.0-or-later |
 
 **Windows, for the graphical session**
 
 | Package | What it is | Licence |
 |---|---|---|
+| [`basic`](docs/basic.md) | MyNOS BASIC, a home computer of 2026: `Ready.` and a screen editor, exact numbers, lists and dictionaries, graphics, sprites, the MSX's three voices, the language model and the network, a debugger that goes back, two machines playing together; its manual inside (`HELP`); `basic --full` on the whole screen | GPL-2.0-or-later |
 | [`wiki`](docs/wiki.md) | Wikipedia: search, read, follow the links (and `wiki TERM` in the terminal) | GPL-2.0-or-later |
 | [`feeds`](docs/feeds.md) | a reader of news feeds, RSS and Atom | GPL-2.0-or-later |
 | [`view`](docs/view.md) | an image viewer: PNG, BMP, PPM, PGM, PBM | GPL-2.0-or-later |
@@ -81,6 +95,14 @@ How it works: the MyNOS Reference Manual, 9.8 and appendix H.9, and
 | `zork1` | Zork I: The Great Underground Empire (Infocom, 1980); needs `zmachine` | MIT |
 | `zork2` | Zork II: The Wizard of Frobozz (Infocom, 1981); needs `zmachine` | MIT |
 | `zork3` | Zork III: The Dungeon Master (Infocom, 1982); needs `zmachine` | MIT |
+
+**Native, for one processor**
+
+| Package | What it is | Processors | Licence |
+|---|---|---|---|
+| `dosbox` | DOSBox 0.74-3, a PC with DOS in a window: games and programs of the eighties and nineties, the Sound Blaster heard; C: is `/disk/dos` | i386, x86-64, AArch64 | GPL-2.0-or-later |
+| `scummvm` | ScummVM 2026.4.0: the adventure games of LucasArts, Revolution, Sierra… with the game files you have (Beneath a Steel Sky, Flight of the Amazon Queen, Lure of the Temptress are free) | i386, x86-64, AArch64 | GPL-3.0-or-later |
+| `camlboy`, `msx`, `zxspectrum` | the emulators above, compiled for the processor (for the Raspberry Pis): on AArch64 they take the place of the bytecode, the same name and version | AArch64 | as above |
 
 Each archive carries its own licence, as its `package.json` names it.
 The Zork story files are those Microsoft published under the MIT
