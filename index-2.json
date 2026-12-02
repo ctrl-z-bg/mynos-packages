@@ -16,6 +16,20 @@
    ]
   },
   {
+   "name": "basic",
+   "version": "1.0",
+   "description": "MyNOS BASIC: a home computer of 2026 in a window, Ready. and a screen editor, exact numbers, lists and dictionaries, graphics and sound",
+   "license": "GPL-2.0-or-later",
+   "archive": "packages/basic-1.0-447a4e137bd9.tar",
+   "size": 1372160,
+   "blake2b-256": "447a4e137bd984acf5004e3a7b22b11eba0e3fe734726f251ee6949e34164ecc",
+   "mynos": "1.0.1+539-basic-6c4ab9d",
+   "depends": [],
+   "programs": [
+    "basic"
+   ]
+  },
+  {
    "name": "bench",
    "version": "1.1",
    "description": "How fast this MyNOS is: the processor (OCaml), the system (system calls, IPC, threads, programs, files), the network and, in a window, the drawing; each measure in its unit and as a score (1000: the reference PC under KVM); runs kept and compared; type bench, or bench -t in the terminal",
