@@ -20,10 +20,10 @@
    "version": "1.0",
    "description": "MyNOS BASIC: a home computer of 2026 in a window, Ready. and a screen editor, exact numbers, lists and dictionaries, graphics and sound",
    "license": "GPL-2.0-or-later",
-   "archive": "packages/basic-1.0-447a4e137bd9.tar",
+   "archive": "packages/basic-1.0-f5f14127f2b8.tar",
    "size": 1372160,
-   "blake2b-256": "447a4e137bd984acf5004e3a7b22b11eba0e3fe734726f251ee6949e34164ecc",
-   "mynos": "1.0.1+539-basic-6c4ab9d",
+   "blake2b-256": "f5f14127f2b845c8a440238088a60daec7d3fb13be3c1e538a4bdb45ddf6b381",
+   "mynos": "1.0.1+546-aarch64-17fe9df",
    "depends": [],
    "programs": [
     "basic"
