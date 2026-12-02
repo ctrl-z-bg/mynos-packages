@@ -283,10 +283,10 @@
    "version": "1.6",
    "description": "MyNOS Studio: an editor for OCaml in MyNOS, a service itself (ide/1) that its agent uses; build and run inside MyNOS, completion from the running services, run under the event recorder, services of your own",
    "license": "GPL-2.0-or-later",
-   "archive": "packages/studio-1.6-fc72d23205b0.tar",
-   "size": 686080,
-   "blake2b-256": "fc72d23205b08a456829c3e900a4ab2a6311c636e6b9e5d28c25c916dcc11953",
-   "mynos": "1.0.1+535-aarch64-b7e0e6b",
+   "archive": "packages/studio-1.6-e290b7d08005.tar",
+   "size": 696320,
+   "blake2b-256": "e290b7d08005f118a59eb036ad2be27d7a9d11d6ff323c4ef36618c03b8e40ee",
+   "mynos": "1.0.1+574-aarch64-10ede38",
    "depends": [],
    "programs": [
     "studio"
