@@ -17,13 +17,13 @@
   },
   {
    "name": "basic",
-   "version": "1.0",
+   "version": "1.1",
    "description": "MyNOS BASIC: a home computer of 2026 in a window, Ready. and a screen editor, exact numbers, lists and dictionaries, graphics and sound",
    "license": "MIT; the manual and the decision: CC-BY-4.0",
-   "archive": "packages/basic-1.0-cf6f9a11a204.tar",
-   "size": 1382400,
-   "blake2b-256": "cf6f9a11a20414119991963379d0825d305771d526602e4ed42ea95bf2aca367",
-   "mynos": "1.0.1+539-basic-6c4ab9d",
+   "archive": "packages/basic-1.1-eee0dd0a412c.tar",
+   "size": 1433600,
+   "blake2b-256": "eee0dd0a412cc0a67f5b2b0efb1fc93700f107cbddc08546b8f3c16d9278cdb5",
+   "mynos": "1.0.1+625-basic-78d96f5",
    "depends": [],
    "programs": [
     "basic"
