@@ -322,13 +322,13 @@
   },
   {
    "name": "utils",
-   "version": "1.2",
-   "description": "Commands for text and files: grep, wc, head, tail, sort, uniq, find, du, df, hexdump, tree, clip; top, the processes at work",
+   "version": "1.3",
+   "description": "Commands for text and files: grep, wc, head, tail, sort, uniq, find, du, df, hexdump, tree, clip; top and htop, the processes at work",
    "license": "MIT",
-   "archive": "packages/utils-1.2-41e49ec5631f.tar",
-   "size": 450560,
-   "blake2b-256": "41e49ec5631f6269b2c34c74e6d4d0b9aa6aec1e8946e04bee3eb8e0b61f99be",
-   "mynos": "1.0.1+597-license-c6a634e",
+   "archive": "packages/utils-1.3-2961b82f3c77.tar",
+   "size": 501760,
+   "blake2b-256": "2961b82f3c7777726e8768bf6d10da3f8da20a340bb11339510075710a5d94af",
+   "mynos": "1.0.1+610-4ea9567",
    "depends": [],
    "programs": [
     "grep",
@@ -343,7 +343,8 @@
     "hexdump",
     "tree",
     "clip",
-    "top"
+    "top",
+    "htop"
    ]
   },
   {
