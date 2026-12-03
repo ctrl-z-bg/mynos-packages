@@ -72,7 +72,6 @@ How it works: the MyNOS Reference Manual, 9.8 and appendix H.9, and
 | [`life`](docs/life.md) | Conway's Game of Life, with famous patterns and RLE files | GPL-2.0-or-later |
 | `windtree` | a tree in the wind, written by MyNOS's agent inside MyNOS (the manual's 20.6) | GPL-2.0-or-later |
 | [`studio`](docs/studio/) | MyNOS Studio: an IDE for OCaml inside MyNOS; build and run, completion from the running services, Watch under the event recorder, services of your own, an agent that edits through Studio's own protocol | GPL-2.0-or-later |
-| [`browser`](docs/browser.md) | a simple web browser: text, links, pictures (PNG, JPEG), forms, cookies, tables, CSS style sheets; http and https, no JavaScript; `browser --dump URL` | GPL-2.0-or-later |
 | [`sysmonitor`](docs/sysmonitor.md) | the system at work: CPU and memory with their graphs, the disks, the processes (CPU, memory, threads, page faults), ending one; needs a MyNOS of 2026-11-23 or later | GPL-2.0-or-later |
 | [`bench`](docs/bench/) | how fast this MyNOS is: the processor, system calls, IPC, threads, files, the network, the drawing; a score (1000: MyNOS under KVM on the PC it is developed on), runs compared; `bench -t` in the terminal, and a tool for the agent | GPL-2.0-or-later |
 
