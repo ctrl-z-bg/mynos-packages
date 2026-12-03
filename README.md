@@ -68,6 +68,7 @@ How it works: the MyNOS Reference Manual, 9.8 and appendix H.9, and
 | [`wiki`](docs/wiki.md) | Wikipedia: search, read, follow the links (and `wiki TERM` in the terminal) | MIT |
 | [`feeds`](docs/feeds.md) | a reader of news feeds, RSS and Atom | MIT |
 | [`view`](docs/view.md) | an image viewer: PNG, BMP, PPM, PGM, PBM | MIT |
+| [`orpheus`](docs/orpheus.md) | Orpheus, the media player: music (MP3, Ogg, Opus, FLAC, AAC, WAV) and video (WebM, MP4: VP8, VP9, AV1, H.264) in a window, files of any length, a folder's list; needs a MyNOS of 2026-12-03 or later (its media service) | MIT |
 | [`paint`](docs/paint.md) | drawing with the mouse, saved as PNG | MIT |
 | [`life`](docs/life.md) | Conway's Game of Life, with famous patterns and RLE files | MIT |
 | `windtree` | a tree in the wind, written by MyNOS's agent inside MyNOS (the manual's 20.6) | MIT |

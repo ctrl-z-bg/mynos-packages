@@ -209,6 +209,20 @@
    ]
   },
   {
+   "name": "orpheus",
+   "version": "0.1",
+   "description": "Orpheus, the media player: music (MP3, Ogg, Opus, FLAC, AAC, WAV) and video (WebM, MP4: VP8, VP9, AV1, H.264) in a window; play, pause, stop, volume, a folder of files",
+   "license": "MIT",
+   "archive": "packages/orpheus-0.1-236ec0c18eeb.tar",
+   "size": 501760,
+   "blake2b-256": "236ec0c18eeb0ff49291699002c96b0d614c6c63acb3930fed2fe53f6d5eaffc",
+   "mynos": "1.0.1+657-jsd-jit-aad00447",
+   "depends": [],
+   "programs": [
+    "orpheus"
+   ]
+  },
+  {
    "name": "paint",
    "version": "1.1",
    "description": "Drawing with the mouse, in a window: pencil, brush, shapes, fill; pictures saved as PNG, opened from PNG, BMP, PPM",
