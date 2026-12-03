@@ -53,41 +53,41 @@ How it works: the MyNOS Reference Manual, 9.8 and appendix H.9, and
 
 | Package | What it is | Licence |
 |---|---|---|
-| [`utils`](docs/utils.md) | `grep`, `wc`, `head`, `tail`, `sort`, `uniq`, `find`, `du`, `df`, `hexdump`, `tree`, `clip`, `top` | GPL-2.0-or-later |
-| [`calc`](docs/calc.md) | a calculator of exact numbers: integers without limit, fractions, factors | GPL-2.0-or-later |
-| [`manual`](docs/manual.md) | the MyNOS Reference Manual inside MyNOS: `man pkg`, `man Gui`, and a window to read it | GPL-2.0-or-later |
+| [`utils`](docs/utils.md) | `grep`, `wc`, `head`, `tail`, `sort`, `uniq`, `find`, `du`, `df`, `hexdump`, `tree`, `clip`, `top` | MIT |
+| [`calc`](docs/calc.md) | a calculator of exact numbers: integers without limit, fractions, factors | MIT |
+| [`manual`](docs/manual.md) | the MyNOS Reference Manual inside MyNOS: `man pkg`, `man Gui`, and a window to read it | CC BY 4.0; `man`: MIT |
 | [`scheme`](docs/scheme.md) | Scheme (R5RS): OCS by Ville-Pertti Keinonen, changed for OCaml 5 | BSD-2-Clause |
-| [`zeta`](docs/zeta.md) | Zeta, a language for Z80 games (MSX1, MSX2, ZX Spectrum 48K and 128K, from one source): `zt build` makes a cartridge or a snapshot, `zt run` plays it, `zt test` runs its scenarios; `zasm`, a Z80 assembler | GPL-2.0-or-later; the runtime: MIT (msxdsl) |
-| [`nettools`](docs/nettools.md) | `ssh`, `scp` and `sshd` (SSH 2 and SFTP in OCaml, OpenSSH's peers: Ed25519 keys, ChaCha20-Poly1305), `ssh-keygen`; `nc`, `dig`, `sntp`, `whois`, `portscan` | GPL-2.0-or-later |
+| [`zeta`](docs/zeta.md) | Zeta, a language for Z80 games (MSX1, MSX2, ZX Spectrum 48K and 128K, from one source): `zt build` makes a cartridge or a snapshot, `zt run` plays it, `zt test` runs its scenarios; `zasm`, a Z80 assembler | MIT; the runtime: MIT (msxdsl) |
+| [`nettools`](docs/nettools.md) | `ssh`, `scp` and `sshd` (SSH 2 and SFTP in OCaml, OpenSSH's peers: Ed25519 keys, ChaCha20-Poly1305), `ssh-keygen`; `nc`, `dig`, `sntp`, `whois`, `portscan` | MIT |
 
 **Windows, for the graphical session**
 
 | Package | What it is | Licence |
 |---|---|---|
-| [`basic`](docs/basic.md) | MyNOS BASIC, a home computer of 2026: `Ready.` and a screen editor, exact numbers, lists and dictionaries, graphics, sprites, the MSX's three voices, the language model and the network, a debugger that goes back, two machines playing together; its manual inside (`HELP`); `basic --full` on the whole screen | GPL-2.0-or-later |
-| [`wiki`](docs/wiki.md) | Wikipedia: search, read, follow the links (and `wiki TERM` in the terminal) | GPL-2.0-or-later |
-| [`feeds`](docs/feeds.md) | a reader of news feeds, RSS and Atom | GPL-2.0-or-later |
-| [`view`](docs/view.md) | an image viewer: PNG, BMP, PPM, PGM, PBM | GPL-2.0-or-later |
-| [`paint`](docs/paint.md) | drawing with the mouse, saved as PNG | GPL-2.0-or-later |
-| [`life`](docs/life.md) | Conway's Game of Life, with famous patterns and RLE files | GPL-2.0-or-later |
-| `windtree` | a tree in the wind, written by MyNOS's agent inside MyNOS (the manual's 20.6) | GPL-2.0-or-later |
-| [`studio`](docs/studio/) | MyNOS Studio: an IDE for OCaml inside MyNOS; build and run, completion from the running services, Watch under the event recorder, services of your own, an agent that edits through Studio's own protocol | GPL-2.0-or-later |
-| [`sysmonitor`](docs/sysmonitor.md) | the system at work: CPU and memory with their graphs, the disks, the processes (CPU, memory, threads, page faults), ending one; needs a MyNOS of 2026-11-23 or later | GPL-2.0-or-later |
-| [`bench`](docs/bench/) | how fast this MyNOS is: the processor, system calls, IPC, threads, files, the network, the drawing; a score (1000: MyNOS under KVM on the PC it is developed on), runs compared; `bench -t` in the terminal, and a tool for the agent | GPL-2.0-or-later |
+| [`basic`](docs/basic.md) | MyNOS BASIC, a home computer of 2026: `Ready.` and a screen editor, exact numbers, lists and dictionaries, graphics, sprites, the MSX's three voices, the language model and the network, a debugger that goes back, two machines playing together; its manual inside (`HELP`); `basic --full` on the whole screen | MIT |
+| [`wiki`](docs/wiki.md) | Wikipedia: search, read, follow the links (and `wiki TERM` in the terminal) | MIT |
+| [`feeds`](docs/feeds.md) | a reader of news feeds, RSS and Atom | MIT |
+| [`view`](docs/view.md) | an image viewer: PNG, BMP, PPM, PGM, PBM | MIT |
+| [`paint`](docs/paint.md) | drawing with the mouse, saved as PNG | MIT |
+| [`life`](docs/life.md) | Conway's Game of Life, with famous patterns and RLE files | MIT |
+| `windtree` | a tree in the wind, written by MyNOS's agent inside MyNOS (the manual's 20.6) | MIT |
+| [`studio`](docs/studio/) | MyNOS Studio: an IDE for OCaml inside MyNOS; build and run, completion from the running services, Watch under the event recorder, services of your own, an agent that edits through Studio's own protocol | MIT |
+| [`sysmonitor`](docs/sysmonitor.md) | the system at work: CPU and memory with their graphs, the disks, the processes (CPU, memory, threads, page faults), ending one; needs a MyNOS of 2026-11-23 or later | MIT |
+| [`bench`](docs/bench/) | how fast this MyNOS is: the processor, system calls, IPC, threads, files, the network, the drawing; a score (1000: MyNOS under KVM on the PC it is developed on), runs compared; `bench -t` in the terminal, and a tool for the agent | MIT |
 
 **Games**
 
 | Package | What it is | Licence |
 |---|---|---|
-| [`mines`](docs/mines.md) | mines, at three levels | GPL-2.0-or-later |
-| [`blocks`](docs/blocks.md) | falling blocks | GPL-2.0-or-later |
-| [`snake`](docs/snake.md) | the snake that grows | GPL-2.0-or-later |
-| [`sudoku`](docs/sudoku.md) | sudoku, made on the spot, with hints | GPL-2.0-or-later |
-| [`solitaire`](docs/solitaire.md) | Klondike patience | GPL-2.0-or-later |
+| [`mines`](docs/mines.md) | mines, at three levels | MIT |
+| [`blocks`](docs/blocks.md) | falling blocks | MIT |
+| [`snake`](docs/snake.md) | the snake that grows | MIT |
+| [`sudoku`](docs/sudoku.md) | sudoku, made on the spot, with hints | MIT |
+| [`solitaire`](docs/solitaire.md) | Klondike patience | MIT |
 | [`gavml`](docs/gavml.md) | GavML: GAV, GPL Arcade Volleyball ([gav](https://github.com/ctrl-z-bg/gav), 2002-), ported to OCaml for MyNOS: 1 or 2 players a side, keyboard, computer or network (with GAV too) | GPL-2.0-or-later |
 | `2048` | 2048, by Philip Xu ([2048-ml](https://github.com/pyx/2048-ml), 2014), unchanged | BSD-3-Clause |
-| [`minotaur`](docs/minotaur.md) | a text adventure inside MyNOS: you are a message, the Minotaur keeps the ports | GPL-2.0-or-later |
-| [`zmachine`](docs/zmachine.md) | a Z-machine interpreter: Infocom's and Inform's interactive fiction | GPL-2.0-or-later |
+| [`minotaur`](docs/minotaur.md) | a text adventure inside MyNOS: you are a message, the Minotaur keeps the ports | MIT |
+| [`zmachine`](docs/zmachine.md) | a Z-machine interpreter: Infocom's and Inform's interactive fiction | MIT |
 | [`camlboy`](docs/camlboy.md) | a Game Boy: CAMLBOY, by linoscope, in a window of MyNOS's; with Tobu Tobu Girl (Tangram Games, 2017): `camlboy tobutobugirl` | MIT; the game: MIT and CC BY 4.0 |
 | [`zxspectrum`](docs/zxspectrum.md) | a ZX Spectrum 48K, MyNOS's own; with two games: `zxspectrum glazx`, `zxspectrum snake` | MIT; the ROM: Amstrad; the games: MIT |
 | [`msx`](docs/msx.md) | an MSX1 and an MSX2 (`msx2`), MyNOS's own, with C-BIOS, and the sound of Konami's SCC cartridges; with Westen House (Santiago Ontañón, 2021): `msx westen` | MIT; C-BIOS: BSD; the game: Apache-2.0 |
@@ -103,7 +103,12 @@ How it works: the MyNOS Reference Manual, 9.8 and appendix H.9, and
 | `scummvm` | ScummVM 2026.4.0: the adventure games of LucasArts, Revolution, Sierra… with the game files you have (Beneath a Steel Sky, Flight of the Amazon Queen, Lure of the Temptress are free) | i386, x86-64, AArch64 | GPL-3.0-or-later |
 | `camlboy`, `msx`, `zxspectrum` | the emulators above, compiled for the processor (for the Raspberry Pis): on AArch64 they take the place of the bytecode, the same name and version | AArch64 | as above |
 
-Each archive carries its own licence, as its `package.json` names it.
+Each archive carries its own licence, as its `package.json` names it,
+and its text as `LICENSE`. Since December 2026 MyNOS's own packages are
+MIT, so programs built from them may have any licence; the libraries
+every program contains are LGPL 2.1 with OCaml's static linking
+exception; a package made from code of others keeps that code's
+licence (MyNOS's `COPYING`). Archives published before were GPL-2.0-or-later.
 The Zork story files are those Microsoft published under the MIT
 licence in 2025 ([historicalsource/zork1](https://github.com/historicalsource/zork1),
 [zork2](https://github.com/historicalsource/zork2),
