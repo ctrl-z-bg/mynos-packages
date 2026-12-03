@@ -14,6 +14,7 @@ games about a third of the length (bd epic mynos-3rsx).
 | The language | [doc/SPEC.md](doc/SPEC.md) | v0.4: the design; checked form by form against zt (0.5): **Not yet**, **zt today:**, **Built so far:** where zt differs |
 | The library | [doc/LIBRARY.md](doc/LIBRARY.md) | the same marks, form by form |
 | A short guide | [doc/GUIDE.md](doc/GUIDE.md) | for an agent, or a programmer in a hurry |
+| Ideas | [doc/IDEAS.md](doc/IDEAS.md) | forms taken out of SPEC and LIBRARY: no game needed them (0.6) |
 | The Z80 assembler | `asm/` (`zasm`) | done |
 | The compiler, MSX1 | `src/` (`zt`) | Part A, sprites, actors, the default input |
 | The engine, MSX1 | `src/lib.ml`, `src/mml.ml`, `src/pic.ml`, `src/tiled.ml` | scenes, worlds of rooms (text, Tiled), the platformer, scripts, rules, HUD, songs and effects, PNG (mynos-3rsx.4) |
@@ -94,7 +95,7 @@ so they need msx 2.3 or later.
 ## zt
 
 ```
-zt build GAME.zt [-o OUT.rom] [--asm OUT.asm] [--sym OUT.sym] [--report]
+zt build GAME.zt [-o OUT.rom] [--asm OUT.asm] [--sym OUT.sym] [--report] [--debug] [--tap]
 zt asm SOURCE [--raw=OUT] [--sym=SYM]          (also: zasm)
 ```
 
@@ -170,3 +171,8 @@ Its tests, `tests/zeta/run.sh`, in the dev container:
   sjasmplus are), the 42 programs of msxdsl's examples: the same bytes and
   symbols as sjasmplus, every one. The largest, 15,000 lines, assembles
   in 0.4 s in bytecode.
+
+License: MIT (the text is LICENSE), the runtime's part from msxdsl MIT
+too (`runtime/LICENSE.msxdsl`), the examples MIT (`examples/LICENSE`).
+The documentation (`doc/`) is CC BY 4.0, as MyNOS's (`doc/LICENSE`),
+its examples of code also MIT.
