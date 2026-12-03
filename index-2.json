@@ -390,13 +390,13 @@
   },
   {
    "name": "zeta",
-   "version": "0.4",
-   "description": "Zeta, a language for Z80 games (MSX1, MSX2, ZX Spectrum 48K and 128K, from one source), and its compiler: zt build game.zt makes a cartridge or a snapshot; zt run plays it (msx, zxspectrum, zx128), zt test runs its scenarios on each machine, zt profile times it; The Rooms, Castle of Shadows and MSX Robotron (on all four machines) among the examples; zasm, a Z80 assembler",
+   "version": "0.5",
+   "description": "Zeta, a language for Z80 games (MSX1, MSX2, ZX Spectrum 48K and 128K, from one source), and its compiler: zt build game.zt makes a cartridge or a snapshot; zt run plays it (msx, zxspectrum, zx128), zt test runs its scenarios on each machine, zt profile times it; MegaROMs with bank auto, the audio bank, the MSX2 bitmap worlds and hardware scrollers; The Rooms, Castle of Shadows, MSX Robotron and Boot to Shell (a commented example for learners, on all four machines) among the examples; SPEC and LIBRARY say form by form what is built; zasm, a Z80 assembler",
    "license": "GPL-2.0-or-later; the runtime: MIT (msxdsl)",
-   "archive": "packages/zeta-0.4-e72a03bdd7ce.tar",
-   "size": 2048000,
-   "blake2b-256": "e72a03bdd7ceeec3f694c48a28097271ce8572e86c7700ca2802480b2718bd00",
-   "mynos": "1.0.1+259-8efb1b9",
+   "archive": "packages/zeta-0.5-be82cd19f80b.tar",
+   "size": 2734080,
+   "blake2b-256": "be82cd19f80b0261a195153d5aefee5590422c98fc3dbeb66f3200d2ef635510",
+   "mynos": "1.0.1+588-d482d14",
    "depends": [
     "msx"
    ],
