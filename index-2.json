@@ -213,9 +213,9 @@
    "version": "0.3",
    "description": "Orpheus, the media player: music (MP3, Ogg, Opus, FLAC, AAC, WAV) and video (WebM, MP4: VP8, VP9, AV1, H.264) in a window, files of any length; title, artist and album; a folder or an M3U playlist, the next one at the end",
    "license": "MIT",
-   "archive": "packages/orpheus-0.3-ffb7ad462fc9.tar",
-   "size": 9134080,
-   "blake2b-256": "ffb7ad462fc9db1f21d5457684d4d30383600dbe52c486edf6e8cd12424017ae",
+   "archive": "packages/orpheus-0.3-b9ffffcfd817.tar",
+   "size": 10956800,
+   "blake2b-256": "b9ffffcfd81777f36ae469e128f4f00817772af925c9a5bf4d1ea8bafed4332b",
    "mynos": "1.0.1+661-jsd-jit-264bbfed",
    "depends": [],
    "programs": [
