@@ -1,5 +1,6 @@
 {
  "format": 2,
+ "categories": [],
  "packages": [
   {
    "name": "2048",
@@ -20,10 +21,11 @@
    "version": "0.1",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
-   "archive": "packages/ariadne-0.1-8738aff88cf1.tar",
-   "size": 7751680,
-   "blake2b-256": "8738aff88cf13110373d4049c1253b9d8a844eb5aeae908e621bba7d694d2d40",
-   "mynos": "1.0.1+788-domcalls-b12709a5",
+   "archive": "packages/ariadne-0.1-cab6e611523f.tar",
+   "size": 7823360,
+   "blake2b-256": "cab6e611523f1a3b824354acea7ec08433f1a02c9d132e701fea63aadd2fdcc9",
+   "mynos": "1.0.1+826-domcalls-db6ce681",
+   "category": "internet",
    "depends": [],
    "programs": [
     "ariadne"
@@ -532,7 +534,8 @@
      "blake2b-256": "91ec8ebecdba7ddad52a24e5859db6d3837ce008ae028ed9d29e9ba0a19fcec0",
      "compression": "gzip"
     }
-   }
+   },
+   "category": "emulators"
   },
   {
    "name": "scummvm",
@@ -564,7 +567,8 @@
      "blake2b-256": "373af83c025d6c1664f6278b4ee38c8ccba32769035bb7cec15520e1945422ad",
      "compression": "gzip"
     }
-   }
+   },
+   "category": "emulators"
   },
   {
    "name": "msx",
@@ -624,6 +628,33 @@
      "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/camlboy-1.4-aarch64-772fed40080b.tar.gz",
      "size": 1789706,
      "blake2b-256": "772fed40080bc442d911c5525d827f6160df56c834b0f6a380337d4b5588cd56",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "ariadne",
+   "version": "0.1",
+   "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
+   "license": "MIT",
+   "kind": "native",
+   "mynos": "1.0.1+826-domcalls-db6ce681",
+   "category": "internet",
+   "depends": [],
+   "programs": [
+    "ariadne"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.1-x86_64-62693ad6ed02.tar.gz",
+     "size": 4579354,
+     "blake2b-256": "62693ad6ed0297b72f9adcd0d59d38dd3060c4273c88cef4a2f582a76b772398",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.1-aarch64-dad141cbbda3.tar.gz",
+     "size": 4873534,
+     "blake2b-256": "dad141cbbda3bc7b485c5a9681799c707a948e61886cba9fbd66c3e120824a36",
      "compression": "gzip"
     }
    }
