@@ -18,13 +18,13 @@
   },
   {
    "name": "ariadne",
-   "version": "0.3",
+   "version": "0.4",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
-   "archive": "packages/ariadne-0.3-93ed03ba4075.tar",
-   "size": 8120320,
-   "blake2b-256": "93ed03ba4075d24cec9ea677e619619460634d3e93d7ecceb62c0a7d8c0b6fb6",
-   "mynos": "1.0.1+978-media-5affa077",
+   "archive": "packages/ariadne-0.4-0694f32f26c4.tar",
+   "size": 8181760,
+   "blake2b-256": "0694f32f26c4f7afe36cf7470350bfbf5423ec33649590cad816588b2b1ec1f7",
+   "mynos": "1.0.1+1018-media-f0de406a",
    "category": "internet",
    "depends": [],
    "programs": [
@@ -635,11 +635,11 @@
   },
   {
    "name": "ariadne",
-   "version": "0.3",
+   "version": "0.4",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
    "kind": "native",
-   "mynos": "1.0.1+978-media-5affa077",
+   "mynos": "1.0.1+1018-media-f0de406a",
    "category": "internet",
    "depends": [],
    "programs": [
@@ -647,15 +647,15 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.3-x86_64-62c1b5086936.tar.gz",
-     "size": 4725883,
-     "blake2b-256": "62c1b5086936b336cd7bdeb631ed03c70f401a740bee5d908c87d086796e0c1d",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.4-x86_64-205c46bf70f0.tar.gz",
+     "size": 4753851,
+     "blake2b-256": "205c46bf70f02a003d7c204c0205224116efe89e1f48aea55c3bed900a27e127",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.3-aarch64-65bbab59a05a.tar.gz",
-     "size": 5002675,
-     "blake2b-256": "65bbab59a05a31cb77fe02cb6b912c5805bc462ebcb0cf0069916e3e1b4e0ec7",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.4-aarch64-23e111f63bf0.tar.gz",
+     "size": 5033247,
+     "blake2b-256": "23e111f63bf0ab3940675327a44abfd27731414f2c05bb706b397d07c729f95a",
      "compression": "gzip"
     }
    }
