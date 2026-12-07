@@ -21,10 +21,10 @@
    "version": "0.2",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
-   "archive": "packages/ariadne-0.2-e08e5136ea34.tar",
+   "archive": "packages/ariadne-0.2-3b114d5832be.tar",
    "size": 8089600,
-   "blake2b-256": "e08e5136ea344127ce6c39f5683309ba1d9a0a27d88e5e193cdab62574ebcacd",
-   "mynos": "1.0.1+942-browser-f22933f7",
+   "blake2b-256": "3b114d5832be82a83c3d3c93f52c6d338cec67fd369f79a53ea6e2ff7d7db18d",
+   "mynos": "1.0.1+943-browser-abc5cd44",
    "category": "internet",
    "depends": [],
    "programs": [
@@ -638,7 +638,7 @@
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
    "kind": "native",
-   "mynos": "1.0.1+942-browser-f22933f7",
+   "mynos": "1.0.1+943-browser-abc5cd44",
    "category": "internet",
    "depends": [],
    "programs": [
@@ -646,15 +646,15 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.2-x86_64-573a5c5c18db.tar.gz",
-     "size": 4709598,
-     "blake2b-256": "573a5c5c18db22eab194b549f5275474441a1f6c949e79c67ef05f04d3566356",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.2-x86_64-f1440ac51ff7.tar.gz",
+     "size": 4708947,
+     "blake2b-256": "f1440ac51ff7b75408f5ec522a2392a7a409402bdfef18accd7ec6794b987ff6",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.2-aarch64-4d9e4f8c4aea.tar.gz",
-     "size": 4986113,
-     "blake2b-256": "4d9e4f8c4aead5f4e0686b5d7f35193de9353a53045b5412ab07743c52aeb470",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.2-aarch64-5833df55579e.tar.gz",
+     "size": 4985983,
+     "blake2b-256": "5833df55579ec59f53e9ce84190526f64057d29d9b543067fdb8305766db5f51",
      "compression": "gzip"
     }
    }
