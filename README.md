@@ -20,15 +20,22 @@ index.json                    the packages: name, version, description,
 packages/NAME-VERSION-HASH.tar  one archive per package and build (HASH: the
                               start of its BLAKE2b-256; the previous index's
                               archives stay, for caches that still serve it)
-index-1.0.json                the same packages, and the native ones for MyNOS
-                              1.0.2 (format 2; 1.0.1 and older read index.json)
+index-2.0.json                the same packages, and the native ones for MyNOS
+                              2.0 (format 2)
+index-1.0.json                the same, with the native ones for the MyNOS
+                              built after 1.0.1 and before 2.0 (1.0.1 and
+                              older read index.json)
 docs/NAME.md                  a package's documentation
 ```
 
 The native packages' archives, one per processor, are not in the
-repository: they are the assets of its release
+repository: they are the assets of its releases
+[`native-2.0`](https://github.com/ctrl-z-bg/mynos-packages/releases/tag/native-2.0)
+(MyNOS 2.0) and
 [`native`](https://github.com/ctrl-z-bg/mynos-packages/releases/tag/native)
-(MyNOS 1.0.x), which that list names by URL.
+(before 2.0), which those lists name by URL. A native program runs only on
+the MyNOS it was built for; after an upgrade to 2.0, `pkg upgrade` replaces
+the installed ones.
 
 An archive holds `package.json`, the program as OCaml bytecode, its
 sources in `src/`, its licence and its documentation. `pkg` checks the

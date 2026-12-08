@@ -22,10 +22,10 @@
    "version": "0.5",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
-   "archive": "packages/ariadne-0.5-71e987051590.tar",
-   "size": 8253440,
-   "blake2b-256": "71e98705159075e6605d3c811f43aa9fb198dd6392909aad7a1daa4ebea1f297",
-   "mynos": "1.1.0+6-switch-110-c4f309cc",
+   "archive": "packages/ariadne-0.5-ecff08f885b6.tar",
+   "size": 8243200,
+   "blake2b-256": "ecff08f885b6e6f5791f2dfdadad4a907e4c39f3183d91a54ad17f10bb34bc6f",
+   "mynos": "2.0.0",
    "category": "internet",
    "depends": [],
    "programs": [
@@ -154,10 +154,10 @@
    "version": "1.5",
    "description": "The MyNOS Reference Manual, inside MyNOS: man pkg, man Gui (the entries of chapters 13 and 24), man -k WORD, and a window to read it all",
    "license": "CC-BY-4.0; man: MIT",
-   "archive": "packages/manual-1.5-52fd629f45c5.tar",
-   "size": 1249280,
-   "blake2b-256": "52fd629f45c5a1568e70ec3ee2e3faffc61a6c67e859bf1b41892929282c906c",
-   "mynos": "1.1.0+6-switch-110-c4f309cc",
+   "archive": "packages/manual-1.5-5aeb3a341cab.tar",
+   "size": 1239040,
+   "blake2b-256": "5aeb3a341cab22580d96eac07fd764609ca8543b9e36f694710ce6b07830cf45",
+   "mynos": "2.0.0",
    "category": "documentation",
    "depends": [],
    "programs": [
@@ -197,10 +197,10 @@
    "version": "2.5",
    "description": "An MSX1 or an MSX2, in a window and as a service (emu/1: msx<pid>, msx2<pid>): cartridges (MegaROMs too), the TMS9918A or the V9938, the PSG and the Konami SCC, on the MSX2 a memory mapper and the clock; C-BIOS with it, a real BIOS if you have one; a game with it (msx westen); type msx or msx2 [cartridge.rom]",
    "license": "MIT; C-BIOS: BSD; the game: Apache-2.0",
-   "archive": "packages/msx-2.5-93e7977bbbb4.tar",
+   "archive": "packages/msx-2.5-001a5daa759b.tar",
    "size": 1044480,
-   "blake2b-256": "93e7977bbbb4f69609137172f410e2d8b2d03b216c738fedb91c29f1f0914a7a",
-   "mynos": "1.1.0+6-switch-110-c4f309cc",
+   "blake2b-256": "001a5daa759ba62809cff9d3fd5e9a82f8d0b6cf54d6ce63d278d1af96341951",
+   "mynos": "2.0.0",
    "category": "emulators",
    "depends": [],
    "programs": [
@@ -213,10 +213,10 @@
    "version": "1.10",
    "description": "Network commands: ssh, scp and sshd (SSH 2 and SFTP, compatible with OpenSSH: Ed25519 keys, ChaCha20-Poly1305; sshd forwards local ports, ssh -L), ssh-keygen; ipcd and ipc: the services of another MyNOS, over SSH; nc, dig, sntp, whois, portscan",
    "license": "MIT",
-   "archive": "packages/nettools-1.10-a74f4fca265c.tar",
+   "archive": "packages/nettools-1.10-f4e3ecd3a7dc.tar",
    "size": 890880,
-   "blake2b-256": "a74f4fca265ccf546a0648b502515ff36ed4d5800001e13aaa9d0941599d1bf1",
-   "mynos": "1.1.0+6-switch-110-c4f309cc",
+   "blake2b-256": "f4e3ecd3a7dc9906d0f351226510aaf859cf0e8b52f4cd0fc2f6cc9195053cbf",
+   "mynos": "2.0.0",
    "category": "internet",
    "depends": [],
    "programs": [
@@ -419,10 +419,10 @@
    "version": "0.7",
    "description": "Zeta, a language for Z80 games (MSX1, MSX2, ZX Spectrum 48K and 128K, from one source), and its compiler: zt build game.zt makes a cartridge or a snapshot; zt run plays it (msx, zxspectrum, zx128), zt test runs its scenarios on each machine, zt profile times it; MegaROMs with bank auto, the audio bank, the MSX2 bitmap worlds and hardware scrollers; The Rooms, Castle of Shadows, MSX Robotron, Starvein (an MSX1 cave shooter with SCC music) and Boot to Shell (a commented example for learners, on all four machines) among the examples; SPEC and LIBRARY say form by form what is built; zasm, a Z80 assembler",
    "license": "MIT; the runtime: MIT (msxdsl); the documentation: CC-BY-4.0",
-   "archive": "packages/zeta-0.7-618d96e6e570.tar",
+   "archive": "packages/zeta-0.7-71c9c971808a.tar",
    "size": 3921920,
-   "blake2b-256": "618d96e6e570a94de2225e397b0a4ab18210b2df3a837a48434462ef3f261049",
-   "mynos": "1.1.0+6-switch-110-c4f309cc",
+   "blake2b-256": "71c9c971808a7354210955eb70f9410ed2d0f403b0285fc69bb2135367de808f",
+   "mynos": "2.0.0",
    "category": "programming",
    "depends": [
     "msx"
@@ -499,10 +499,10 @@
    "version": "1.4",
    "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes loaded at once, snapshots, the beeper, on the 128K its banks and the AY; two games with it (zxspectrum glazx, zxspectrum snake); type zxspectrum [file.tap], or zx128",
    "license": "MIT; the ROM: Amstrad; the games: MIT",
-   "archive": "packages/zxspectrum-1.4-64c3d5ee917e.tar",
+   "archive": "packages/zxspectrum-1.4-d8666aaab808.tar",
    "size": 901120,
-   "blake2b-256": "64c3d5ee917e7fbaf4c69b0dc10545665c4f0aafae6a7af1fde84d53928b866c",
-   "mynos": "1.1.0+6-switch-110-c4f309cc",
+   "blake2b-256": "d8666aaab8083d1cb08e5844c19ce0159cba8b0ff230d7dcc885866f7773a120",
+   "mynos": "2.0.0",
    "category": "emulators",
    "depends": [],
    "programs": [
@@ -602,7 +602,7 @@
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
    "kind": "native",
-   "mynos": "1.0.2+1-pub102-f0e3b60d",
+   "mynos": "1.0.1+1065-next-f0e3b60d",
    "category": "internet",
    "generation": "1.0",
    "min_mynos": "1.0",
@@ -612,15 +612,15 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.5-x86_64-0709ad0b17c4.tar.gz",
-     "size": 4781963,
-     "blake2b-256": "0709ad0b17c45a91fe5d074ef4fb7e8df26934f7871bb865209195b1405bf8ce",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.5-x86_64-cbb0303cc699.tar.gz",
+     "size": 4781958,
+     "blake2b-256": "cbb0303cc699689befcfa1afc2b6a94554b5dff5c136b3d55af2e79e0165879a",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.5-aarch64-f9437b46113d.tar.gz",
-     "size": 5062273,
-     "blake2b-256": "f9437b46113ddb6f1140e53338a77507b8fa731f463cc3e5eff6774311868e5b",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.5-aarch64-956fc9d650d0.tar.gz",
+     "size": 5062022,
+     "blake2b-256": "956fc9d650d0dfebe43f2e1f6d97621794772efaa0ad70cc00d02e0127c17607",
      "compression": "gzip"
     }
    }
@@ -631,7 +631,7 @@
    "description": "An MSX1 or an MSX2, in a window and as a service (emu/1: msx<pid>, msx2<pid>): cartridges (MegaROMs too), the TMS9918A or the V9938, the PSG and the Konami SCC, on the MSX2 a memory mapper and the clock; C-BIOS with it, a real BIOS if you have one; a game with it (msx westen); type msx or msx2 [cartridge.rom]",
    "license": "MIT; C-BIOS: BSD; the game: Apache-2.0",
    "kind": "native",
-   "mynos": "1.0.2+1-pub102-f0e3b60d",
+   "mynos": "1.0.1+1065-next-f0e3b60d",
    "category": "emulators",
    "generation": "1.0",
    "min_mynos": "1.0",
@@ -642,9 +642,9 @@
    ],
    "archives": {
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/msx-2.5-aarch64-44407e4f2705.tar.gz",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/msx-2.5-aarch64-7700b9bb0f65.tar.gz",
      "size": 1837894,
-     "blake2b-256": "44407e4f2705051b2087c060e6a6e77737339aecca85c1ae30b8542bb6030772",
+     "blake2b-256": "7700b9bb0f652578031fbcdd7e8fa0c6c13e45a437b9a6213bb2078b84f230c7",
      "compression": "gzip"
     }
    }
@@ -655,7 +655,7 @@
    "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes loaded at once, snapshots, the beeper, on the 128K its banks and the AY; two games with it (zxspectrum glazx, zxspectrum snake); type zxspectrum [file.tap], or zx128",
    "license": "MIT; the ROM: Amstrad; the games: MIT",
    "kind": "native",
-   "mynos": "1.0.2+1-pub102-f0e3b60d",
+   "mynos": "1.0.1+1065-next-f0e3b60d",
    "category": "emulators",
    "generation": "1.0",
    "min_mynos": "1.0",
@@ -666,9 +666,9 @@
    ],
    "archives": {
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/zxspectrum-1.4-aarch64-aba431e5e6e1.tar.gz",
-     "size": 1788012,
-     "blake2b-256": "aba431e5e6e14e910070df444d2feff1aa0ef28aec925e84f0688c8243dd214a",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/zxspectrum-1.4-aarch64-919fcadd4ec5.tar.gz",
+     "size": 1788011,
+     "blake2b-256": "919fcadd4ec585c094ff850d1c54c7a442211a6ed3b0ab997d1cbeb7933f0631",
      "compression": "gzip"
     }
    }
