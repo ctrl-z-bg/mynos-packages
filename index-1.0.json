@@ -19,13 +19,13 @@
   },
   {
    "name": "ariadne",
-   "version": "0.5",
+   "version": "0.6",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
-   "archive": "packages/ariadne-0.5-ecff08f885b6.tar",
-   "size": 8243200,
-   "blake2b-256": "ecff08f885b6e6f5791f2dfdadad4a907e4c39f3183d91a54ad17f10bb34bc6f",
-   "mynos": "2.0.0",
+   "archive": "packages/ariadne-0.6-1389080d4386.tar",
+   "size": 8253440,
+   "blake2b-256": "1389080d4386587063f27413fd730c6ace3dec50db9dc8502b5ecbd45587dbd5",
+   "mynos": "2.0.0+17-mjac-next-d5ad1617",
    "category": "internet",
    "depends": [],
    "programs": [
@@ -597,35 +597,6 @@
    }
   },
   {
-   "name": "ariadne",
-   "version": "0.5",
-   "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
-   "license": "MIT",
-   "kind": "native",
-   "mynos": "1.0.1+1065-next-f0e3b60d",
-   "category": "internet",
-   "generation": "1.0",
-   "min_mynos": "1.0",
-   "depends": [],
-   "programs": [
-    "ariadne"
-   ],
-   "archives": {
-    "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.5-x86_64-cbb0303cc699.tar.gz",
-     "size": 4781958,
-     "blake2b-256": "cbb0303cc699689befcfa1afc2b6a94554b5dff5c136b3d55af2e79e0165879a",
-     "compression": "gzip"
-    },
-    "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.5-aarch64-956fc9d650d0.tar.gz",
-     "size": 5062022,
-     "blake2b-256": "956fc9d650d0dfebe43f2e1f6d97621794772efaa0ad70cc00d02e0127c17607",
-     "compression": "gzip"
-    }
-   }
-  },
-  {
    "name": "msx",
    "version": "2.5",
    "description": "An MSX1 or an MSX2, in a window and as a service (emu/1: msx<pid>, msx2<pid>): cartridges (MegaROMs too), the TMS9918A or the V9938, the PSG and the Konami SCC, on the MSX2 a memory mapper and the clock; C-BIOS with it, a real BIOS if you have one; a game with it (msx westen); type msx or msx2 [cartridge.rom]",
@@ -669,6 +640,35 @@
      "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/zxspectrum-1.4-aarch64-919fcadd4ec5.tar.gz",
      "size": 1788011,
      "blake2b-256": "919fcadd4ec585c094ff850d1c54c7a442211a6ed3b0ab997d1cbeb7933f0631",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "ariadne",
+   "version": "0.6",
+   "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
+   "license": "MIT",
+   "kind": "native",
+   "mynos": "1.0.1+1066-54efb973",
+   "category": "internet",
+   "generation": "1.0",
+   "min_mynos": "1.0",
+   "depends": [],
+   "programs": [
+    "ariadne"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.6-x86_64-12f3e68da714.tar.gz",
+     "size": 4785967,
+     "blake2b-256": "12f3e68da714cfc395f64c9589d5590ebc944be3533fe6024c6ddbc2634a187f",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native/ariadne-0.6-aarch64-fa9bc55924c5.tar.gz",
+     "size": 5067750,
+     "blake2b-256": "fa9bc55924c5e1fdbd074e0c5c999e9bb1848f45223ba06b1e0bb72297c9e9b7",
      "compression": "gzip"
     }
    }
