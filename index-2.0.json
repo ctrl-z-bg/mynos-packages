@@ -19,13 +19,13 @@
   },
   {
    "name": "ariadne",
-   "version": "0.9",
+   "version": "0.10",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
-   "archive": "packages/ariadne-0.9-66af46500168.tar",
-   "size": 8458240,
-   "blake2b-256": "66af465001688ec79f33d0ba0df90dfe8dba96ffdaae0db9259d502e0566d134",
-   "mynos": "2.0.0+89-browser-8ee91fcf",
+   "archive": "packages/ariadne-0.10-4406b2d3e3ae.tar",
+   "size": 8478720,
+   "blake2b-256": "4406b2d3e3aef9e1c3edd4cdc2a8df32d292240f5f6dd320f08d64d4a629ab4c",
+   "mynos": "2.0.0+91-browser-e550c25c",
    "category": "internet",
    "depends": [],
    "programs": [
@@ -673,35 +673,6 @@
    }
   },
   {
-   "name": "ariadne",
-   "version": "0.9",
-   "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
-   "license": "MIT",
-   "kind": "native",
-   "mynos": "2.0.0+89-browser-8ee91fcf",
-   "category": "internet",
-   "generation": "2.0",
-   "min_mynos": "2.0",
-   "depends": [],
-   "programs": [
-    "ariadne"
-   ],
-   "archives": {
-    "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/ariadne-0.9-x86_64-8baa90f77472.tar.gz",
-     "size": 4899208,
-     "blake2b-256": "8baa90f774726d7b5037366f2f718e4243d373505c098ff5640750ade7604bd5",
-     "compression": "gzip"
-    },
-    "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/ariadne-0.9-aarch64-b30414b741bc.tar.gz",
-     "size": 5195342,
-     "blake2b-256": "b30414b741bc5279ad012b617f19df3328f498a2fc39b1074d908f7548839787",
-     "compression": "gzip"
-    }
-   }
-  },
-  {
    "name": "qemacs",
    "version": "6.5.2",
    "description": "QEmacs, Quick Emacs, in the Terminal window: Emacs's keys, buffers and windows, M-x, macros, search and replace, a directory browser; syntax highlighting for some 55 languages (OCaml, C, Python, sh, Makefiles...) and Zeta; type qe FILE",
@@ -733,6 +704,35 @@
      "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/qemacs-6.5.2-aarch64-fcd706f8fa20.tar.gz",
      "size": 626208,
      "blake2b-256": "fcd706f8fa20cc3b74d1467bbcb03d4594cdd8bb950150c601bda30818cd2c7c",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "ariadne",
+   "version": "0.10",
+   "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
+   "license": "MIT",
+   "kind": "native",
+   "mynos": "2.0.0+91-browser-e550c25c",
+   "category": "internet",
+   "generation": "2.0",
+   "min_mynos": "2.0",
+   "depends": [],
+   "programs": [
+    "ariadne"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/ariadne-0.10-x86_64-56dd9a64402b.tar.gz",
+     "size": 4908254,
+     "blake2b-256": "56dd9a64402b2d1b9f8fdb255bef385200ac753258f480dbff148998ec4e1f7f",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/ariadne-0.10-aarch64-7b7b817ec037.tar.gz",
+     "size": 5204092,
+     "blake2b-256": "7b7b817ec037f602fe1da0b6d75c250207f9de6be318281a9a3547d33405869b",
      "compression": "gzip"
     }
    }
