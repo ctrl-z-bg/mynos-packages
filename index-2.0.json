@@ -652,27 +652,6 @@
    }
   },
   {
-   "name": "jsd-v8",
-   "version": "0.1",
-   "description": "JavaScript by V8, for Ariadne: heavy pages respond sooner than with the built-in engine (jsd, QuickJS), with more memory used; pkg use js jsd goes back to the built-in one",
-   "license": "GPL-2.0-or-later; V8: BSD-3-Clause; ICU: Unicode-3.0; mbedTLS: Apache-2.0 OR GPL-2.0-or-later",
-   "kind": "native",
-   "mynos": "2.0.0+85-jsd-jit-66069f72",
-   "category": "internet",
-   "generation": "2.0",
-   "min_mynos": "2.0.1",
-   "depends": [],
-   "programs": [],
-   "archives": {
-    "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/jsd-v8-0.1-x86_64-126316854786.tar.gz",
-     "size": 17298272,
-     "blake2b-256": "12631685478611286080726ddfec1bf42e9b30b791ca694ab50f5ecbf75ad2b5",
-     "compression": "gzip"
-    }
-   }
-  },
-  {
    "name": "qemacs",
    "version": "6.5.2",
    "description": "QEmacs, Quick Emacs, in the Terminal window: Emacs's keys, buffers and windows, M-x, macros, search and replace, a directory browser; syntax highlighting for some 55 languages (OCaml, C, Python, sh, Makefiles...) and Zeta; type qe FILE",
@@ -733,6 +712,27 @@
      "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/ariadne-0.10-aarch64-7b7b817ec037.tar.gz",
      "size": 5204092,
      "blake2b-256": "7b7b817ec037f602fe1da0b6d75c250207f9de6be318281a9a3547d33405869b",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "jsd-v8",
+   "version": "0.2",
+   "description": "JavaScript by V8, for Ariadne: heavy pages respond sooner than with the built-in engine (jsd, QuickJS), with more memory used; pkg use js jsd goes back to the built-in one",
+   "license": "GPL-2.0-or-later; V8: BSD-3-Clause; ICU: Unicode-3.0; mbedTLS: Apache-2.0 OR GPL-2.0-or-later",
+   "kind": "native",
+   "mynos": "2.0.0+142-jsd-threads-b93ac403",
+   "category": "internet",
+   "generation": "2.0",
+   "min_mynos": "2.0.1",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/jsd-v8-0.2-x86_64-f55e1c4f8d82.tar.gz",
+     "size": 17302891,
+     "blake2b-256": "f55e1c4f8d82fba46906ac8b8f8678621044e00250ec1eeb3789e83c51fcf5b0",
      "compression": "gzip"
     }
    }
