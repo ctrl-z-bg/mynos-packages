@@ -679,6 +679,27 @@
      "compression": "gzip"
     }
    }
+  },
+  {
+   "name": "jsd-v8",
+   "version": "0.1",
+   "description": "JavaScript by V8, for Ariadne: heavy pages respond sooner than with the built-in engine (jsd, QuickJS), with more memory used; pkg use js jsd goes back to the built-in one",
+   "license": "GPL-2.0-or-later; V8: BSD-3-Clause; ICU: Unicode-3.0; mbedTLS: Apache-2.0 OR GPL-2.0-or-later",
+   "kind": "native",
+   "mynos": "2.0.0+85-jsd-jit-66069f72",
+   "category": "internet",
+   "generation": "2.0",
+   "min_mynos": "2.0.1",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/jsd-v8-0.1-x86_64-126316854786.tar.gz",
+     "size": 17298272,
+     "blake2b-256": "12631685478611286080726ddfec1bf42e9b30b791ca694ab50f5ecbf75ad2b5",
+     "compression": "gzip"
+    }
+   }
   }
  ]
 }

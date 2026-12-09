@@ -109,6 +109,7 @@ How it works: the MyNOS Reference Manual, 9.8 and appendix H.9, and
 | `dosbox` | DOSBox 0.74-3, a PC with DOS in a window: games and programs of the eighties and nineties, the Sound Blaster heard; C: is `/disk/dos` | i386, x86-64, AArch64 | GPL-2.0-or-later |
 | `scummvm` | ScummVM 2026.4.0: the adventure games of LucasArts, Revolution, Sierra… with the game files you have (Beneath a Steel Sky, Flight of the Amazon Queen, Lure of the Temptress are free) | i386, x86-64, AArch64 | GPL-3.0-or-later |
 | `camlboy`, `msx`, `zxspectrum` | the emulators above, compiled for the processor (for the Raspberry Pis): on AArch64 they take the place of the bytecode, the same name and version | AArch64 | as above |
+| `jsd-v8` | JavaScript by V8, Chrome's engine, for Ariadne: heavy pages respond sooner than with MyNOS's own `jsd` (QuickJS); installing it makes it the engine, `pkg use js jsd` goes back. MyNOS 2.0.1 or later | x86-64 | GPL-2.0-or-later; V8 BSD-3-Clause, ICU Unicode-3.0, mbedTLS Apache-2.0 |
 
 Each archive carries its own licence, as its `package.json` names it,
 and its text as `LICENSE`. Since December 2026 MyNOS's own packages are
