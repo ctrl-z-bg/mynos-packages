@@ -19,13 +19,13 @@
   },
   {
    "name": "ariadne",
-   "version": "0.6",
+   "version": "0.7",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
-   "archive": "packages/ariadne-0.6-1389080d4386.tar",
-   "size": 8253440,
-   "blake2b-256": "1389080d4386587063f27413fd730c6ace3dec50db9dc8502b5ecbd45587dbd5",
-   "mynos": "2.0.0+17-mjac-next-d5ad1617",
+   "archive": "packages/ariadne-0.7-09b57b682507.tar",
+   "size": 8325120,
+   "blake2b-256": "09b57b68250724ee8889cff55a817d8029e8d34a03dec6cc8610996d01b78473",
+   "mynos": "2.0.0+44-browser-ddc865e1",
    "category": "internet",
    "depends": [],
    "programs": [
@@ -652,35 +652,6 @@
    }
   },
   {
-   "name": "ariadne",
-   "version": "0.6",
-   "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
-   "license": "MIT",
-   "kind": "native",
-   "mynos": "2.0.0+17-mjac-next-d5ad1617",
-   "category": "internet",
-   "generation": "2.0",
-   "min_mynos": "2.0",
-   "depends": [],
-   "programs": [
-    "ariadne"
-   ],
-   "archives": {
-    "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/ariadne-0.6-x86_64-7b9e937826eb.tar.gz",
-     "size": 4791020,
-     "blake2b-256": "7b9e937826ebc13fc5a2c629d60d85fd97529f41eae07bae7a3a49b89fd9d3cc",
-     "compression": "gzip"
-    },
-    "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/ariadne-0.6-aarch64-28cdae7899c4.tar.gz",
-     "size": 5072533,
-     "blake2b-256": "28cdae7899c429f1addb5a8286f650780f970d80a9720972586e05e4491312a3",
-     "compression": "gzip"
-    }
-   }
-  },
-  {
    "name": "jsd-v8",
    "version": "0.1",
    "description": "JavaScript by V8, for Ariadne: heavy pages respond sooner than with the built-in engine (jsd, QuickJS), with more memory used; pkg use js jsd goes back to the built-in one",
@@ -697,6 +668,35 @@
      "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/jsd-v8-0.1-x86_64-126316854786.tar.gz",
      "size": 17298272,
      "blake2b-256": "12631685478611286080726ddfec1bf42e9b30b791ca694ab50f5ecbf75ad2b5",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "ariadne",
+   "version": "0.7",
+   "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
+   "license": "MIT",
+   "kind": "native",
+   "mynos": "2.0.0+44-browser-ddc865e1",
+   "category": "internet",
+   "generation": "2.0",
+   "min_mynos": "2.0",
+   "depends": [],
+   "programs": [
+    "ariadne"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/ariadne-0.7-x86_64-690145af929c.tar.gz",
+     "size": 4827705,
+     "blake2b-256": "690145af929cc9ecc9161c6fdafe9d2c4bb0c3080097d753c5465bbdc731c27d",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/ariadne-0.7-aarch64-ed944dddecb0.tar.gz",
+     "size": 5110625,
+     "blake2b-256": "ed944dddecb08a3138cdbec97c4ce729f2896640882a236279ba4c1e8081b640",
      "compression": "gzip"
     }
    }
