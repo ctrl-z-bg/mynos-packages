@@ -703,11 +703,11 @@
   },
   {
    "name": "joe",
-   "version": "4.8",
-   "description": "JOE 4.8, Joe's Own Editor, in the Terminal window: jmacs with Emacs's keys, jstar with WordStar's, jpico with pico's, joe; syntax highlighting for some 70 languages (OCaml, C, sh, Python, Makefiles...)",
+   "version": "4.8-1",
+   "description": "JOE 4.8, Joe's Own Editor, in the Terminal window: jmacs with Emacs's keys, jstar with WordStar's, jpico with pico's, joe; syntax highlighting for some 70 languages (OCaml, C, sh, Python, Makefiles...) and for Zeta (.zt)",
    "license": "GPL-2.0-only",
    "kind": "native",
-   "mynos": "2.0.0+76-joe-5a4587cc",
+   "mynos": "2.0.0+85-joe-4b3c09f8",
    "category": "productivity",
    "generation": "2.0",
    "min_mynos": "2.0",
@@ -720,21 +720,21 @@
    ],
    "archives": {
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/joe-4.8-i386-4f81b374586c.tar.gz",
-     "size": 742075,
-     "blake2b-256": "4f81b374586cbd0b97853ea47d3c18321ad7e093fd7b60f84e31e6f18ffde1f4",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/joe-4.8-1-i386-809d98f42644.tar.gz",
+     "size": 743336,
+     "blake2b-256": "809d98f4264423ea5fac8010cad5a0437feade78500eb99ba09307fb133bf2ce",
      "compression": "gzip"
     },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/joe-4.8-x86_64-417b5458a498.tar.gz",
-     "size": 694105,
-     "blake2b-256": "417b5458a498787c478996807a3e302396616ee61ef98dd32fa760c0b355b5b3",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/joe-4.8-1-x86_64-23022d1051b8.tar.gz",
+     "size": 694667,
+     "blake2b-256": "23022d1051b8c039f7696290141bd11fb86f9a8db62d85d1bac860034a586e63",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/joe-4.8-aarch64-b363032dd26c.tar.gz",
-     "size": 693168,
-     "blake2b-256": "b363032dd26c64a8047b6757ad933cdff39177ccaa2860585df7515fc7c09662",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/joe-4.8-1-aarch64-0c6b740a465b.tar.gz",
+     "size": 694020,
+     "blake2b-256": "0c6b740a465baff099476c204ed8161a47452566082ff9d55f994e5151af6c48",
      "compression": "gzip"
     }
    }
