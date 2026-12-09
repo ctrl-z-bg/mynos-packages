@@ -738,6 +738,42 @@
      "compression": "gzip"
     }
    }
+  },
+  {
+   "name": "qemacs",
+   "version": "6.5.2",
+   "description": "QEmacs, Quick Emacs, in the Terminal window: Emacs's keys, buffers and windows, M-x, macros, search and replace, a directory browser; syntax highlighting for some 55 languages (OCaml, C, Python, sh, Makefiles...) and Zeta; type qe FILE",
+   "license": "MIT",
+   "kind": "native",
+   "mynos": "2.0.0+92-qemacs-4bf6739c",
+   "category": "productivity",
+   "generation": "2.0",
+   "min_mynos": "2.0",
+   "depends": [],
+   "programs": [
+    "qe",
+    "qemacs"
+   ],
+   "archives": {
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/qemacs-6.5.2-i386-006e525dee40.tar.gz",
+     "size": 631452,
+     "blake2b-256": "006e525dee40528276ded3d376691e09c6ce5cb48f1470aa714b5ee0063b4bcb",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/qemacs-6.5.2-x86_64-76fffbf3abd6.tar.gz",
+     "size": 594667,
+     "blake2b-256": "76fffbf3abd61bc2f548b7ad1f11fa732a6c8e491e452ec3cf8b5a30951d444a",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/qemacs-6.5.2-aarch64-fcd706f8fa20.tar.gz",
+     "size": 626208,
+     "blake2b-256": "fcd706f8fa20cc3b74d1467bbcb03d4594cdd8bb950150c601bda30818cd2c7c",
+     "compression": "gzip"
+    }
+   }
   }
  ]
 }
