@@ -333,27 +333,30 @@
   },
   {
    "name": "sysmonitor",
-   "version": "1.1",
+   "version": "1.2",
    "description": "The system at work, in a window: CPU and memory with their graphs, the disks, the processes (CPU, memory, threads, page faults), ending one",
    "license": "MIT",
-   "archive": "packages/sysmonitor-1.1-c826a2ddce69.tar",
-   "size": 450560,
-   "blake2b-256": "c826a2ddce69af9f986f3a933c94ae40c4bf582eeab30d7a4df15592fd4486fc",
-   "mynos": "1.0.1+597-license-c6a634e",
+   "archive": "packages/sysmonitor-1.2-d13da85e622a.tar",
+   "size": 471040,
+   "blake2b-256": "d13da85e622a00c4c35672acb7443c48c00a93a5e2c76a6e5c7cb7bd23064aee",
+   "mynos": "1.0.1+1075-94132a01",
+   "category": "system",
    "depends": [],
    "programs": [
     "sysmonitor"
-   ]
+   ],
+   "min_mynos": "1.0.1+1069"
   },
   {
    "name": "utils",
-   "version": "1.3",
+   "version": "1.4",
    "description": "Commands for text and files: grep, wc, head, tail, sort, uniq, find, du, df, hexdump, tree, clip; top and htop, the processes at work",
    "license": "MIT",
-   "archive": "packages/utils-1.3-2961b82f3c77.tar",
-   "size": 501760,
-   "blake2b-256": "2961b82f3c7777726e8768bf6d10da3f8da20a340bb11339510075710a5d94af",
-   "mynos": "1.0.1+610-4ea9567",
+   "archive": "packages/utils-1.4-0ea32a4eddf9.tar",
+   "size": 512000,
+   "blake2b-256": "0ea32a4eddf9242be68e4bf8fd264ac3dd932a2fb753efc2cb82eba4c82a0899",
+   "mynos": "1.0.1+1075-94132a01",
+   "category": "system",
    "depends": [],
    "programs": [
     "grep",
@@ -370,7 +373,8 @@
     "clip",
     "top",
     "htop"
-   ]
+   ],
+   "min_mynos": "1.0.1+1069"
   },
   {
    "name": "view",
