@@ -658,11 +658,11 @@
   {
    "name": "qemacs",
    "version": "6.5.2",
-   "revision": 1,
+   "revision": 2,
    "description": "QEmacs, Quick Emacs, in the Terminal window: Emacs's keys, buffers and windows, M-x, macros, search and replace, a directory browser; syntax highlighting for some 55 languages (OCaml, C, Python, sh, Makefiles...) and Zeta; type qe FILE",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.0+137-media-d65cb748",
+   "mynos": "2.0.1+302-4855eeab",
    "category": "productivity",
    "generation": "2.0",
    "min_mynos": "2.0",
@@ -673,21 +673,21 @@
    ],
    "archives": {
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/qemacs-6.5.2-i386-db1fb8ad53dd.tar.gz",
-     "size": 631480,
-     "blake2b-256": "db1fb8ad53dd63efaf977881d120c70853ac188c4eddc2631badc6654c954c04",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/qemacs-6.5.2-i386-caba5841dc14.tar.gz",
+     "size": 631535,
+     "blake2b-256": "caba5841dc146980449ce1c9ae426b83e9a529fe4ae12b4d3c5695dc820d7787",
      "compression": "gzip"
     },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/qemacs-6.5.2-x86_64-e6a0a3e2e244.tar.gz",
-     "size": 593161,
-     "blake2b-256": "e6a0a3e2e24467ea26393b77e3efca26f8080df2c3e649372eb36f037029f696",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/qemacs-6.5.2-x86_64-2abc472fbba7.tar.gz",
+     "size": 593181,
+     "blake2b-256": "2abc472fbba70556de03eba86a4a263412951b06e17b6498c2bac5d50b0dabc4",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/qemacs-6.5.2-aarch64-58bb772b654e.tar.gz",
-     "size": 626279,
-     "blake2b-256": "58bb772b654e650399f3a72914dfacf76c344510423eceeb8a170785fae8c8f7",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/qemacs-6.5.2-aarch64-0b1f668183e8.tar.gz",
+     "size": 626315,
+     "blake2b-256": "0b1f668183e8dfce9c55acdb53ba0826989b937f87098449f5164294a5a6ca01",
      "compression": "gzip"
     }
    }
