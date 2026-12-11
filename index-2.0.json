@@ -194,13 +194,13 @@
   },
   {
    "name": "msx",
-   "version": "2.5",
+   "version": "2.7",
    "description": "An MSX1 or an MSX2, in a window and as a service (emu/1: msx<pid>, msx2<pid>): cartridges (MegaROMs too), the TMS9918A or the V9938, the PSG and the Konami SCC, on the MSX2 a memory mapper and the clock; C-BIOS with it, a real BIOS if you have one; a game with it (msx westen); type msx or msx2 [cartridge.rom]",
    "license": "MIT; C-BIOS: BSD; the game: Apache-2.0",
-   "archive": "packages/msx-2.5-001a5daa759b.tar",
-   "size": 1044480,
-   "blake2b-256": "001a5daa759ba62809cff9d3fd5e9a82f8d0b6cf54d6ce63d278d1af96341951",
-   "mynos": "2.0.0",
+   "archive": "packages/msx-2.7-774c2ea6747c.tar",
+   "size": 1085440,
+   "blake2b-256": "774c2ea6747c94cd63f1503fd1f43464f253befa6136d5df93acc2849e23f2f5",
+   "mynos": "2.0.1+338-retro-6f73e8c2",
    "category": "emulators",
    "depends": [],
    "programs": [
@@ -420,13 +420,13 @@
   },
   {
    "name": "zeta",
-   "version": "0.7",
+   "version": "0.8",
    "description": "Zeta, a language for Z80 games (MSX1, MSX2, ZX Spectrum 48K and 128K, from one source), and its compiler: zt build game.zt makes a cartridge or a snapshot; zt run plays it (msx, zxspectrum, zx128), zt test runs its scenarios on each machine, zt profile times it; MegaROMs with bank auto, the audio bank, the MSX2 bitmap worlds and hardware scrollers; The Rooms, Castle of Shadows, MSX Robotron, Starvein (an MSX1 cave shooter with SCC music) and Boot to Shell (a commented example for learners, on all four machines) among the examples; SPEC and LIBRARY say form by form what is built; zasm, a Z80 assembler",
    "license": "MIT; the runtime: MIT (msxdsl); the documentation: CC-BY-4.0",
-   "archive": "packages/zeta-0.7-71c9c971808a.tar",
-   "size": 3921920,
-   "blake2b-256": "71c9c971808a7354210955eb70f9410ed2d0f403b0285fc69bb2135367de808f",
-   "mynos": "2.0.0",
+   "archive": "packages/zeta-0.8-7a28e48b6bc7.tar",
+   "size": 4177920,
+   "blake2b-256": "7a28e48b6bc790d11da82a5d61829d678a5d35ceb89721d11897cf69f3e789a7",
+   "mynos": "2.0.1+338-retro-6f73e8c2",
    "category": "programming",
    "depends": [
     "msx"
@@ -500,13 +500,13 @@
   },
   {
    "name": "zxspectrum",
-   "version": "1.4",
+   "version": "1.6",
    "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes loaded at once, snapshots, the beeper, on the 128K its banks and the AY; two games with it (zxspectrum glazx, zxspectrum snake); type zxspectrum [file.tap], or zx128",
    "license": "MIT; the ROM: Amstrad; the games: MIT",
-   "archive": "packages/zxspectrum-1.4-d8666aaab808.tar",
-   "size": 901120,
-   "blake2b-256": "d8666aaab8083d1cb08e5844c19ce0159cba8b0ff230d7dcc885866f7773a120",
-   "mynos": "2.0.0",
+   "archive": "packages/zxspectrum-1.6-125b59548228.tar",
+   "size": 921600,
+   "blake2b-256": "125b5954822827e0e0025332171cc660d079c121166d5dea19ce2de12970aab8",
+   "mynos": "2.0.1+338-retro-6f73e8c2",
    "category": "emulators",
    "depends": [],
    "programs": [
@@ -580,54 +580,6 @@
      "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/scummvm-2026.4.0-aarch64-a2b2c0ae1883.tar.gz",
      "size": 5306633,
      "blake2b-256": "a2b2c0ae1883cfc5a827199bb77cecf1ebc023e9bb32ea0e44f6f94a751ac2d9",
-     "compression": "gzip"
-    }
-   }
-  },
-  {
-   "name": "msx",
-   "version": "2.5",
-   "description": "An MSX1 or an MSX2, in a window and as a service (emu/1: msx<pid>, msx2<pid>): cartridges (MegaROMs too), the TMS9918A or the V9938, the PSG and the Konami SCC, on the MSX2 a memory mapper and the clock; C-BIOS with it, a real BIOS if you have one; a game with it (msx westen); type msx or msx2 [cartridge.rom]",
-   "license": "MIT; C-BIOS: BSD; the game: Apache-2.0",
-   "kind": "native",
-   "mynos": "2.0.0",
-   "category": "emulators",
-   "generation": "2.0",
-   "min_mynos": "2.0",
-   "depends": [],
-   "programs": [
-    "msx",
-    "msx2"
-   ],
-   "archives": {
-    "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/msx-2.5-aarch64-1d0a7b8d9e81.tar.gz",
-     "size": 1840861,
-     "blake2b-256": "1d0a7b8d9e81b46e57d69d17066a2b194a710157489f9be6563ed1fbf72d55e1",
-     "compression": "gzip"
-    }
-   }
-  },
-  {
-   "name": "zxspectrum",
-   "version": "1.4",
-   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes loaded at once, snapshots, the beeper, on the 128K its banks and the AY; two games with it (zxspectrum glazx, zxspectrum snake); type zxspectrum [file.tap], or zx128",
-   "license": "MIT; the ROM: Amstrad; the games: MIT",
-   "kind": "native",
-   "mynos": "2.0.0",
-   "category": "emulators",
-   "generation": "2.0",
-   "min_mynos": "2.0",
-   "depends": [],
-   "programs": [
-    "zxspectrum",
-    "zx128"
-   ],
-   "archives": {
-    "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/zxspectrum-1.4-aarch64-fb1b190e9732.tar.gz",
-     "size": 1790607,
-     "blake2b-256": "fb1b190e9732a640f14c49e4688bf26753ac2c801c81dbde5eaa8a6b94ebd94a",
      "compression": "gzip"
     }
    }
@@ -744,6 +696,54 @@
      "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/jsd-v8-0.2-aarch64-c64b7e6f2e94.tar.gz",
      "size": 16650787,
      "blake2b-256": "c64b7e6f2e941a17ac09fe3ef52bd01b85bdb294d5444846c1162d99b6bb4ff0",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "msx",
+   "version": "2.7",
+   "description": "An MSX1 or an MSX2, in a window and as a service (emu/1: msx<pid>, msx2<pid>): cartridges (MegaROMs too), the TMS9918A or the V9938, the PSG and the Konami SCC, on the MSX2 a memory mapper and the clock; C-BIOS with it, a real BIOS if you have one; a game with it (msx westen); type msx or msx2 [cartridge.rom]",
+   "license": "MIT; C-BIOS: BSD; the game: Apache-2.0",
+   "kind": "native",
+   "mynos": "2.0.1+338-retro-6f73e8c2",
+   "category": "emulators",
+   "generation": "2.0",
+   "min_mynos": "2.0",
+   "depends": [],
+   "programs": [
+    "msx",
+    "msx2"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/msx-2.7-aarch64-6cf8c3012ead.tar.gz",
+     "size": 1865203,
+     "blake2b-256": "6cf8c3012ead2e4dae8fc799707803bbd5256daa11b3f04ca1f8e6313f04e3fd",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "zxspectrum",
+   "version": "1.6",
+   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes loaded at once, snapshots, the beeper, on the 128K its banks and the AY; two games with it (zxspectrum glazx, zxspectrum snake); type zxspectrum [file.tap], or zx128",
+   "license": "MIT; the ROM: Amstrad; the games: MIT",
+   "kind": "native",
+   "mynos": "2.0.1+338-retro-6f73e8c2",
+   "category": "emulators",
+   "generation": "2.0",
+   "min_mynos": "2.0",
+   "depends": [],
+   "programs": [
+    "zxspectrum",
+    "zx128"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/zxspectrum-1.6-aarch64-1f17afcc7ed8.tar.gz",
+     "size": 1805792,
+     "blake2b-256": "1f17afcc7ed807a1793579cbaa0735785069cc1ca39472d2cc0be8fe5d4d860f",
      "compression": "gzip"
     }
    }
