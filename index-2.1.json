@@ -1,0 +1,820 @@
+{
+ "format": 2,
+ "generation": "2.1",
+ "categories": [
+  {
+   "name": "productivity",
+   "title": "Productivity"
+  },
+  {
+   "name": "internet",
+   "title": "Internet"
+  },
+  {
+   "name": "multimedia",
+   "title": "Multimedia"
+  },
+  {
+   "name": "games",
+   "title": "Games"
+  },
+  {
+   "name": "emulators",
+   "title": "Emulators"
+  },
+  {
+   "name": "programming",
+   "title": "Programming"
+  },
+  {
+   "name": "system",
+   "title": "System"
+  },
+  {
+   "name": "documentation",
+   "title": "Documentation"
+  },
+  {
+   "name": "demos",
+   "title": "Demos"
+  }
+ ],
+ "packages": [
+  {
+   "name": "2048",
+   "version": "1.0",
+   "description": "2048, the sliding tile game, in a window (2048-ml by Philip Xu, 2014): h j k l slide the tiles, q quits",
+   "license": "BSD-3-Clause",
+   "archive": "packages/2048-1.0-b8afee020907.tar",
+   "size": 471040,
+   "blake2b-256": "b8afee02090749c8b5cfe0c06e7af10b64ef4104ca694d5ef346c16ba4f3e8aa",
+   "mynos": "2.0.1+458-fs-ec4c1108-dirty",
+   "category": "games",
+   "depends": [],
+   "programs": [
+    "2048"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "ariadne",
+   "version": "0.12",
+   "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
+   "license": "MIT",
+   "archive": "packages/ariadne-0.12-327078987270.tar",
+   "size": 8806400,
+   "blake2b-256": "327078987270883646c842dd02724143f338d33c1c67405eedfbc4c3bba1e722",
+   "mynos": "2.0.1+458-fs-ec4c1108-dirty",
+   "category": "internet",
+   "depends": [],
+   "programs": [
+    "ariadne"
+   ],
+   "word_size": 32,
+   "variants": [
+    "argb.ml",
+    "sha1.ml"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "basic",
+   "version": "1.1",
+   "description": "MyNOS BASIC: a home computer of 2026 in a window, Ready. and a screen editor, exact numbers, lists and dictionaries, graphics and sound",
+   "license": "MIT; the manual and the decision: CC-BY-4.0",
+   "archive": "packages/basic-1.1-cc12397d9c38.tar",
+   "size": 1474560,
+   "blake2b-256": "cc12397d9c381a9a8d16312cc96fdca7592ceb3e6a3ab8847e721d176c502b76",
+   "mynos": "2.0.1+465-fs-d7fa71c6",
+   "category": "programming",
+   "depends": [],
+   "programs": [
+    "basic"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "bench",
+   "version": "1.1",
+   "description": "How fast this MyNOS is: the processor (OCaml), the system (system calls, IPC, threads, programs, files), the network and, in a window, the drawing; each measure in its unit and as a score (1000: the reference PC under KVM); runs kept and compared; type bench, or bench -t in the terminal",
+   "license": "MIT",
+   "archive": "packages/bench-1.1-079a7f5f8280.tar",
+   "size": 593920,
+   "blake2b-256": "079a7f5f8280d8f3bbd066b2755bf84983bf3df763b022456d7658d637c22083",
+   "mynos": "2.0.1+460-fs-f76af545",
+   "category": "system",
+   "depends": [],
+   "programs": [
+    "bench"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "blocks",
+   "version": "1.0",
+   "description": "Falling blocks, in a window: fill a row and it goes; arrows move and turn the piece, Space drops it",
+   "license": "MIT",
+   "archive": "packages/blocks-1.0-ef8141e78855.tar",
+   "size": 450560,
+   "blake2b-256": "ef8141e7885502d0febea4771bea109ff32ad7b8d10afc4cd9d075677f7ebb4d",
+   "mynos": "2.0.1+458-fs-ec4c1108-dirty",
+   "category": "games",
+   "depends": [],
+   "programs": [
+    "blocks"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "calc",
+   "version": "1.0",
+   "description": "A calculator of exact numbers: integers without limit (2^200, 50!), fractions (1/3 + 1/6 = 1/2), factors, decimals to any length",
+   "license": "MIT",
+   "archive": "packages/calc-1.0-f041d99772a9.tar",
+   "size": 409600,
+   "blake2b-256": "f041d99772a98288ed31fa5d308bae9bc76f46ca3004592343fa22d5660a5b2c",
+   "mynos": "2.0.1+460-fs-f76af545",
+   "category": "productivity",
+   "depends": [],
+   "programs": [
+    "calc"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "camlboy",
+   "version": "1.4",
+   "description": "A Game Boy, in a window and as a service (emu/1: camlboy<pid>): CAMLBOY, the emulator in OCaml by linoscope; full speed under KVM or on a PC, a third of it in QEMU without KVM; a game with it (camlboy tobutobugirl)",
+   "license": "MIT; the game: MIT and CC-BY-4.0",
+   "archive": "packages/camlboy-1.4-47e867a989b5.tar",
+   "size": 1208320,
+   "blake2b-256": "47e867a989b55ca95284f5da6178c6835b20149737df18dd6aecfa8ebd5d72cc",
+   "mynos": "2.0.1+460-fs-f76af545",
+   "category": "emulators",
+   "depends": [],
+   "programs": [
+    "camlboy"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "feeds",
+   "version": "1.1",
+   "description": "A reader of news feeds (RSS, Atom), in a window: the feeds of /home/user/feeds.txt and their items; feeds URL lists one in the terminal",
+   "license": "MIT",
+   "archive": "packages/feeds-1.1-4cc519ceefa6.tar",
+   "size": 552960,
+   "blake2b-256": "4cc519ceefa6937a88697bf94a5fe9014b60fac8fe6a33ce773674268466a875",
+   "mynos": "2.0.1+460-fs-f76af545",
+   "category": "internet",
+   "depends": [],
+   "programs": [
+    "feeds"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "gavml",
+   "version": "1.3",
+   "description": "GavML: GAV, GPL Arcade Volleyball, ported to OCaml for MyNOS, network game included: 1 or 2 players a side, at the keyboard or the computer",
+   "license": "GPL-2.0-or-later",
+   "archive": "packages/gavml-1.3-2a5093613e4f.tar",
+   "size": 634880,
+   "blake2b-256": "2a5093613e4faa272d375454986dd4e3cf938b5120267e5cf10a24a9f7460b9b",
+   "mynos": "2.0.1+460-fs-f76af545",
+   "category": "games",
+   "depends": [],
+   "programs": [
+    "gavml"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "life",
+   "version": "1.0",
+   "description": "Conway's Game of Life, in a window: famous patterns to place, drawing with the mouse, patterns read and saved in RLE",
+   "license": "MIT",
+   "archive": "packages/life-1.0-027b1f848d54.tar",
+   "size": 450560,
+   "blake2b-256": "027b1f848d54d401a5363c53c4229a554bb4a951896d1f6da63a44958bd7a216",
+   "mynos": "2.0.1+458-fs-ec4c1108-dirty",
+   "category": "demos",
+   "depends": [],
+   "programs": [
+    "life"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "manual",
+   "version": "1.5",
+   "description": "The MyNOS Reference Manual, inside MyNOS: man pkg, man Gui (the entries of chapters 13 and 24), man -k WORD, and a window to read it all",
+   "license": "CC-BY-4.0; man: MIT",
+   "archive": "packages/manual-1.5-5b44d969388c.tar",
+   "size": 1300480,
+   "blake2b-256": "5b44d969388cf21fb3020973379785c3837ba0b00fe5f84663c8b2f7f73703b3",
+   "mynos": "2.0.1+465-fs-d7fa71c6",
+   "category": "documentation",
+   "depends": [],
+   "programs": [
+    "man"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "mines",
+   "version": "1.0",
+   "description": "Mines, in a window: open the squares of a field without stepping on a mine; the numbers tell how many are around",
+   "license": "MIT",
+   "archive": "packages/mines-1.0-f9437753b431.tar",
+   "size": 440320,
+   "blake2b-256": "f9437753b4310a38cd52d24afb6c3e19f16abdcfb8318c55ef9e95f4ff886a28",
+   "mynos": "2.0.1+458-fs-ec4c1108-dirty",
+   "category": "games",
+   "depends": [],
+   "programs": [
+    "mines"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "minotaur",
+   "version": "1.0",
+   "description": "Minotaur, a text adventure inside MyNOS: you are a message sent to read a file; the registry, the disk, its interrupt, and the Minotaur who keeps the ports",
+   "license": "MIT",
+   "archive": "packages/minotaur-1.0-7cbef03e4f31.tar",
+   "size": 286720,
+   "blake2b-256": "7cbef03e4f31e370e2c094b3568e798b831c182948b6ab2aca5efc30e2748902",
+   "mynos": "2.0.1+460-fs-f76af545",
+   "category": "games",
+   "depends": [],
+   "programs": [
+    "minotaur"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "msx",
+   "version": "2.7",
+   "description": "An MSX1 or an MSX2, in a window and as a service (emu/1: msx<pid>, msx2<pid>): cartridges (MegaROMs too), the TMS9918A or the V9938, the PSG and the Konami SCC, on the MSX2 a memory mapper and the clock; C-BIOS with it, a real BIOS if you have one; a game with it (msx westen); type msx or msx2 [cartridge.rom]",
+   "license": "MIT; C-BIOS: BSD; the game: Apache-2.0",
+   "archive": "packages/msx-2.7-a2b0812019d3.tar",
+   "size": 1085440,
+   "blake2b-256": "a2b0812019d3a3936313497bbc67cac46600efb48e663ff21e7ea9b3b2590397",
+   "mynos": "2.0.1+460-fs-f76af545",
+   "category": "emulators",
+   "depends": [],
+   "programs": [
+    "msx",
+    "msx2"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "nettools",
+   "version": "1.12",
+   "description": "Network commands: ssh, scp and sshd (SSH 2 and SFTP, compatible with OpenSSH: Ed25519 keys, ChaCha20-Poly1305; sshd forwards local ports, ssh -L), ssh-keygen; ipcd and ipc: the services of another MyNOS, over SSH; nc, dig, sntp, whois, portscan; wg, WireGuard, and net, a MyNOS network over it (join, invite, members)",
+   "license": "MIT",
+   "archive": "packages/nettools-1.12-cc5b673ad4d2.tar",
+   "size": 1105920,
+   "blake2b-256": "cc5b673ad4d25cfaa34d54ab8977fcbe102f6321a8a6f3f1401cfb34d78577d9",
+   "mynos": "2.0.1+461-fs-d2412200",
+   "category": "internet",
+   "depends": [],
+   "programs": [
+    "ssh",
+    "scp",
+    "sshfs",
+    "sshd",
+    "ssh-keygen",
+    "nc",
+    "dig",
+    "sntp",
+    "whois",
+    "portscan",
+    "ipcd",
+    "ipc",
+    "wg",
+    "net"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "orpheus",
+   "version": "0.3",
+   "description": "Orpheus, the media player: music (MP3, Ogg, Opus, FLAC, AAC, WAV) and video (WebM, MP4: VP8, VP9, AV1, H.264) in a window, files of any length; title, artist and album; a folder or an M3U playlist, the next one at the end",
+   "license": "MIT",
+   "archive": "packages/orpheus-0.3-a93ccc9b4ad3.tar",
+   "size": 10967040,
+   "blake2b-256": "a93ccc9b4ad3722da12b2921b2ca08904d2d732bf445a9a4b21b89b23c990875",
+   "mynos": "2.0.1+458-fs-ec4c1108-dirty",
+   "category": "multimedia",
+   "depends": [],
+   "programs": [
+    "orpheus"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "paint",
+   "version": "1.1",
+   "description": "Drawing with the mouse, in a window: pencil, brush, shapes, fill; pictures saved as PNG, opened from PNG, BMP, PPM",
+   "license": "MIT",
+   "archive": "packages/paint-1.1-7229b70acbf9.tar",
+   "size": 501760,
+   "blake2b-256": "7229b70acbf9490afbf5598f67a42e69299ba2e1b8f0f7dd6172d721fa40cff6",
+   "mynos": "2.0.1+458-fs-ec4c1108-dirty",
+   "category": "multimedia",
+   "depends": [],
+   "programs": [
+    "paint"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "scheme",
+   "version": "1.0",
+   "description": "Scheme (R5RS), OCS by Ville-Pertti Keinonen: a read-eval-print loop, or scheme FILE.scm; exact numbers on Num",
+   "license": "BSD-2-Clause",
+   "archive": "packages/scheme-1.0-5cd2dc218465.tar",
+   "size": 737280,
+   "blake2b-256": "5cd2dc218465b9bf7dda38dab2a1c60d851fbc8c1c35f04748d22f0750dabee0",
+   "mynos": "2.0.1+460-fs-f76af545",
+   "category": "programming",
+   "depends": [],
+   "programs": [
+    "scheme"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "snake",
+   "version": "1.0",
+   "description": "Snake, in a window: eat the apples, grow, and do not bite yourself or the walls; the arrows turn",
+   "license": "MIT",
+   "archive": "packages/snake-1.0-b02b0b0350ec.tar",
+   "size": 440320,
+   "blake2b-256": "b02b0b0350ecb6e99ac45db0ba1a48c9971a31771666b4b6e8c0ae0cb7692ae0",
+   "mynos": "2.0.1+458-fs-ec4c1108-dirty",
+   "category": "games",
+   "depends": [],
+   "programs": [
+    "snake"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "solitaire",
+   "version": "1.0",
+   "description": "Klondike patience, in a window: drag the cards, or click one and it goes where it can; Undo, and Auto for the end",
+   "license": "MIT",
+   "archive": "packages/solitaire-1.0-9548617951ea.tar",
+   "size": 450560,
+   "blake2b-256": "9548617951ea8a02ee57af985f7f0a4ff4df09f7bfef0c271899a517c3b4fba9",
+   "mynos": "2.0.1+458-fs-ec4c1108-dirty",
+   "category": "games",
+   "depends": [],
+   "programs": [
+    "solitaire"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "studio",
+   "version": "1.6",
+   "description": "MyNOS Studio: an editor for OCaml in MyNOS, a service itself (ide/1) that its agent uses; build and run inside MyNOS, completion from the running services, run under the event recorder, services of your own",
+   "license": "MIT",
+   "archive": "packages/studio-1.6-2a47711c1892.tar",
+   "size": 737280,
+   "blake2b-256": "2a47711c1892de8cf7dd90c333c07ab3aaea8fc99a595951e78319714731ef22",
+   "mynos": "2.0.1+465-fs-d7fa71c6",
+   "category": "programming",
+   "depends": [],
+   "programs": [
+    "studio"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "sudoku",
+   "version": "1.0",
+   "description": "Sudoku, in a window: puzzles made on the spot, each with one solution, at three levels; hints, and the solution",
+   "license": "MIT",
+   "archive": "packages/sudoku-1.0-594d307cdc48.tar",
+   "size": 440320,
+   "blake2b-256": "594d307cdc48932a6464b25399393b8bac3008c1d974b48fb0f56b7c69cea842",
+   "mynos": "2.0.1+458-fs-ec4c1108-dirty",
+   "category": "games",
+   "depends": [],
+   "programs": [
+    "sudoku"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "sysmonitor",
+   "version": "1.2",
+   "description": "The system at work, in a window: CPU and memory with their graphs, the disks, the processes (CPU, memory, threads, page faults), ending one",
+   "license": "MIT",
+   "archive": "packages/sysmonitor-1.2-2435c80b3131.tar",
+   "size": 491520,
+   "blake2b-256": "2435c80b313182f1de1170f7207c28ac8ca6ed7579f963f8b01801dca55c426e",
+   "mynos": "2.0.1+458-fs-ec4c1108-dirty",
+   "category": "system",
+   "depends": [],
+   "programs": [
+    "sysmonitor"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "utils",
+   "version": "1.5",
+   "description": "Commands for text and files: grep, wc, head, tail, sort, uniq, find, du, hexdump, tree, clip; top and htop, the processes at work",
+   "license": "MIT",
+   "archive": "packages/utils-1.5-5a8ab2a1a8fe.tar",
+   "size": 501760,
+   "blake2b-256": "5a8ab2a1a8fed103b1b052b13a9b798473f9835a4347756fd5dfa0b76b328457",
+   "mynos": "2.0.1+414-fs-ae8d623c-dirty",
+   "category": "system",
+   "depends": [],
+   "programs": [
+    "grep",
+    "wc",
+    "head",
+    "tail",
+    "sort",
+    "uniq",
+    "find",
+    "du",
+    "hexdump",
+    "tree",
+    "clip",
+    "top",
+    "htop"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "view",
+   "version": "1.0",
+   "description": "An image viewer, in a window: PNG, BMP, PPM, PGM, PBM; zoom, and the other images of the folder",
+   "license": "MIT",
+   "archive": "packages/view-1.0-0c7b456bccc6.tar",
+   "size": 491520,
+   "blake2b-256": "0c7b456bccc6843b876d155e61a9200531300a577c09eb93a44f445242a6a87b",
+   "mynos": "2.0.1+460-fs-f76af545",
+   "category": "multimedia",
+   "depends": [],
+   "programs": [
+    "view"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "wiki",
+   "version": "1.1",
+   "description": "Wikipedia in a window: search, read, follow the links, in any of its languages; wiki TERM prints an article in the terminal",
+   "license": "MIT",
+   "archive": "packages/wiki-1.1-bc56a7514ec5.tar",
+   "size": 583680,
+   "blake2b-256": "bc56a7514ec5427ab2fc04071779a269b6b6d0e3e44acae26f318d4fafc40511",
+   "mynos": "2.0.1+460-fs-f76af545",
+   "category": "internet",
+   "depends": [],
+   "programs": [
+    "wiki"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "windtree",
+   "version": "1.0",
+   "description": "A tree in the wind: a fractal tree under a night sky, written by the agent inside MyNOS (manual 20.6); the mouse sets the wind, q quits",
+   "license": "MIT",
+   "archive": "packages/windtree-1.0-85d30044752b.tar",
+   "size": 440320,
+   "blake2b-256": "85d30044752b96c37d1caa3df7c01a5a3245312532beb9fd3382a9be8085ecb7",
+   "mynos": "2.0.1+458-fs-ec4c1108-dirty",
+   "category": "demos",
+   "depends": [],
+   "programs": [
+    "windtree"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "zeta",
+   "version": "0.9",
+   "description": "Zeta, a language for Z80 games (MSX1, MSX2, ZX Spectrum 48K and 128K, from one source), and its compiler: zt build game.zt makes a cartridge or a snapshot; zt run plays it (msx, zxspectrum, zx128), zt test runs its scenarios on each machine, zt profile times it; MegaROMs with bank auto, the audio bank, Spectrum loading screens and ZX0-compressed pictures, the MSX2 bitmap worlds and hardware scrollers; The Rooms, Castle of Shadows, MSX Robotron, Starvein (an MSX1 cave shooter with SCC music) and Boot to Shell (a commented example for learners, on all four machines) among the examples; SPEC and LIBRARY say form by form what is built; zasm, a Z80 assembler",
+   "license": "MIT; the runtime: MIT (msxdsl); ZX0 (the compressor, the Spectrum decoder): BSD-3-Clause (Einar Saukas); the documentation: CC-BY-4.0",
+   "archive": "packages/zeta-0.9-6c74dc96082c.tar",
+   "size": 4229120,
+   "blake2b-256": "6c74dc96082c4254cb31e291c0582259e8e9dc22a7c5d4b1324a2cafabad5a9b",
+   "mynos": "2.0.1+458-fs-ec4c1108-dirty",
+   "category": "programming",
+   "depends": [
+    "msx"
+   ],
+   "programs": [
+    "zt",
+    "zasm"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "zmachine",
+   "version": "1.1",
+   "description": "A Z-machine interpreter: the interactive fiction of Infocom and of Inform (.z3, .z5, .z8), in a window or in the terminal",
+   "license": "MIT",
+   "archive": "packages/zmachine-1.1-791ae270fd2f.tar",
+   "size": 542720,
+   "blake2b-256": "791ae270fd2f96610bd53feb73a2bbc0a54dae6769ac9efb154a2a4f9eb849d2",
+   "mynos": "2.0.1+460-fs-f76af545",
+   "category": "games",
+   "depends": [],
+   "programs": [
+    "zmachine"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "zork1",
+   "version": "1.0",
+   "description": "Zork I: The Great Underground Empire (Infocom, 1980; release 119), the story file, played by zmachine; type zork1",
+   "license": "MIT",
+   "archive": "packages/zork1-1.0-e267aed75424.tar",
+   "size": 92160,
+   "blake2b-256": "e267aed754240222dd02361bddde8f84edcdc226d818bda1d7dd9cb054ee4bcb",
+   "mynos": "2.0.1+414-fs-ae8d623c-dirty",
+   "category": "games",
+   "depends": [
+    "zmachine"
+   ],
+   "programs": [
+    "zork1"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "zork2",
+   "version": "1.0",
+   "description": "Zork II: The Wizard of Frobozz (Infocom, 1981; release 63), the story file, played by zmachine; type zork2",
+   "license": "MIT",
+   "archive": "packages/zork2-1.0-9b3168702ef0.tar",
+   "size": 102400,
+   "blake2b-256": "9b3168702ef07f2a870879268e12302caee6d855ad93881cddb694753fd175ff",
+   "mynos": "2.0.1+414-fs-ae8d623c-dirty",
+   "category": "games",
+   "depends": [
+    "zmachine"
+   ],
+   "programs": [
+    "zork2"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "zork3",
+   "version": "1.0",
+   "description": "Zork III: The Dungeon Master (Infocom, 1982; release 25), the story file, played by zmachine; type zork3",
+   "license": "MIT",
+   "archive": "packages/zork3-1.0-6a846fc74452.tar",
+   "size": 102400,
+   "blake2b-256": "6a846fc744527556dbdd14ce0e75d299e3a635eec6f8909d928d07ba532bb787",
+   "mynos": "2.0.1+414-fs-ae8d623c-dirty",
+   "category": "games",
+   "depends": [
+    "zmachine"
+   ],
+   "programs": [
+    "zork3"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "zxspectrum",
+   "version": "1.6",
+   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes loaded at once, snapshots, the beeper, on the 128K its banks and the AY; two games with it (zxspectrum glazx, zxspectrum snake); type zxspectrum [file.tap], or zx128",
+   "license": "MIT; the ROM: Amstrad; the games: MIT",
+   "archive": "packages/zxspectrum-1.6-74e489a77a99.tar",
+   "size": 921600,
+   "blake2b-256": "74e489a77a991128148d63d75a712a3508e370f5ed9f1c37382af278e2f30594",
+   "mynos": "2.0.1+460-fs-f76af545",
+   "category": "emulators",
+   "depends": [],
+   "programs": [
+    "zxspectrum",
+    "zx128"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "qemacs",
+   "version": "6.5.2",
+   "revision": 3,
+   "description": "QEmacs, Quick Emacs, in the Terminal window: Emacs's keys, buffers and windows, M-x, macros, search and replace, a directory browser; syntax highlighting for some 55 languages (OCaml, C, Python, sh, Makefiles...) and Zeta; type qe FILE",
+   "license": "MIT",
+   "kind": "native",
+   "mynos": "2.0.1+479-fs-f80d9a39-dirty",
+   "category": "productivity",
+   "generation": "2.1",
+   "min_mynos": "2.1",
+   "depends": [],
+   "programs": [
+    "qe",
+    "qemacs"
+   ],
+   "archives": {
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-i386-69d738796006.tar.gz",
+     "size": 634898,
+     "blake2b-256": "69d738796006763acbbbf5c1c600d3937cfb84ca24f8209b69eca37e25be9165",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-x86_64-202acef72382.tar.gz",
+     "size": 594914,
+     "blake2b-256": "202acef72382a9262a3abce5c7a696ce0d952d74076295de9f9032e9652cf811",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-aarch64-64191aa6cdbb.tar.gz",
+     "size": 629268,
+     "blake2b-256": "64191aa6cdbb636d76fdff7a6553290e80ba42ee0b8eeb7f61a33ed76a0e7577",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "dosbox",
+   "version": "0.74-3",
+   "description": "DOSBox 0.74-3, a PC with DOS in a window: games and programs of the eighties and nineties, the Sound Blaster heard; C: is /home/user/dos; type dosbox",
+   "license": "GPL-2.0-or-later",
+   "kind": "native",
+   "mynos": "2.0.1+479-fs-f80d9a39-dirty",
+   "category": "emulators",
+   "generation": "2.1",
+   "min_mynos": "2.1",
+   "depends": [],
+   "programs": [
+    "dosbox"
+   ],
+   "archives": {
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/dosbox-0.74-3-i386-ff8fd3d4476a.tar.gz",
+     "size": 1365268,
+     "blake2b-256": "ff8fd3d4476ae97c114878894d7647403b17c7f360346242af01cb1e7d71c216",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/dosbox-0.74-3-x86_64-a4ee075581ba.tar.gz",
+     "size": 1377986,
+     "blake2b-256": "a4ee075581bafef4a5d818174c68f2ac11297938ea4f651b735b655b39029150",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/dosbox-0.74-3-aarch64-d8c3e0ab0fee.tar.gz",
+     "size": 1249694,
+     "blake2b-256": "d8c3e0ab0feeedb8f50da8dc388e14bde97324e562c292de0e4ebdbf5499a06e",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "scummvm",
+   "version": "2026.4.0",
+   "description": "ScummVM 2026.4.0: the adventure games of LucasArts, Revolution, Sierra... with the game files you have (Beneath a Steel Sky, Flight of the Amazon Queen, Lure of the Temptress are free); type scummvm",
+   "license": "GPL-3.0-or-later",
+   "kind": "native",
+   "mynos": "2.0.1+479-fs-f80d9a39-dirty",
+   "category": "emulators",
+   "generation": "2.1",
+   "min_mynos": "2.1",
+   "depends": [],
+   "programs": [
+    "scummvm"
+   ],
+   "archives": {
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-i386-1453a90c822a.tar.gz",
+     "size": 5601092,
+     "blake2b-256": "1453a90c822a98a49b6612b08a43827b7264fc71e8551e5ce517394106e16f66",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-x86_64-08af8ce44582.tar.gz",
+     "size": 5311485,
+     "blake2b-256": "08af8ce44582b44843b8c424ee2aeb1255cf70ee2b8878b294efe068b3f3cc86",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-aarch64-16cc66a59822.tar.gz",
+     "size": 5310583,
+     "blake2b-256": "16cc66a598225524a4100ebf4e6fd718095097d3b788ac2649ea9ba441d55ac9",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "ariadne",
+   "version": "0.12",
+   "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
+   "license": "MIT",
+   "kind": "native",
+   "mynos": "2.0.1+480-fs-eeaa69ef-dirty",
+   "category": "internet",
+   "generation": "2.1",
+   "min_mynos": "2.1",
+   "depends": [],
+   "programs": [
+    "ariadne"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.12-aarch64-907b15d08629.tar.gz",
+     "size": 5351119,
+     "blake2b-256": "907b15d08629f3bde221120998eab94b933660d98d6940f27238523acf23ca69",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.12-x86_64-9a97900046fd.tar.gz",
+     "size": 5046653,
+     "blake2b-256": "9a97900046fd7c11cfca2577f19a4e3e767e316251496e6074af1caa2a14e60a",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "camlboy",
+   "version": "1.4",
+   "description": "A Game Boy, in a window and as a service (emu/1: camlboy<pid>): CAMLBOY, the emulator in OCaml by linoscope; full speed under KVM or on a PC, a third of it in QEMU without KVM; a game with it (camlboy tobutobugirl)",
+   "license": "MIT; the game: MIT and CC-BY-4.0",
+   "kind": "native",
+   "mynos": "2.0.1+480-fs-eeaa69ef-dirty",
+   "category": "emulators",
+   "generation": "2.1",
+   "min_mynos": "2.1",
+   "depends": [],
+   "programs": [
+    "camlboy"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/camlboy-1.4-aarch64-59756cec92a0.tar.gz",
+     "size": 1836628,
+     "blake2b-256": "59756cec92a091ce4b58c79550df8a165635b51c72b53dd6a9b6fd02d9ece06d",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "msx",
+   "version": "2.7",
+   "description": "An MSX1 or an MSX2, in a window and as a service (emu/1: msx<pid>, msx2<pid>): cartridges (MegaROMs too), the TMS9918A or the V9938, the PSG and the Konami SCC, on the MSX2 a memory mapper and the clock; C-BIOS with it, a real BIOS if you have one; a game with it (msx westen); type msx or msx2 [cartridge.rom]",
+   "license": "MIT; C-BIOS: BSD; the game: Apache-2.0",
+   "kind": "native",
+   "mynos": "2.0.1+480-fs-eeaa69ef-dirty",
+   "category": "emulators",
+   "generation": "2.1",
+   "min_mynos": "2.1",
+   "depends": [],
+   "programs": [
+    "msx",
+    "msx2"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/msx-2.7-aarch64-385f1285add6.tar.gz",
+     "size": 1868256,
+     "blake2b-256": "385f1285add60b8d5693f3e1ba18b0807f05d0913164b7f9e70fa9c821c0dd8e",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "zxspectrum",
+   "version": "1.6",
+   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes loaded at once, snapshots, the beeper, on the 128K its banks and the AY; two games with it (zxspectrum glazx, zxspectrum snake); type zxspectrum [file.tap], or zx128",
+   "license": "MIT; the ROM: Amstrad; the games: MIT",
+   "kind": "native",
+   "mynos": "2.0.1+480-fs-eeaa69ef-dirty",
+   "category": "emulators",
+   "generation": "2.1",
+   "min_mynos": "2.1",
+   "depends": [],
+   "programs": [
+    "zxspectrum",
+    "zx128"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/zxspectrum-1.6-aarch64-1e71ca008b36.tar.gz",
+     "size": 1810595,
+     "blake2b-256": "1e71ca008b361b2ce310e64ceb0a695fef251d0205c31961041daac11bf8c227",
+     "compression": "gzip"
+    }
+   }
+  }
+ ]
+}
