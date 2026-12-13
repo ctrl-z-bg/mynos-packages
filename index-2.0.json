@@ -610,11 +610,11 @@
   {
    "name": "qemacs",
    "version": "6.5.2",
-   "revision": 5,
+   "revision": 6,
    "description": "QEmacs, Quick Emacs, in the Terminal window: Emacs's keys, buffers and windows, M-x, macros, search and replace, a directory browser; syntax highlighting for some 55 languages (OCaml, C, Python, sh, Makefiles...) and Zeta; type qe FILE",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.1+424-qemacs-5-7c443cd5",
+   "mynos": "2.0.1+424-qemacs-6-210c21bb",
    "category": "productivity",
    "generation": "2.0",
    "min_mynos": "2.0",
@@ -625,21 +625,21 @@
    ],
    "archives": {
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/qemacs-6.5.2-i386-ba7cf9d0f1da.tar.gz",
-     "size": 631535,
-     "blake2b-256": "ba7cf9d0f1da4eb9a81e97252fdf867ea007232796c14c02d711e368ea737d13",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/qemacs-6.5.2-i386-f0445d8a3c7c.tar.gz",
+     "size": 631537,
+     "blake2b-256": "f0445d8a3c7c8f882096ec887e1b415d4e451b12c31a30c79185da03254bc19a",
      "compression": "gzip"
     },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/qemacs-6.5.2-x86_64-1f4715f53bdb.tar.gz",
-     "size": 593218,
-     "blake2b-256": "1f4715f53bdb5a1f456f4c7f84be17595139c348a7449a5d8365b8b7cc618bee",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/qemacs-6.5.2-x86_64-9ff26f197945.tar.gz",
+     "size": 593220,
+     "blake2b-256": "9ff26f197945f68b479109840b8482cf1830c3f5205e42dad57072bfe50b786e",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/qemacs-6.5.2-aarch64-db5fd6659771.tar.gz",
-     "size": 626309,
-     "blake2b-256": "db5fd66597711985752a44d81818bdae7b2d61ec6e3a175feea642166b8fff6e",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.0/qemacs-6.5.2-aarch64-35acfe437a04.tar.gz",
+     "size": 626310,
+     "blake2b-256": "35acfe437a04d6c95a39f00c0082960c26e6258214dca4fd3b3d77527a2e7d5f",
      "compression": "gzip"
     }
    }
