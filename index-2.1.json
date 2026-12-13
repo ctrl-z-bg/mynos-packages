@@ -505,13 +505,13 @@
   },
   {
    "name": "zeta",
-   "version": "0.9",
-   "description": "Zeta, a language for Z80 games (MSX1, MSX2, ZX Spectrum 48K and 128K, from one source), and its compiler: zt build game.zt makes a cartridge or a snapshot; zt run plays it (msx, zxspectrum, zx128), zt test runs its scenarios on each machine, zt profile times it; MegaROMs with bank auto, the audio bank, Spectrum loading screens and ZX0-compressed pictures, the MSX2 bitmap worlds and hardware scrollers; The Rooms, Castle of Shadows, MSX Robotron, Starvein (an MSX1 cave shooter with SCC music) and Boot to Shell (a commented example for learners, on all four machines) among the examples; SPEC and LIBRARY say form by form what is built; zasm, a Z80 assembler",
+   "version": "0.10",
+   "description": "Zeta, a language for Z80 games (MSX1, MSX2, ZX Spectrum 48K and 128K, from one source), and its compiler: zt build game.zt makes a cartridge or a snapshot; zt run plays it (msx, zxspectrum, zx128), zt test runs its scenarios on each machine, zt profile times it; MegaROMs with bank auto, the audio bank, Spectrum loading screens and ZX0-compressed pictures, the MSX2 bitmap worlds and hardware scrollers, the Spectrum isometric rooms; AY songs with tones (Vortex Tracker samples), an echo, packed with ZX0; The Rooms, Castle of Shadows, MSX Robotron, Starvein (an MSX1 cave shooter with SCC music) and Boot to Shell (a commented example for learners, on all four machines) among the examples; SPEC and LIBRARY say form by form what is built; zasm, a Z80 assembler",
    "license": "MIT; the runtime: MIT (msxdsl); ZX0 (the compressor, the Spectrum decoder): BSD-3-Clause (Einar Saukas); the documentation: CC-BY-4.0",
-   "archive": "packages/zeta-0.9-6c74dc96082c.tar",
-   "size": 4229120,
-   "blake2b-256": "6c74dc96082c4254cb31e291c0582259e8e9dc22a7c5d4b1324a2cafabad5a9b",
-   "mynos": "2.0.1+458-fs-ec4c1108-dirty",
+   "archive": "packages/zeta-0.10-05bc52053722.tar",
+   "size": 4300800,
+   "blake2b-256": "05bc520537226187c267459cb13df6a06e50346b21c487a35054fccd1ff805d8",
+   "mynos": "2.0.1+540-knossos-0873ab7b",
    "category": "programming",
    "depends": [
     "msx"
@@ -612,11 +612,11 @@
   {
    "name": "qemacs",
    "version": "6.5.2",
-   "revision": 3,
+   "revision": 5,
    "description": "QEmacs, Quick Emacs, in the Terminal window: Emacs's keys, buffers and windows, M-x, macros, search and replace, a directory browser; syntax highlighting for some 55 languages (OCaml, C, Python, sh, Makefiles...) and Zeta; type qe FILE",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.1+479-fs-f80d9a39-dirty",
+   "mynos": "2.0.1+540-knossos-0873ab7b",
    "category": "productivity",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -627,21 +627,21 @@
    ],
    "archives": {
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-i386-69d738796006.tar.gz",
-     "size": 634898,
-     "blake2b-256": "69d738796006763acbbbf5c1c600d3937cfb84ca24f8209b69eca37e25be9165",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-i386-a5016e8ee693.tar.gz",
+     "size": 635039,
+     "blake2b-256": "a5016e8ee693972443b86ac021ba242ec2b37e139ce105617bc8eb69de03cbdd",
      "compression": "gzip"
     },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-x86_64-202acef72382.tar.gz",
-     "size": 594914,
-     "blake2b-256": "202acef72382a9262a3abce5c7a696ce0d952d74076295de9f9032e9652cf811",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-x86_64-6e0d1002aea1.tar.gz",
+     "size": 595334,
+     "blake2b-256": "6e0d1002aea1d259ee8f7bfb34983202021cb14002cb7eb2f5a523ba70dee47f",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-aarch64-64191aa6cdbb.tar.gz",
-     "size": 629268,
-     "blake2b-256": "64191aa6cdbb636d76fdff7a6553290e80ba42ee0b8eeb7f61a33ed76a0e7577",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-aarch64-60be17743e67.tar.gz",
+     "size": 629576,
+     "blake2b-256": "60be17743e67e6e331be5dfc984e3c144e40b228a5e3b8169fc34be1b485d0fa",
      "compression": "gzip"
     }
    }
