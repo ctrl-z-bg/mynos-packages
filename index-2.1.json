@@ -105,6 +105,35 @@
    }
   },
   {
+   "name": "ocamlopt",
+   "version": "5.5.2",
+   "description": "The OCaml native compiler for MyNOS (with GNU as and ld): pkg optimize and the Packages window compile packages to native code with it, often several times faster; ocamlopt prog.ml -o prog for your own programs",
+   "license": "OCaml: LGPL-2.1-only WITH OCaml-LGPL-linking-exception; GNU binutils: GPL-3.0-or-later; musl: MIT; libgcc: GPL-3.0-or-later WITH GCC-exception-3.1; MyNOS libraries: GPL-2.0-or-later",
+   "kind": "native",
+   "mynos": "2.0.1+594-e5652e1f",
+   "category": "programming",
+   "generation": "2.1",
+   "min_mynos": "2.1",
+   "depends": [],
+   "programs": [
+    "ocamlopt"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ocamlopt-5.5.2-x86_64-95009112e077.tar.gz",
+     "size": 11654844,
+     "blake2b-256": "95009112e0770d90092f932df5b78028cb7681425dbe67a706d08cb9bbad3b33",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ocamlopt-5.5.2-aarch64-4aa0e18217e3.tar.gz",
+     "size": 12344904,
+     "blake2b-256": "4aa0e18217e3df84fdde620b2dd9718bb6c9765fa8e32021935d743a0e521817",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
    "name": "basic",
    "version": "1.2",
    "description": "MyNOS BASIC: a home computer of 2026 in a window, Ready. and a screen editor, exact numbers, lists and dictionaries, graphics and sound",
