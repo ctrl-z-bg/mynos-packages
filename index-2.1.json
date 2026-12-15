@@ -357,13 +357,13 @@
   },
   {
    "name": "orpheus",
-   "version": "0.3",
+   "version": "0.4",
    "description": "Orpheus, the media player: music (MP3, Ogg, Opus, FLAC, AAC, WAV) and video (WebM, MP4: VP8, VP9, AV1, H.264) in a window, files of any length; title, artist and album; a folder or an M3U playlist, the next one at the end",
    "license": "MIT",
-   "archive": "packages/orpheus-0.3-a93ccc9b4ad3.tar",
-   "size": 10967040,
-   "blake2b-256": "a93ccc9b4ad3722da12b2921b2ca08904d2d732bf445a9a4b21b89b23c990875",
-   "mynos": "2.0.1+458-fs-ec4c1108-dirty",
+   "archive": "packages/orpheus-0.4-f5f3646ede33.tar",
+   "size": 10977280,
+   "blake2b-256": "f5f3646ede3335399984e672f806b231f2937857c3016af54344f393e3ec8d8e",
+   "mynos": "2.0.1+670-pubnext-28a03f5bbe",
    "category": "multimedia",
    "depends": [],
    "programs": [
