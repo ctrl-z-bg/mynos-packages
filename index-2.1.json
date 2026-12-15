@@ -61,10 +61,10 @@
    "version": "0.14",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
-   "archive": "packages/ariadne-0.14-64039c3e2378.tar",
-   "size": 9062400,
-   "blake2b-256": "64039c3e2378586ae08111ac3c9df72c2219d01902cbd598823b419520d6d31c",
-   "mynos": "2.0.1+703-next-22f41603",
+   "archive": "packages/ariadne-0.14-25ab0f9ba343.tar",
+   "size": 9072640,
+   "blake2b-256": "25ab0f9ba343c6bfa941d861d26fd2d9813c4e3f756587556238102250456f42",
+   "mynos": "2.0.1+724-next-92d60eb7",
    "category": "internet",
    "depends": [],
    "programs": [
@@ -778,7 +778,7 @@
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.1+703-next-22f41603",
+   "mynos": "2.0.1+724-next-92d60eb7",
    "category": "internet",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -788,15 +788,15 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.14-x86_64-a3af6fa30b7b.tar.gz",
-     "size": 5191631,
-     "blake2b-256": "a3af6fa30b7bd7495e9230620a053cca7087dd35cdce24e1d61501160f3769ed",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.14-x86_64-f1b0c14f75b5.tar.gz",
+     "size": 5193547,
+     "blake2b-256": "f1b0c14f75b50409897b6ee964a3c8422eef04dc80334f296947ebb4af5f3af7",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.14-aarch64-5a7edcac70e9.tar.gz",
-     "size": 5508755,
-     "blake2b-256": "5a7edcac70e9deeeb2fc3377281be7f30bae4ac0d2630d7a55b26ce81d2beb3d",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.14-aarch64-dc59ced80689.tar.gz",
+     "size": 5512996,
+     "blake2b-256": "dc59ced80689eedb6aa0f956efca950127a496be4f21d311682d25175ccc4a38",
      "compression": "gzip"
     }
    }
