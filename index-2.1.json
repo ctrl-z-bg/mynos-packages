@@ -561,13 +561,13 @@
   },
   {
    "name": "zeta",
-   "version": "0.11",
-   "description": "Zeta, a language for Z80 games (MSX1, MSX2, ZX Spectrum 48K and 128K, from one source), and its compiler: zt build game.zt makes a cartridge or a snapshot; zt run plays it (msx, zxspectrum, zx128), zt test runs its scenarios on each machine, zt profile times it; MegaROMs with bank auto, the audio bank, Spectrum loading screens and ZX0-compressed pictures, the MSX2 bitmap worlds and hardware scrollers, the Spectrum isometric rooms; AY songs with tones (Vortex Tracker samples), an echo, packed with ZX0; cheats (a .pok beside the image, for the emulators poke screen); The Rooms, Castle of Shadows, MSX Robotron, Starvein (an MSX1 cave shooter with SCC music) and Boot to Shell (a commented example for learners, on all four machines) among the examples; SPEC and LIBRARY say form by form what is built; zasm, a Z80 assembler",
+   "version": "0.12",
+   "description": "Zeta, a language for Z80 games (MSX1, MSX2, ZX Spectrum 48K and 128K, from one source), and its compiler: zt build game.zt makes a cartridge or a snapshot; zt run plays it (msx, zxspectrum, zx128), zt test runs its scenarios on each machine, zt profile times it; MegaROMs with bank auto, the audio bank, Spectrum loading screens and ZX0-compressed pictures, turbo tapes (zt build --tzx: a loader of its own, a labyrinth drawn as it loads), the MSX2 bitmap worlds and hardware scrollers, the Spectrum isometric rooms; AY songs with tones (Vortex Tracker samples), an echo, packed with ZX0; cheats (a .pok beside the image, for the emulators poke screen); The Rooms, Castle of Shadows, MSX Robotron, Starvein (an MSX1 cave shooter with SCC music) and Boot to Shell (a commented example for learners, on all four machines) among the examples; SPEC and LIBRARY say form by form what is built; zasm, a Z80 assembler",
    "license": "MIT; the runtime: MIT (msxdsl); ZX0 (the compressor, the Spectrum decoder): BSD-3-Clause (Einar Saukas); the documentation: CC-BY-4.0",
-   "archive": "packages/zeta-0.11-e51d4afa9dab.tar",
-   "size": 4311040,
-   "blake2b-256": "e51d4afa9dabb8832649a7207498fd010539e611dcf49ce57713b237f3a73153",
-   "mynos": "2.0.1+581-c8e8f9f7",
+   "archive": "packages/zeta-0.12-d401e96a8173.tar",
+   "size": 4382720,
+   "blake2b-256": "d401e96a8173f1e63db9ede4f6710a33a7147a76bed2d2eb6446c5c6178f5155",
+   "mynos": "2.0.1+784-pub-30bf1915",
    "category": "programming",
    "depends": [
     "msx"
@@ -650,13 +650,13 @@
   },
   {
    "name": "zxspectrum",
-   "version": "1.7",
-   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes loaded at once, snapshots, the beeper, on the 128K its banks and the AY; pokes from a .pok beside the game (F2); two games with it (zxspectrum glazx, zxspectrum snake); type zxspectrum [file.tap], or zx128",
+   "version": "1.8",
+   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes (.tap, .tzx, turbo loaders too) played or loaded at once, snapshots, RZX recordings, the beeper, on the 128K its banks and the AY; pokes from a .pok beside the game (F2); two games with it (zxspectrum glazx, zxspectrum snake); type zxspectrum [file.tap|.tzx], or zx128",
    "license": "MIT; the ROM: Amstrad; the games: MIT",
-   "archive": "packages/zxspectrum-1.7-f52a022fa33a.tar",
-   "size": 962560,
-   "blake2b-256": "f52a022fa33a63efdcde082e366ffb10ec9fb9faaaec3e569e51f3c8ff0086d7",
-   "mynos": "2.0.1+581-c8e8f9f7",
+   "archive": "packages/zxspectrum-1.8-4316c93215a7.tar",
+   "size": 1044480,
+   "blake2b-256": "4316c93215a72f21325f4e13cb59afb2bd8b06719ddce5b0ff3ae197914725ca",
+   "mynos": "2.0.1+784-pub-30bf1915",
    "category": "emulators",
    "depends": [],
    "programs": [
@@ -668,11 +668,11 @@
   {
    "name": "qemacs",
    "version": "6.5.2",
-   "revision": 6,
+   "revision": 7,
    "description": "QEmacs, Quick Emacs, in the Terminal window: Emacs's keys, buffers and windows, M-x, macros, search and replace, a directory browser; syntax highlighting for some 55 languages (OCaml, C, Python, sh, Makefiles...) and Zeta; type qe FILE",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.1+581-c8e8f9f7",
+   "mynos": "2.0.1+784-pub-30bf1915",
    "category": "productivity",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -683,21 +683,21 @@
    ],
    "archives": {
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-i386-ac14a922441a.tar.gz",
-     "size": 635033,
-     "blake2b-256": "ac14a922441aef1fab30d09a9fc28f07ac08007c1aeea7ce0aae0212456cac3c",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-i386-f8c6a5fdaa41.tar.gz",
+     "size": 635042,
+     "blake2b-256": "f8c6a5fdaa413af3edfb2e77a9353da2d50a8177bfe581258dc77c0d355deb05",
      "compression": "gzip"
     },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-x86_64-d2206f9dc291.tar.gz",
-     "size": 595332,
-     "blake2b-256": "d2206f9dc291f30897399139fd7d46806e593ec4dbc10defc4ca6855b46c9369",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-x86_64-03ae75dd6069.tar.gz",
+     "size": 595339,
+     "blake2b-256": "03ae75dd606976b70af5fe0d972f7fbab4e723ee6079516db6315d016c193ad0",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-aarch64-16362c35084c.tar.gz",
-     "size": 629570,
-     "blake2b-256": "16362c35084cad8bfae646d13d7cdcb6f5a5472ac4f888377f27a86939aa5a48",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-aarch64-c4a6c2d35e6a.tar.gz",
+     "size": 629577,
+     "blake2b-256": "c4a6c2d35e6a60b26c6b612b51aeda9f4603411376366599e800950c99cb86fd",
      "compression": "gzip"
     }
    }
@@ -850,11 +850,11 @@
   },
   {
    "name": "zxspectrum",
-   "version": "1.7",
-   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes loaded at once, snapshots, the beeper, on the 128K its banks and the AY; pokes from a .pok beside the game (F2); two games with it (zxspectrum glazx, zxspectrum snake); type zxspectrum [file.tap], or zx128",
+   "version": "1.8",
+   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes (.tap, .tzx, turbo loaders too) played or loaded at once, snapshots, RZX recordings, the beeper, on the 128K its banks and the AY; pokes from a .pok beside the game (F2); two games with it (zxspectrum glazx, zxspectrum snake); type zxspectrum [file.tap|.tzx], or zx128",
    "license": "MIT; the ROM: Amstrad; the games: MIT",
    "kind": "native",
-   "mynos": "2.0.1+581-c8e8f9f7",
+   "mynos": "2.0.1+784-pub-30bf1915",
    "category": "emulators",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -865,9 +865,9 @@
    ],
    "archives": {
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/zxspectrum-1.7-aarch64-3717cf3abc26.tar.gz",
-     "size": 1869064,
-     "blake2b-256": "3717cf3abc26bd3c8ac5dfa4eeb043ee8ba62251473ddbe8c5cd9802a50cf7bf",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/zxspectrum-1.8-aarch64-bab575899480.tar.gz",
+     "size": 1916237,
+     "blake2b-256": "bab575899480aeda6285e3713c2e5ef330ed105a099efff1d27c689ec4ad7d8f",
      "compression": "gzip"
     }
    }
