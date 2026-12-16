@@ -58,13 +58,13 @@
   },
   {
    "name": "ariadne",
-   "version": "0.14",
+   "version": "0.15",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
-   "archive": "packages/ariadne-0.14-25ab0f9ba343.tar",
-   "size": 9072640,
-   "blake2b-256": "25ab0f9ba343c6bfa941d861d26fd2d9813c4e3f756587556238102250456f42",
-   "mynos": "2.0.1+724-next-92d60eb7",
+   "archive": "packages/ariadne-0.15-9afde3f803ab.tar",
+   "size": 9164800,
+   "blake2b-256": "9afde3f803ab0cb0573bcdf4de8dc60ba0292cf002e3ed56a132c6a9897c7d0d",
+   "mynos": "2.0.1+790-next-6a75ec96",
    "category": "internet",
    "depends": [],
    "programs": [
@@ -774,11 +774,11 @@
   },
   {
    "name": "ariadne",
-   "version": "0.14",
+   "version": "0.15",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.1+724-next-92d60eb7",
+   "mynos": "2.0.1+790-next-6a75ec96",
    "category": "internet",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -788,15 +788,15 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.14-x86_64-f1b0c14f75b5.tar.gz",
-     "size": 5193547,
-     "blake2b-256": "f1b0c14f75b50409897b6ee964a3c8422eef04dc80334f296947ebb4af5f3af7",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.15-x86_64-44c0c539f506.tar.gz",
+     "size": 5238701,
+     "blake2b-256": "44c0c539f506112560f0d7f311c7ae7b261b8e14a20d960bf4e2098adae33b41",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.14-aarch64-dc59ced80689.tar.gz",
-     "size": 5512996,
-     "blake2b-256": "dc59ced80689eedb6aa0f956efca950127a496be4f21d311682d25175ccc4a38",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.15-aarch64-984aae75ec4b.tar.gz",
+     "size": 5562627,
+     "blake2b-256": "984aae75ec4be6fbd599b65118cfb14984eea4a6c8e7e917f64e0ff3aee99985",
      "compression": "gzip"
     }
    }
@@ -874,13 +874,13 @@
   },
   {
    "name": "pdf",
-   "version": "0.1",
+   "version": "0.2",
    "description": "A PDF reader, in a window: text, pictures, drawings, fonts embedded or not, encrypted files; zoom, links",
    "license": "MIT",
-   "archive": "packages/pdf-0.1-eaed5c626396.tar",
-   "size": 1208320,
-   "blake2b-256": "eaed5c62639688e383fffdebc3472c3e2ff0d4876f18d7a611142c9a8dab198a",
-   "mynos": "2.0.1+741-browser-f0373946",
+   "archive": "packages/pdf-0.2-e0ded358e0ba.tar",
+   "size": 1218560,
+   "blake2b-256": "e0ded358e0ba8de0f2d42adc60412a8d3d574a02a9ff368a81a8a20c0e4195fd",
+   "mynos": "2.0.1+790-next-6a75ec96",
    "category": "productivity",
    "depends": [],
    "programs": [
@@ -890,11 +890,11 @@
   },
   {
    "name": "pdf",
-   "version": "0.1",
+   "version": "0.2",
    "description": "A PDF reader, in a window: text, pictures, drawings, fonts embedded or not, encrypted files; zoom, links",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.1+741-browser-f0373946",
+   "mynos": "2.0.1+790-next-6a75ec96",
    "category": "productivity",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -904,15 +904,15 @@
    ],
    "archives": {
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/pdf-0.1-aarch64-48e76118e6fe.tar.gz",
-     "size": 1933677,
-     "blake2b-256": "48e76118e6fe8ca0b62489ceaf11a4cbf485cc4e425afe60e30754e95679a028",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/pdf-0.2-aarch64-f3a1af045ab6.tar.gz",
+     "size": 1943115,
+     "blake2b-256": "f3a1af045ab639d0d2fb491519df147790b6ceeb4c44fd4193dc176b39ab2990",
      "compression": "gzip"
     },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/pdf-0.1-x86_64-140b97c85bb6.tar.gz",
-     "size": 1857662,
-     "blake2b-256": "140b97c85bb6baf8f1c93a96fe6fea73357bd719954fd12c0555e4838849f8a4",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/pdf-0.2-x86_64-25227ceb1389.tar.gz",
+     "size": 1866972,
+     "blake2b-256": "25227ceb1389dbfee72ed48f1619e202a8c0641441c15927aff9a6816b3151cd",
      "compression": "gzip"
     }
    }
