@@ -78,62 +78,6 @@
    "min_mynos": "2.1"
   },
   {
-   "name": "jsd-v8",
-   "version": "0.2",
-   "description": "JavaScript by V8, for Ariadne: heavy pages respond sooner than with the built-in engine (jsd, QuickJS), with more memory used; pkg use js jsd goes back to the built-in one",
-   "license": "GPL-2.0-or-later; V8: BSD-3-Clause; ICU: Unicode-3.0; mbedTLS: Apache-2.0 OR GPL-2.0-or-later",
-   "kind": "native",
-   "mynos": "2.0.1+586-jsd-v8-21-c2ea0b42",
-   "category": "internet",
-   "generation": "2.1",
-   "min_mynos": "2.1",
-   "depends": [],
-   "programs": [],
-   "archives": {
-    "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/jsd-v8-0.2-x86_64-b6329d29c162.tar.gz",
-     "size": 17309333,
-     "blake2b-256": "b6329d29c162abaef670f57e3889f2299c0430c7c7a7ac04b6f891bb80fffdf0",
-     "compression": "gzip"
-    },
-    "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/jsd-v8-0.2-aarch64-dffa0d5d2cfe.tar.gz",
-     "size": 16652731,
-     "blake2b-256": "dffa0d5d2cfe7fb734608956602ebe24039b430b7034acc1ddcba7b7310703a3",
-     "compression": "gzip"
-    }
-   }
-  },
-  {
-   "name": "ocamlopt",
-   "version": "5.5.2",
-   "description": "The OCaml native compiler for MyNOS (with GNU as and ld): pkg optimize and the Packages window compile packages to native code with it, often several times faster; ocamlopt prog.ml -o prog for your own programs",
-   "license": "OCaml: LGPL-2.1-only WITH OCaml-LGPL-linking-exception; GNU binutils: GPL-3.0-or-later; musl: MIT; libgcc: GPL-3.0-or-later WITH GCC-exception-3.1; MyNOS libraries: GPL-2.0-or-later",
-   "kind": "native",
-   "mynos": "2.0.1+594-e5652e1f",
-   "category": "programming",
-   "generation": "2.1",
-   "min_mynos": "2.1",
-   "depends": [],
-   "programs": [
-    "ocamlopt"
-   ],
-   "archives": {
-    "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ocamlopt-5.5.2-x86_64-95009112e077.tar.gz",
-     "size": 11654844,
-     "blake2b-256": "95009112e0770d90092f932df5b78028cb7681425dbe67a706d08cb9bbad3b33",
-     "compression": "gzip"
-    },
-    "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ocamlopt-5.5.2-aarch64-4aa0e18217e3.tar.gz",
-     "size": 12344904,
-     "blake2b-256": "4aa0e18217e3df84fdde620b2dd9718bb6c9765fa8e32021935d743a0e521817",
-     "compression": "gzip"
-    }
-   }
-  },
-  {
    "name": "basic",
    "version": "1.2",
    "description": "MyNOS BASIC: a home computer of 2026 in a window, Ready. and a screen editor, exact numbers, lists and dictionaries, graphics and sound",
@@ -199,13 +143,13 @@
   },
   {
    "name": "camlboy",
-   "version": "1.4",
-   "description": "A Game Boy, in a window and as a service (emu/1: camlboy<pid>): CAMLBOY, the emulator in OCaml by linoscope; full speed under KVM or on a PC, a third of it in QEMU without KVM; a game with it (camlboy tobutobugirl)",
+   "version": "1.5",
+   "description": "A Game Boy, in a window and as a service (emu/1: camlboy<pid>): CAMLBOY, the emulator in OCaml by linoscope; full speed under KVM or on a PC, a third of it in QEMU without KVM; its picture crisp, as on a television (scanlines) or an LCD (the Video menu); a game with it (camlboy tobutobugirl)",
    "license": "MIT; the game: MIT and CC-BY-4.0",
-   "archive": "packages/camlboy-1.4-47e867a989b5.tar",
-   "size": 1208320,
-   "blake2b-256": "47e867a989b55ca95284f5da6178c6835b20149737df18dd6aecfa8ebd5d72cc",
-   "mynos": "2.0.1+460-fs-f76af545",
+   "archive": "packages/camlboy-1.5-ed679335eb28.tar",
+   "size": 1269760,
+   "blake2b-256": "ed679335eb28c10dfea74b6761a49bc12915c0d70933bd5efd03fe9c0a0c2f7e",
+   "mynos": "2.0.1+1057-pub-78d1b3a35",
    "category": "emulators",
    "depends": [],
    "programs": [
@@ -311,13 +255,13 @@
   },
   {
    "name": "msx",
-   "version": "2.8",
-   "description": "An MSX1 or an MSX2, in a window and as a service (emu/1: msx<pid>, msx2<pid>): cartridges (MegaROMs too), the TMS9918A or the V9938, the PSG and the Konami SCC, on the MSX2 a memory mapper and the clock; pokes from a .pok beside the game (F2); C-BIOS with it, a real BIOS if you have one; a game with it (msx westen); type msx or msx2 [cartridge.rom]",
+   "version": "2.9",
+   "description": "An MSX1 or an MSX2, in a window and as a service (emu/1: msx<pid>, msx2<pid>): cartridges (MegaROMs too), the TMS9918A or the V9938, the PSG and the Konami SCC, on the MSX2 a memory mapper and the clock; pokes from a .pok beside the game (F2); C-BIOS with it, a real BIOS if you have one; its picture crisp, as on a television (scanlines) or an LCD (the Video menu); a game with it (msx westen); type msx or msx2 [cartridge.rom]",
    "license": "MIT; C-BIOS: BSD; the game: Apache-2.0",
-   "archive": "packages/msx-2.8-0708eebb6d88.tar",
-   "size": 1126400,
-   "blake2b-256": "0708eebb6d8890613ba4de201b603e928c40e6bd4d83224ecb77275a747d6baf",
-   "mynos": "2.0.1+581-c8e8f9f7",
+   "archive": "packages/msx-2.9-5107dceb87f8.tar",
+   "size": 1198080,
+   "blake2b-256": "5107dceb87f89aa963f8b8f1e28a635a470d352c3075655387619bb7760f7c0f",
+   "mynos": "2.0.1+1057-pub-78d1b3a35",
    "category": "emulators",
    "depends": [],
    "programs": [
@@ -650,13 +594,13 @@
   },
   {
    "name": "zxspectrum",
-   "version": "1.8",
-   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes (.tap, .tzx, turbo loaders too) played or loaded at once, snapshots, RZX recordings, the beeper, on the 128K its banks and the AY; pokes from a .pok beside the game (F2); two games with it (zxspectrum glazx, zxspectrum snake); type zxspectrum [file.tap|.tzx], or zx128",
+   "version": "1.9",
+   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes (.tap, .tzx, turbo loaders too) played or loaded at once, snapshots, RZX recordings, the beeper, on the 128K its banks and the AY; pokes from a .pok beside the game (F2); two games with it (zxspectrum glazx, zxspectrum snake); its picture crisp, as on a television (scanlines) or an LCD (the Video menu); type zxspectrum [file.tap|.tzx], or zx128",
    "license": "MIT; the ROM: Amstrad; the games: MIT",
-   "archive": "packages/zxspectrum-1.8-4316c93215a7.tar",
-   "size": 1044480,
-   "blake2b-256": "4316c93215a72f21325f4e13cb59afb2bd8b06719ddce5b0ff3ae197914725ca",
-   "mynos": "2.0.1+784-pub-30bf1915",
+   "archive": "packages/zxspectrum-1.9-6a749e7fe137.tar",
+   "size": 1095680,
+   "blake2b-256": "6a749e7fe1378b3ae3c5d9b143d95f8cd43c3c8f748ef6ebfa426db72710de95",
+   "mynos": "2.0.1+1057-pub-78d1b3a35",
    "category": "emulators",
    "depends": [],
    "programs": [
@@ -664,6 +608,78 @@
     "zx128"
    ],
    "min_mynos": "2.1"
+  },
+  {
+   "name": "pdf",
+   "version": "0.2",
+   "description": "A PDF reader, in a window: text, pictures, drawings, fonts embedded or not, encrypted files; zoom, links",
+   "license": "MIT",
+   "archive": "packages/pdf-0.2-e0ded358e0ba.tar",
+   "size": 1218560,
+   "blake2b-256": "e0ded358e0ba8de0f2d42adc60412a8d3d574a02a9ff368a81a8a20c0e4195fd",
+   "mynos": "2.0.1+790-next-6a75ec96",
+   "category": "productivity",
+   "depends": [],
+   "programs": [
+    "pdf"
+   ],
+   "min_mynos": "2.1"
+  },
+  {
+   "name": "jsd-v8",
+   "version": "0.2",
+   "description": "JavaScript by V8, for Ariadne: heavy pages respond sooner than with the built-in engine (jsd, QuickJS), with more memory used; pkg use js jsd goes back to the built-in one",
+   "license": "GPL-2.0-or-later; V8: BSD-3-Clause; ICU: Unicode-3.0; mbedTLS: Apache-2.0 OR GPL-2.0-or-later",
+   "kind": "native",
+   "mynos": "2.0.1+586-jsd-v8-21-c2ea0b42",
+   "category": "internet",
+   "generation": "2.1",
+   "min_mynos": "2.1",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/jsd-v8-0.2-x86_64-b6329d29c162.tar.gz",
+     "size": 17309333,
+     "blake2b-256": "b6329d29c162abaef670f57e3889f2299c0430c7c7a7ac04b6f891bb80fffdf0",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/jsd-v8-0.2-aarch64-dffa0d5d2cfe.tar.gz",
+     "size": 16652731,
+     "blake2b-256": "dffa0d5d2cfe7fb734608956602ebe24039b430b7034acc1ddcba7b7310703a3",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "ocamlopt",
+   "version": "5.5.2",
+   "description": "The OCaml native compiler for MyNOS (with GNU as and ld): pkg optimize and the Packages window compile packages to native code with it, often several times faster; ocamlopt prog.ml -o prog for your own programs",
+   "license": "OCaml: LGPL-2.1-only WITH OCaml-LGPL-linking-exception; GNU binutils: GPL-3.0-or-later; musl: MIT; libgcc: GPL-3.0-or-later WITH GCC-exception-3.1; MyNOS libraries: GPL-2.0-or-later",
+   "kind": "native",
+   "mynos": "2.0.1+594-e5652e1f",
+   "category": "programming",
+   "generation": "2.1",
+   "min_mynos": "2.1",
+   "depends": [],
+   "programs": [
+    "ocamlopt"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ocamlopt-5.5.2-x86_64-95009112e077.tar.gz",
+     "size": 11654844,
+     "blake2b-256": "95009112e0770d90092f932df5b78028cb7681425dbe67a706d08cb9bbad3b33",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ocamlopt-5.5.2-aarch64-4aa0e18217e3.tar.gz",
+     "size": 12344904,
+     "blake2b-256": "4aa0e18217e3df84fdde620b2dd9718bb6c9765fa8e32021935d743a0e521817",
+     "compression": "gzip"
+    }
+   }
   },
   {
    "name": "qemacs",
@@ -871,22 +887,6 @@
      "compression": "gzip"
     }
    }
-  },
-  {
-   "name": "pdf",
-   "version": "0.2",
-   "description": "A PDF reader, in a window: text, pictures, drawings, fonts embedded or not, encrypted files; zoom, links",
-   "license": "MIT",
-   "archive": "packages/pdf-0.2-e0ded358e0ba.tar",
-   "size": 1218560,
-   "blake2b-256": "e0ded358e0ba8de0f2d42adc60412a8d3d574a02a9ff368a81a8a20c0e4195fd",
-   "mynos": "2.0.1+790-next-6a75ec96",
-   "category": "productivity",
-   "depends": [],
-   "programs": [
-    "pdf"
-   ],
-   "min_mynos": "2.1"
   },
   {
    "name": "pdf",
