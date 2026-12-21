@@ -505,13 +505,13 @@
   },
   {
    "name": "zeta",
-   "version": "0.13",
+   "version": "0.14",
    "description": "Zeta, a language for Z80 games (MSX1, MSX2, ZX Spectrum 48K and 128K, from one source), and its compiler: zt build game.zt makes a cartridge or a snapshot; zt run plays it (msx, zxspectrum, zx128), zt test runs its scenarios on each machine, zt profile times it; MegaROMs with bank auto, the audio bank, Spectrum loading screens and ZX0-compressed pictures, turbo tapes (zt build --tzx: a loader of its own, a labyrinth drawn as it loads), the MSX2 bitmap worlds and hardware scrollers, the Spectrum isometric rooms; AY songs with tones (Vortex Tracker samples), an echo, packed with ZX0; cheats (a .pok beside the image, for the emulators poke screen); The Rooms, Castle of Shadows, MSX Robotron, Starvein (an MSX1 cave shooter with SCC music) and Boot to Shell (a commented example for learners, on all four machines) among the examples; Knossos (Theseus and the Minotaur, for the 128K) built, in games: a snapshot (.z80), a tape (.tap) and a turbo tape (.tzx), its cheats (.pok); SPEC and LIBRARY say form by form what is built; zasm, a Z80 assembler",
    "license": "MIT; the runtime: MIT (msxdsl); ZX0 (the compressor, the Spectrum decoder): BSD-3-Clause (Einar Saukas); the documentation: CC-BY-4.0",
-   "archive": "packages/zeta-0.13-1efa04bc7816.tar",
+   "archive": "packages/zeta-0.14-3a43e3fa1b76.tar",
    "size": 4833280,
-   "blake2b-256": "1efa04bc7816cb58e75e1bedb5dcc9b0a572bd5582d953c40557736b512b0bed",
-   "mynos": "2.0.1+1184-zpub-41637964",
+   "blake2b-256": "3a43e3fa1b769a00029106d7bedc257930ca519050cde15043f5eba3a8bc523c",
+   "mynos": "2.0.1+1193-zpub-b96d03c8",
    "category": "programming",
    "depends": [
     "msx"
