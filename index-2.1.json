@@ -916,6 +916,36 @@
      "compression": "gzip"
     }
    }
+  },
+  {
+   "name": "qemu",
+   "version": "11.2.0",
+   "description": "QEMU 11.2.0, a whole PC (32 or 64 bits) in a window: boots the disks and CDs of other systems, with VGA, sound and network; all emulated, so slower than the real machine; type qemu-system-x86_64 -cdrom FILE",
+   "license": "GPL-2.0-only",
+   "kind": "native",
+   "mynos": "2.0.1+1235-next-c6e93c38",
+   "category": "emulators",
+   "generation": "2.1",
+   "min_mynos": "2.1",
+   "depends": [],
+   "programs": [
+    "qemu-system-x86_64",
+    "qemu-img"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemu-11.2.0-x86_64-0603af261d51.tar.gz",
+     "size": 7563243,
+     "blake2b-256": "0603af261d5130e417a6f05f189f2f29bb9d16cdc2c9980ebca7fa6b4d0c023f",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemu-11.2.0-aarch64-b7abef664b30.tar.gz",
+     "size": 7499829,
+     "blake2b-256": "b7abef664b30fc6ca5d67f24d0999e422aa8375694eddcb973c10115c4d3470a",
+     "compression": "gzip"
+    }
+   }
   }
  ]
 }
