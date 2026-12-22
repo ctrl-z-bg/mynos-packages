@@ -920,10 +920,11 @@
   {
    "name": "qemu",
    "version": "11.2.0",
-   "description": "QEMU 11.2.0, a whole PC (32 or 64 bits) in a window: boots the disks and CDs of other systems, with VGA, sound and network; all emulated, so slower than the real machine; type qemu-system-x86_64 -cdrom FILE",
+   "revision": 1,
+   "description": "QEMU 11.2.0, a whole PC (32 or 64 bits) in a window: boots the disks and CDs of other systems, with VGA, sound and microphone, network, and real USB devices lent to it (a newer MyNOS); all emulated, so slower than the real machine; type qemu-system-x86_64 -cdrom FILE",
    "license": "GPL-2.0-only",
    "kind": "native",
-   "mynos": "2.0.1+1235-next-c6e93c38",
+   "mynos": "2.0.1+1272-rel-483a5d10",
    "category": "emulators",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -934,15 +935,15 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemu-11.2.0-x86_64-0603af261d51.tar.gz",
-     "size": 7563243,
-     "blake2b-256": "0603af261d5130e417a6f05f189f2f29bb9d16cdc2c9980ebca7fa6b4d0c023f",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemu-11.2.0-x86_64-ca4f5e23a784.tar.gz",
+     "size": 7570680,
+     "blake2b-256": "ca4f5e23a784e8aa71aa106cc76b0cf5071c2fa26ad956ebe41a7a0c9bcca588",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemu-11.2.0-aarch64-b7abef664b30.tar.gz",
-     "size": 7499829,
-     "blake2b-256": "b7abef664b30fc6ca5d67f24d0999e422aa8375694eddcb973c10115c4d3470a",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemu-11.2.0-aarch64-6385382ecf14.tar.gz",
+     "size": 7505255,
+     "blake2b-256": "6385382ecf149de5d3a1472a379f547418cde09f8c1fec7f337a4cf8be4e59b8",
      "compression": "gzip"
     }
    }
