@@ -757,10 +757,11 @@
   {
    "name": "scummvm",
    "version": "2026.4.0",
+   "revision": 1,
    "description": "ScummVM 2026.4.0: the adventure games of LucasArts, Revolution, Sierra... with the game files you have (Beneath a Steel Sky, Flight of the Amazon Queen, Lure of the Temptress are free); type scummvm",
    "license": "GPL-3.0-or-later",
    "kind": "native",
-   "mynos": "2.0.1+479-fs-f80d9a39-dirty",
+   "mynos": "2.0.1+1372-ports-review-f78e1255",
    "category": "emulators",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -770,21 +771,21 @@
    ],
    "archives": {
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-i386-1453a90c822a.tar.gz",
-     "size": 5601092,
-     "blake2b-256": "1453a90c822a98a49b6612b08a43827b7264fc71e8551e5ce517394106e16f66",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-i386-928083e60b4b.tar.gz",
+     "size": 5651299,
+     "blake2b-256": "928083e60b4b38db47f6a5ed2f58034ee93e0d2e554c6cac83e63afa293ade1c",
      "compression": "gzip"
     },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-x86_64-08af8ce44582.tar.gz",
-     "size": 5311485,
-     "blake2b-256": "08af8ce44582b44843b8c424ee2aeb1255cf70ee2b8878b294efe068b3f3cc86",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-x86_64-e949c8815e20.tar.gz",
+     "size": 5354631,
+     "blake2b-256": "e949c8815e20c805b7323542e0a36b2e7d89e0cc07e0af50293f1e97f06f821a",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-aarch64-16cc66a59822.tar.gz",
-     "size": 5310583,
-     "blake2b-256": "16cc66a598225524a4100ebf4e6fd718095097d3b788ac2649ea9ba441d55ac9",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-aarch64-38968ebdca4f.tar.gz",
+     "size": 5352994,
+     "blake2b-256": "38968ebdca4fdd0b11fb9b2bf574a3b1135232e8c1c390f975d985744903594c",
      "compression": "gzip"
     }
    }
