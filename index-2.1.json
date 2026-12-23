@@ -721,10 +721,11 @@
   {
    "name": "dosbox",
    "version": "0.74-3",
+   "revision": 1,
    "description": "DOSBox 0.74-3, a PC with DOS in a window: games and programs of the eighties and nineties, the Sound Blaster heard; C: is /home/user/dos; type dosbox",
    "license": "GPL-2.0-or-later",
    "kind": "native",
-   "mynos": "2.0.1+479-fs-f80d9a39-dirty",
+   "mynos": "2.0.1+1372-ports-review-f78e1255",
    "category": "emulators",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -734,21 +735,21 @@
    ],
    "archives": {
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/dosbox-0.74-3-i386-ff8fd3d4476a.tar.gz",
-     "size": 1365268,
-     "blake2b-256": "ff8fd3d4476ae97c114878894d7647403b17c7f360346242af01cb1e7d71c216",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/dosbox-0.74-3-i386-64944ccb225f.tar.gz",
+     "size": 1418166,
+     "blake2b-256": "64944ccb225ffcb49421b0aa337b1ab9eaf13ed883059478e91c0b8bea8bf9e0",
      "compression": "gzip"
     },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/dosbox-0.74-3-x86_64-a4ee075581ba.tar.gz",
-     "size": 1377986,
-     "blake2b-256": "a4ee075581bafef4a5d818174c68f2ac11297938ea4f651b735b655b39029150",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/dosbox-0.74-3-x86_64-17300e0e911b.tar.gz",
+     "size": 1423280,
+     "blake2b-256": "17300e0e911be57d1f908a739f801ccfec4eb94b00c973818d09a7cc3924562a",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/dosbox-0.74-3-aarch64-d8c3e0ab0fee.tar.gz",
-     "size": 1249694,
-     "blake2b-256": "d8c3e0ab0feeedb8f50da8dc388e14bde97324e562c292de0e4ebdbf5499a06e",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/dosbox-0.74-3-aarch64-37293ffb4fcc.tar.gz",
+     "size": 1295971,
+     "blake2b-256": "37293ffb4fccfbfa91ccb834fbdc59edd0805d1c29c83fb56d32d60a0808b9c6",
      "compression": "gzip"
     }
    }
