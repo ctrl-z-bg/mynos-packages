@@ -684,11 +684,11 @@
   {
    "name": "qemacs",
    "version": "6.5.2",
-   "revision": 7,
-   "description": "QEmacs, Quick Emacs, in the Terminal window: Emacs's keys, buffers and windows, M-x, macros, search and replace, a directory browser; syntax highlighting for some 55 languages (OCaml, C, Python, sh, Makefiles...) and Zeta; type qe FILE",
+   "revision": 8,
+   "description": "QEmacs, Quick Emacs, in the Terminal window: Emacs's keys, buffers and windows, M-x, macros, search and replace, a directory browser; M-! and M-x compile run commands, M-x shell gives the shell in a buffer; syntax highlighting for some 55 languages (OCaml, C, Python, sh, Makefiles...) and Zeta; type qe FILE",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.1+784-pub-30bf1915",
+   "mynos": "2.0.1+1352-qepub-d0ae96f71",
    "category": "productivity",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -699,21 +699,21 @@
    ],
    "archives": {
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-i386-f8c6a5fdaa41.tar.gz",
-     "size": 635042,
-     "blake2b-256": "f8c6a5fdaa413af3edfb2e77a9353da2d50a8177bfe581258dc77c0d355deb05",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-i386-825e380d4b15.tar.gz",
+     "size": 691751,
+     "blake2b-256": "825e380d4b152da9c1a26675748f403d560912a60aeca16f829fb051c3bb8e9e",
      "compression": "gzip"
     },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-x86_64-03ae75dd6069.tar.gz",
-     "size": 595339,
-     "blake2b-256": "03ae75dd606976b70af5fe0d972f7fbab4e723ee6079516db6315d016c193ad0",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-x86_64-a2960dcd92fd.tar.gz",
+     "size": 644498,
+     "blake2b-256": "a2960dcd92fde24b0bb9580e219106993257bee743cff73bf2b83a7c719fec37",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-aarch64-c4a6c2d35e6a.tar.gz",
-     "size": 629577,
-     "blake2b-256": "c4a6c2d35e6a60b26c6b612b51aeda9f4603411376366599e800950c99cb86fd",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemacs-6.5.2-aarch64-6e64aa0e8956.tar.gz",
+     "size": 684783,
+     "blake2b-256": "6e64aa0e89561dc14a745c7b6d64b883893513fa7791a4a60c4e30bbab027516",
      "compression": "gzip"
     }
    }
