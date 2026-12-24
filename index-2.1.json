@@ -272,13 +272,13 @@
   },
   {
    "name": "nettools",
-   "version": "1.13",
+   "version": "1.14",
    "description": "Network commands: ssh, scp and sshd (SSH 2 and SFTP, compatible with OpenSSH: Ed25519 keys, ChaCha20-Poly1305; sshd forwards local ports, ssh -L), ssh-keygen; ipcd and ipc: the services of another MyNOS, over SSH; nc, dig, sntp, whois, portscan; wg, WireGuard, and net, a MyNOS network over it (join, invite, members)",
    "license": "MIT",
-   "archive": "packages/nettools-1.13-4d2c677b0880.tar",
-   "size": 1116160,
-   "blake2b-256": "4d2c677b0880b8d74120e2636c818fcad03f28a60d5d982a15da1eed0c4fc335",
-   "mynos": "2.0.1+483-aarch64-1a24da0a-dirty",
+   "archive": "packages/nettools-1.14-80bcd230f514.tar",
+   "size": 1167360,
+   "blake2b-256": "80bcd230f514f345d119384611d8231149b21ec40c829c8a3bdc8596235c89ee",
+   "mynos": "2.0.1+1555-ssh-ctrlc-3ee7e25f",
    "category": "internet",
    "depends": [],
    "programs": [
