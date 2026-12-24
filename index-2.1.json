@@ -922,11 +922,11 @@
   {
    "name": "qemu",
    "version": "11.2.0",
-   "revision": 3,
-   "description": "QEMU 11.2.0, a whole PC (32 or 64 bits) in a window: boots the disks and CDs of other systems, with VGA, sound and microphone, network, and real USB devices lent to it (a newer MyNOS); all emulated, so slower than the real machine; type qemu-system-x86_64 -cdrom FILE",
-   "license": "GPL-2.0-only",
+   "revision": 4,
+   "description": "QEMU 11.2.0, a whole PC (32 or 64 bits) in a window: boots the disks and CDs of other systems, by BIOS or UEFI, with VGA, sound and microphone, network, and real USB devices lent to it (a newer MyNOS); all emulated, so slower than the real machine; type qemu-system-x86_64 -cdrom FILE",
+   "license": "GPL-2.0-only AND BSD-2-Clause-Patent",
    "kind": "native",
-   "mynos": "2.0.1+1340-next-72d38e30",
+   "mynos": "2.0.1+1412-next-e2e271f2",
    "category": "emulators",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -937,15 +937,15 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemu-11.2.0-x86_64-41e18492ab03.tar.gz",
-     "size": 7656268,
-     "blake2b-256": "41e18492ab03b374da6aba920c7c7485de60c81f42146db6504a0bc7c6525441",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemu-11.2.0-x86_64-6665c9604031.tar.gz",
+     "size": 9861611,
+     "blake2b-256": "6665c96040310fa6f73f0e66bdfa29fb6d3cbe51c8ca2a2ead61b3687435a1ec",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemu-11.2.0-aarch64-b0a5aeb2fb65.tar.gz",
-     "size": 7589649,
-     "blake2b-256": "b0a5aeb2fb6502c0e9880f74f34b67989d66e20c9d789212f398761a5ea44c4a",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemu-11.2.0-aarch64-a47076ddb3c4.tar.gz",
+     "size": 9800149,
+     "blake2b-256": "a47076ddb3c4d25a5e78700dd86890a25059e40ac9cf4baa9c68bf85d0063e04",
      "compression": "gzip"
     }
    }
