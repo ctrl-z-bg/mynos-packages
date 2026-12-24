@@ -760,11 +760,11 @@
   {
    "name": "scummvm",
    "version": "2026.4.0",
-   "revision": 1,
+   "revision": 2,
    "description": "ScummVM 2026.4.0: the adventure games of LucasArts, Revolution, Sierra... with the game files you have (Beneath a Steel Sky, Flight of the Amazon Queen, Lure of the Temptress are free); type scummvm",
    "license": "GPL-3.0-or-later",
    "kind": "native",
-   "mynos": "2.0.1+1372-ports-review-f78e1255",
+   "mynos": "2.0.1+1571-d0ca5f528",
    "category": "emulators",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -774,21 +774,21 @@
    ],
    "archives": {
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-i386-928083e60b4b.tar.gz",
-     "size": 5651299,
-     "blake2b-256": "928083e60b4b38db47f6a5ed2f58034ee93e0d2e554c6cac83e63afa293ade1c",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-i386-c5ae71087965.tar.gz",
+     "size": 6510405,
+     "blake2b-256": "c5ae710879651d7dafb784c60e0e1c9e2bca0c4e31d2751828a9f3fed322a12a",
      "compression": "gzip"
     },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-x86_64-e949c8815e20.tar.gz",
-     "size": 5354631,
-     "blake2b-256": "e949c8815e20c805b7323542e0a36b2e7d89e0cc07e0af50293f1e97f06f821a",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-x86_64-d8418725e821.tar.gz",
+     "size": 6367562,
+     "blake2b-256": "d8418725e8218c34d91547fdf8aa75f45526ab00330c5c4dc4eb48fd4864a98a",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-aarch64-38968ebdca4f.tar.gz",
-     "size": 5352994,
-     "blake2b-256": "38968ebdca4fdd0b11fb9b2bf574a3b1135232e8c1c390f975d985744903594c",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-aarch64-ac730b815583.tar.gz",
+     "size": 6315414,
+     "blake2b-256": "ac730b815583f06dae9738d618bb756ef8b6753d77af83ecdbacde1c3a3455d0",
      "compression": "gzip"
     }
    }
