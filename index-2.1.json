@@ -631,13 +631,13 @@
   },
   {
    "name": "euterpe",
-   "version": "0.1b",
-   "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, limiter, gate, reverbs including a convolution reverb with real spaces or your own impulse responses, delay, modulation), automation, CLAP and LV2 plugins (each in a process of its own, their own windows through X), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
+   "version": "0.1c",
+   "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, limiter, gate, reverbs including a convolution reverb with real spaces or your own impulse responses, delay, modulation), automation, CLAP, LV2 and VST3 plugins (each in a process of its own, their own windows through X), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
    "license": "MIT",
-   "archive": "packages/euterpe-0.1b-23060f708687.tar",
-   "size": 6686720,
-   "blake2b-256": "23060f7086874deaeaabf0b566e1c77709ac07781b5ed7963a6e6771754afd28",
-   "mynos": "2.0.1+1703-b33131fa1",
+   "archive": "packages/euterpe-0.1c-75e94d938fed.tar",
+   "size": 6727680,
+   "blake2b-256": "75e94d938fedd48a788062696426d34c5461d07715bb72e7ad320aa6f9876a03",
+   "mynos": "2.0.1+1724-8469e49fe",
    "category": "multimedia",
    "depends": [],
    "programs": [
@@ -1011,11 +1011,11 @@
   },
   {
    "name": "euterpe",
-   "version": "0.1b",
-   "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, limiter, gate, reverbs including a convolution reverb with real spaces or your own impulse responses, delay, modulation), automation, CLAP and LV2 plugins (each in a process of its own, their own windows through X), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
+   "version": "0.1c",
+   "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, limiter, gate, reverbs including a convolution reverb with real spaces or your own impulse responses, delay, modulation), automation, CLAP, LV2 and VST3 plugins (each in a process of its own, their own windows through X), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.1+1703-b33131fa1",
+   "mynos": "2.0.1+1724-8469e49fe",
    "category": "multimedia",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -1025,15 +1025,15 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.1b-x86_64-88eddfdd9c1b.tar.gz",
-     "size": 7610484,
-     "blake2b-256": "88eddfdd9c1b9e68c6d1727ad444fb1434a163b739d28f1f2bf20ab47e51b9b5",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.1c-x86_64-edc3addcd2fc.tar.gz",
+     "size": 8692239,
+     "blake2b-256": "edc3addcd2fc8c467013f92db62b1222f2393be7ca6aa8b9994bea7246520bf5",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.1b-aarch64-5c7fed458036.tar.gz",
-     "size": 7697552,
-     "blake2b-256": "5c7fed458036b15f87cc1836c185f7d7e76dc96f688e71be5da648b417caa1f0",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.1c-aarch64-544aaa471626.tar.gz",
+     "size": 8711845,
+     "blake2b-256": "544aaa4716265abdaf5ddf9f30ab1ea77d933e035a82a537f6c0522203fa63fe",
      "compression": "gzip"
     }
    }
@@ -1092,6 +1092,36 @@
      "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/xlibs-1.0-aarch64-2b8b1ada1794.tar.gz",
      "size": 1948315,
      "blake2b-256": "2b8b1ada1794aa5b38d8573de8da9f68cd2a3eb920f105e1e49f69d577e2cef4",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "mda-vst3",
+   "version": "3.8.1",
+   "revision": 1,
+   "description": "mda's classic effects for Euterpe, as VST3 plugins: Ambience, Bandisto, BeatBox, Combo, De-esser, Degrade, Delay, Detune, Dither, Dub Delay, Dynamics, Image, Leslie, Limiter, Loudness, Multiband, Overdrive, RePsycho!, RezFilter, Ring Mod, Round Panner, Shepard, Splitter, Stereo Simulator, Sub-Bass, TalkBox, Thru-Zero Flanger, Tracker (its instruments, DX10, JX10, Piano and EPiano, for later)",
+   "license": "MIT",
+   "kind": "native",
+   "mynos": "2.0.1+1724-8469e49fe",
+   "category": "multimedia",
+   "generation": "2.1",
+   "min_mynos": "2.0.1+1296",
+   "depends": [
+    "euterpe"
+   ],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/mda-vst3-3.8.1-x86_64-127e7deade66.tar.gz",
+     "size": 2271278,
+     "blake2b-256": "127e7deade669c2d77a7c5e7861770d30df44b4eea3476dc48d68645be8d2bc1",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/mda-vst3-3.8.1-aarch64-a7300d44c2ea.tar.gz",
+     "size": 2245439,
+     "blake2b-256": "a7300d44c2ea54ac80cf812ce1da643a22bec3b01eddebc5d0b3f44e9bf9bc4d",
      "compression": "gzip"
     }
    }
