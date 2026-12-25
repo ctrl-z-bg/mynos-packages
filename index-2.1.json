@@ -631,13 +631,13 @@
   },
   {
    "name": "euterpe",
-   "version": "0.1c",
+   "version": "0.1d",
    "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, limiter, gate, reverbs including a convolution reverb with real spaces or your own impulse responses, delay, modulation), automation, CLAP, LV2 and VST3 plugins (each in a process of its own, their own windows through X), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
    "license": "MIT",
-   "archive": "packages/euterpe-0.1c-75e94d938fed.tar",
-   "size": 6727680,
-   "blake2b-256": "75e94d938fedd48a788062696426d34c5461d07715bb72e7ad320aa6f9876a03",
-   "mynos": "2.0.1+1724-8469e49fe",
+   "archive": "packages/euterpe-0.1d-97a7e62ec23e.tar",
+   "size": 6789120,
+   "blake2b-256": "97a7e62ec23ecece8168236befb7f1d641ae431121b32dfa534c4b0219d71c32",
+   "mynos": "2.0.1+1748-4d0bff70f",
    "category": "multimedia",
    "depends": [],
    "programs": [
@@ -1011,11 +1011,11 @@
   },
   {
    "name": "euterpe",
-   "version": "0.1c",
+   "version": "0.1d",
    "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, limiter, gate, reverbs including a convolution reverb with real spaces or your own impulse responses, delay, modulation), automation, CLAP, LV2 and VST3 plugins (each in a process of its own, their own windows through X), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.1+1724-8469e49fe",
+   "mynos": "2.0.1+1748-4d0bff70f",
    "category": "multimedia",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -1025,15 +1025,15 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.1c-x86_64-edc3addcd2fc.tar.gz",
-     "size": 8692239,
-     "blake2b-256": "edc3addcd2fc8c467013f92db62b1222f2393be7ca6aa8b9994bea7246520bf5",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.1d-x86_64-5cb24ae9103a.tar.gz",
+     "size": 8727154,
+     "blake2b-256": "5cb24ae9103a49ec24857df95b54703792ce3c42603d447e5377f516203fece1",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.1c-aarch64-544aaa471626.tar.gz",
-     "size": 8711845,
-     "blake2b-256": "544aaa4716265abdaf5ddf9f30ab1ea77d933e035a82a537f6c0522203fa63fe",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.1d-aarch64-e37baab59ac5.tar.gz",
+     "size": 8751757,
+     "blake2b-256": "e37baab59ac560c02482f55d6955ab5d9ca4533ce5757a834bc188aebaf61364",
      "compression": "gzip"
     }
    }
