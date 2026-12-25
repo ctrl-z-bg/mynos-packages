@@ -58,13 +58,13 @@
   },
   {
    "name": "ariadne",
-   "version": "0.18",
+   "version": "0.19",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
-   "archive": "packages/ariadne-0.18-0b4e7e1a1367.tar",
-   "size": 9666560,
-   "blake2b-256": "0b4e7e1a136778273810ad1b32844aa804a13218174fbc6cc1a14cc03c7c6b1f",
-   "mynos": "2.0.1+1679-next-355b4846",
+   "archive": "packages/ariadne-0.19-815994d636d0.tar",
+   "size": 9676800,
+   "blake2b-256": "815994d636d06eedf8c38435f01fea6b0bd4e17e1958149bdfbd93df1497efa2",
+   "mynos": "2.0.1+1726-ssh-ctrlc-f302b97b",
    "category": "internet",
    "depends": [],
    "programs": [
@@ -272,13 +272,13 @@
   },
   {
    "name": "nettools",
-   "version": "1.18",
+   "version": "1.19",
    "description": "Network commands: ssh (-X: X programs of a far machine), scp and sshd (SSH 2 and SFTP, compatible with OpenSSH: Ed25519 keys, ChaCha20-Poly1305; sshd forwards local ports, ssh -L, and with ssh -X shows MyNOS programs on the X screen of who logs in, with its clipboard and sound), ssh-keygen; ipcd and ipc: the services of another MyNOS, over SSH; nc, dig, sntp, whois, portscan; wg, WireGuard, and net, a MyNOS network over it (join, invite, members)",
    "license": "MIT",
-   "archive": "packages/nettools-1.18-efdd36d4eabf.tar",
-   "size": 1402880,
-   "blake2b-256": "efdd36d4eabfe00e3b710d561c3c68982a5aab051bb9b25891a6f1a2bcce464d",
-   "mynos": "2.0.1+1707-ssh-ctrlc-86c0121e",
+   "archive": "packages/nettools-1.19-5af64ff4f140.tar",
+   "size": 1413120,
+   "blake2b-256": "5af64ff4f140c95d1d4f4242c54b57377036d7ca572a0dc221e1eee365e5882c",
+   "mynos": "2.0.1+1726-ssh-ctrlc-f302b97b",
    "category": "internet",
    "depends": [],
    "programs": [
@@ -302,13 +302,13 @@
   },
   {
    "name": "orpheus",
-   "version": "0.4",
+   "version": "0.5",
    "description": "Orpheus, the media player: music (MP3, Ogg, Opus, FLAC, AAC, WAV) and video (WebM, MP4: VP8, VP9, AV1, H.264) in a window, files of any length; title, artist and album; a folder or an M3U playlist, the next one at the end",
    "license": "MIT",
-   "archive": "packages/orpheus-0.4-f5f3646ede33.tar",
-   "size": 10977280,
-   "blake2b-256": "f5f3646ede3335399984e672f806b231f2937857c3016af54344f393e3ec8d8e",
-   "mynos": "2.0.1+670-pubnext-28a03f5bbe",
+   "archive": "packages/orpheus-0.5-37c6f8489a67.tar",
+   "size": 11048960,
+   "blake2b-256": "37c6f8489a67a4221c2dc063e1b5bc1e983821528a9f5989dbe8b3470141ee4d",
+   "mynos": "2.0.1+1726-ssh-ctrlc-f302b97b",
    "category": "multimedia",
    "depends": [],
    "programs": [
@@ -814,11 +814,11 @@
   },
   {
    "name": "ariadne",
-   "version": "0.18",
+   "version": "0.19",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.1+1679-next-355b4846",
+   "mynos": "2.0.1+1726-ssh-ctrlc-f302b97b",
    "category": "internet",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -828,15 +828,15 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.18-x86_64-04f7e5bdbd47.tar.gz",
-     "size": 5562419,
-     "blake2b-256": "04f7e5bdbd470c48c04b193fa74b5cccadac15ec1604f2dd4c1809c515ec1b18",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.19-x86_64-96b5cf96fe17.tar.gz",
+     "size": 5573118,
+     "blake2b-256": "96b5cf96fe170caee45f96357e156ad33b0dd9ac64ed0f3d952edb19cdbea83c",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.18-aarch64-2f093b85eaee.tar.gz",
-     "size": 5920001,
-     "blake2b-256": "2f093b85eaeec366999472d0e3ccb59cbc5cc6171367311e40466a1d06382833",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.19-aarch64-6c9efb0b9e67.tar.gz",
+     "size": 5931326,
+     "blake2b-256": "6c9efb0b9e672881358ef925f2df9d25374d57b5cc0b8e2dec00b4e54f850fe2",
      "compression": "gzip"
     }
    }
@@ -1122,6 +1122,35 @@
      "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/mda-vst3-3.8.1-aarch64-a7300d44c2ea.tar.gz",
      "size": 2245439,
      "blake2b-256": "a7300d44c2ea54ac80cf812ce1da643a22bec3b01eddebc5d0b3f44e9bf9bc4d",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "orpheus",
+   "version": "0.5",
+   "description": "Orpheus, the media player: music (MP3, Ogg, Opus, FLAC, AAC, WAV) and video (WebM, MP4: VP8, VP9, AV1, H.264) in a window, files of any length; title, artist and album; a folder or an M3U playlist, the next one at the end",
+   "license": "MIT",
+   "kind": "native",
+   "mynos": "2.0.1+1726-ssh-ctrlc-f302b97b",
+   "category": "multimedia",
+   "generation": "2.1",
+   "min_mynos": "2.1",
+   "depends": [],
+   "programs": [
+    "orpheus"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/orpheus-0.5-x86_64-abcdae9b1855.tar.gz",
+     "size": 12081428,
+     "blake2b-256": "abcdae9b1855438acd5fe7062f768915d1aec3e7961a689775efe58040f8ac29",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/orpheus-0.5-aarch64-c33b4069cc47.tar.gz",
+     "size": 12134371,
+     "blake2b-256": "c33b4069cc47590e41613d274c18c5f8b20379af8e919b8f81021e35730ada90",
      "compression": "gzip"
     }
    }
