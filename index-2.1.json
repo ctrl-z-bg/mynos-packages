@@ -272,13 +272,13 @@
   },
   {
    "name": "nettools",
-   "version": "1.14",
-   "description": "Network commands: ssh, scp and sshd (SSH 2 and SFTP, compatible with OpenSSH: Ed25519 keys, ChaCha20-Poly1305; sshd forwards local ports, ssh -L), ssh-keygen; ipcd and ipc: the services of another MyNOS, over SSH; nc, dig, sntp, whois, portscan; wg, WireGuard, and net, a MyNOS network over it (join, invite, members)",
+   "version": "1.15",
+   "description": "Network commands: ssh (-X: X programs of a far machine), scp and sshd (SSH 2 and SFTP, compatible with OpenSSH: Ed25519 keys, ChaCha20-Poly1305; sshd forwards local ports, ssh -L), ssh-keygen; ipcd and ipc: the services of another MyNOS, over SSH; nc, dig, sntp, whois, portscan; wg, WireGuard, and net, a MyNOS network over it (join, invite, members)",
    "license": "MIT",
-   "archive": "packages/nettools-1.14-80bcd230f514.tar",
-   "size": 1167360,
-   "blake2b-256": "80bcd230f514f345d119384611d8231149b21ec40c829c8a3bdc8596235c89ee",
-   "mynos": "2.0.1+1555-ssh-ctrlc-3ee7e25f",
+   "archive": "packages/nettools-1.15-8ac145f1e40f.tar",
+   "size": 1198080,
+   "blake2b-256": "8ac145f1e40f4d93204650963b62a269f63485d3d2c1f2dc98f385a25aaaa1f6",
+   "mynos": "2.0.1+1670-ssh-ctrlc-99cafb80",
    "category": "internet",
    "depends": [],
    "programs": [
@@ -949,6 +949,43 @@
      "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/qemu-11.2.0-aarch64-a47076ddb3c4.tar.gz",
      "size": 9800149,
      "blake2b-256": "a47076ddb3c4d25a5e78700dd86890a25059e40ac9cf4baa9c68bf85d0063e04",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "xserver",
+   "version": "26.1.0",
+   "revision": 1,
+   "description": "X.Org server 26.1.0 on MyNOS: X11 programs, each window a MyNOS window; ssh -X (nettools) shows those of another machine with it",
+   "license": "MIT",
+   "kind": "native",
+   "mynos": "2.0.1+1671-ssh-ctrlc-387250a7",
+   "category": "internet",
+   "generation": "2.1",
+   "min_mynos": "2.0.1+1663",
+   "depends": [],
+   "programs": [
+    "Xmynos",
+    "xeyes"
+   ],
+   "archives": {
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/xserver-26.1.0-i386-907c02349604.tar.gz",
+     "size": 2538388,
+     "blake2b-256": "907c02349604e9c233479f49594799ffbe000286e6767ceb586d2320d635bdff",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/xserver-26.1.0-x86_64-121981d583cc.tar.gz",
+     "size": 2574905,
+     "blake2b-256": "121981d583ccb0e288f80691057c361e20dc9888e5ca8c5c3f11b819389e4a2c",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/xserver-26.1.0-aarch64-a3e26738fed9.tar.gz",
+     "size": 2433941,
+     "blake2b-256": "a3e26738fed99990103652c080a964728bdc41ea381201d3c5f9ca18ed7e3a5a",
      "compression": "gzip"
     }
    }
