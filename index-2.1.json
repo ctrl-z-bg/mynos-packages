@@ -631,13 +631,13 @@
   },
   {
    "name": "euterpe",
-   "version": "0.1a",
-   "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, limiter, gate, reverbs including a convolution reverb, delay, modulation), automation, CLAP and LV2 plugins (each in a process of its own), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
+   "version": "0.1b",
+   "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, limiter, gate, reverbs including a convolution reverb with real spaces or your own impulse responses, delay, modulation), automation, CLAP and LV2 plugins (each in a process of its own, their own windows through X), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
    "license": "MIT",
-   "archive": "packages/euterpe-0.1a-35adcbe01dfc.tar",
-   "size": 1187840,
-   "blake2b-256": "35adcbe01dfc3842b67715820d41bbca7a718a7de657e165a9e22b3810799d96",
-   "mynos": "2.0.1+1675-5d1e668be",
+   "archive": "packages/euterpe-0.1b-23060f708687.tar",
+   "size": 6686720,
+   "blake2b-256": "23060f7086874deaeaabf0b566e1c77709ac07781b5ed7963a6e6771754afd28",
+   "mynos": "2.0.1+1703-b33131fa1",
    "category": "multimedia",
    "depends": [],
    "programs": [
@@ -1010,11 +1010,11 @@
   },
   {
    "name": "euterpe",
-   "version": "0.1a",
-   "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, limiter, gate, reverbs including a convolution reverb, delay, modulation), automation, CLAP and LV2 plugins (each in a process of its own), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
+   "version": "0.1b",
+   "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, limiter, gate, reverbs including a convolution reverb with real spaces or your own impulse responses, delay, modulation), automation, CLAP and LV2 plugins (each in a process of its own, their own windows through X), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.1+1675-5d1e668be",
+   "mynos": "2.0.1+1703-b33131fa1",
    "category": "multimedia",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -1024,15 +1024,15 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.1a-x86_64-e05cae43811e.tar.gz",
-     "size": 2201104,
-     "blake2b-256": "e05cae43811e77628c07f717342b4410fac47617cf8a1e0de3205f113a80bc6a",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.1b-x86_64-88eddfdd9c1b.tar.gz",
+     "size": 7610484,
+     "blake2b-256": "88eddfdd9c1b9e68c6d1727ad444fb1434a163b739d28f1f2bf20ab47e51b9b5",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.1a-aarch64-badd4c20ed71.tar.gz",
-     "size": 2287688,
-     "blake2b-256": "badd4c20ed7126e34198cb73c438d7628549454bbf3bfc7f0ca775fa6ec1b461",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.1b-aarch64-5c7fed458036.tar.gz",
+     "size": 7697552,
+     "blake2b-256": "5c7fed458036b15f87cc1836c185f7d7e76dc96f688e71be5da648b417caa1f0",
      "compression": "gzip"
     }
    }
@@ -1040,11 +1040,11 @@
   {
    "name": "guitarix-lv2",
    "version": "0.47.0",
-   "revision": 1,
-   "description": "Guitarix's effects for Euterpe: amps (GX Amplifier, JCM800 and studio preamps, metal amp and head), the cabinet, pedals (Tube Screamer, fuzzes, overdrives, boosters, wahs), delays, reverbs, chorus, flanger, phaser, tremolos, multiband dynamics, tape: guitarix's LV2 set, their sound without their windows",
+   "revision": 2,
+   "description": "Guitarix's effects for Euterpe: amps (GX Amplifier, JCM800 and studio preamps, metal amp and head), the cabinet, pedals (Tube Screamer, fuzzes, overdrives, boosters, wahs), delays, reverbs, chorus, flanger, phaser, tremolos, multiband dynamics, tape: guitarix's LV2 set, with their own windows (the xserver and xlibs packages)",
    "license": "GPL-2.0-or-later",
    "kind": "native",
-   "mynos": "2.0.1+1675-5d1e668be",
+   "mynos": "2.0.1+1703-b33131fa1",
    "category": "multimedia",
    "generation": "2.1",
    "min_mynos": "2.0.1+1296",
@@ -1054,15 +1054,43 @@
    "programs": [],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/guitarix-lv2-0.47.0-x86_64-b60f9fbf57ba.tar.gz",
-     "size": 10633861,
-     "blake2b-256": "b60f9fbf57ba71ede1ff3a536d71c2d0b3fbab3ab9fc1404bb17f5a5c67e1b28",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/guitarix-lv2-0.47.0-x86_64-a65406020288.tar.gz",
+     "size": 16644383,
+     "blake2b-256": "a65406020288a6cfcf478ad5132f7990b4e2be4ec4b9d215421a61b3d8814989",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/guitarix-lv2-0.47.0-aarch64-5b3d1905d5c5.tar.gz",
-     "size": 9658139,
-     "blake2b-256": "5b3d1905d5c51c78be4bfac4ea143c024ae5976db083790dc82e7ec1c5a2675f",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/guitarix-lv2-0.47.0-aarch64-5bc8a582b1af.tar.gz",
+     "size": 15492911,
+     "blake2b-256": "5bc8a582b1af40825eb41110dfb739db17ccabd61caf95a6e7e0deb936fc332d",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "xlibs",
+   "version": "1.0",
+   "revision": 1,
+   "description": "X's client libraries, for X11 programs and plugins' windows on MyNOS (with the xserver package): libX11, libxcb, libXau, libXext, libXrender, and cairo with pixman, libpng and zlib",
+   "license": "MIT AND X11 AND (LGPL-2.1-only OR MPL-1.1) AND libpng-2.0 AND Zlib",
+   "kind": "native",
+   "mynos": "2.0.1+1703-b33131fa1",
+   "category": "system",
+   "generation": "2.1",
+   "min_mynos": "2.0.1+1296",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/xlibs-1.0-x86_64-3b08d4ee26e5.tar.gz",
+     "size": 2088238,
+     "blake2b-256": "3b08d4ee26e5996878e432de3d8b2c69287d78a2edef7387eb184a4749923b50",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/xlibs-1.0-aarch64-2b8b1ada1794.tar.gz",
+     "size": 1948315,
+     "blake2b-256": "2b8b1ada1794aa5b38d8573de8da9f68cd2a3eb920f105e1e49f69d577e2cef4",
      "compression": "gzip"
     }
    }
