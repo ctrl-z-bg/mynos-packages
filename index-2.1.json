@@ -630,6 +630,23 @@
    "min_mynos": "2.1"
   },
   {
+   "name": "euterpe",
+   "version": "0.1a",
+   "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, limiter, gate, reverbs including a convolution reverb, delay, modulation), automation, CLAP and LV2 plugins (each in a process of its own), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
+   "license": "MIT",
+   "archive": "packages/euterpe-0.1a-35adcbe01dfc.tar",
+   "size": 1187840,
+   "blake2b-256": "35adcbe01dfc3842b67715820d41bbca7a718a7de657e165a9e22b3810799d96",
+   "mynos": "2.0.1+1675-5d1e668be",
+   "category": "multimedia",
+   "depends": [],
+   "programs": [
+    "euterpe"
+   ],
+   "word_size": 64,
+   "min_mynos": "2.1"
+  },
+  {
    "name": "jsd-v8",
    "version": "0.2",
    "description": "JavaScript by V8, for Ariadne: heavy pages respond sooner than with the built-in engine (jsd, QuickJS), with more memory used; pkg use js jsd goes back to the built-in one",
@@ -987,6 +1004,65 @@
      "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/xserver-26.1.0-aarch64-a3e26738fed9.tar.gz",
      "size": 2433941,
      "blake2b-256": "a3e26738fed99990103652c080a964728bdc41ea381201d3c5f9ca18ed7e3a5a",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "euterpe",
+   "version": "0.1a",
+   "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, limiter, gate, reverbs including a convolution reverb, delay, modulation), automation, CLAP and LV2 plugins (each in a process of its own), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
+   "license": "MIT",
+   "kind": "native",
+   "mynos": "2.0.1+1675-5d1e668be",
+   "category": "multimedia",
+   "generation": "2.1",
+   "min_mynos": "2.1",
+   "depends": [],
+   "programs": [
+    "euterpe"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.1a-x86_64-e05cae43811e.tar.gz",
+     "size": 2201104,
+     "blake2b-256": "e05cae43811e77628c07f717342b4410fac47617cf8a1e0de3205f113a80bc6a",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.1a-aarch64-badd4c20ed71.tar.gz",
+     "size": 2287688,
+     "blake2b-256": "badd4c20ed7126e34198cb73c438d7628549454bbf3bfc7f0ca775fa6ec1b461",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "guitarix-lv2",
+   "version": "0.47.0",
+   "revision": 1,
+   "description": "Guitarix's effects for Euterpe: amps (GX Amplifier, JCM800 and studio preamps, metal amp and head), the cabinet, pedals (Tube Screamer, fuzzes, overdrives, boosters, wahs), delays, reverbs, chorus, flanger, phaser, tremolos, multiband dynamics, tape: guitarix's LV2 set, their sound without their windows",
+   "license": "GPL-2.0-or-later",
+   "kind": "native",
+   "mynos": "2.0.1+1675-5d1e668be",
+   "category": "multimedia",
+   "generation": "2.1",
+   "min_mynos": "2.0.1+1296",
+   "depends": [
+    "euterpe"
+   ],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/guitarix-lv2-0.47.0-x86_64-b60f9fbf57ba.tar.gz",
+     "size": 10633861,
+     "blake2b-256": "b60f9fbf57ba71ede1ff3a536d71c2d0b3fbab3ab9fc1404bb17f5a5c67e1b28",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/guitarix-lv2-0.47.0-aarch64-5b3d1905d5c5.tar.gz",
+     "size": 9658139,
+     "blake2b-256": "5b3d1905d5c51c78be4bfac4ea143c024ae5976db083790dc82e7ec1c5a2675f",
      "compression": "gzip"
     }
    }

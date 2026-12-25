@@ -1,0 +1,67 @@
+# Euterpe
+
+A digital audio workstation for MyNOS, for mixing and mastering, in
+OCaml (doc/decisions/daw.md). Named for the muse of music.
+
+    pkg install euterpe
+    pkg optimize euterpe         its signal processing as native code
+    euterpe                      an empty project (File, Open audio)
+    euterpe gig.wav ...          those files, a track each
+    euterpe song.eut             a project saved before
+
+## What it does (version 0.1a)
+
+- **Recordings** of any length: WAV (RF64 past 4 GB; 16, 24, 32-bit or
+  float, any channels) read where they are, never copied; FLAC decoded
+  once; MP3, Ogg, Opus, AAC through mediad. Their waveforms computed
+  once and kept in /home/user/.euterpe.
+- **A timeline:** tracks of clips, zoomed in time and amplitude, a
+  selection dragged across tracks. Editing never changes the files:
+  cut, copy, paste, delete, split, move, trim, fades, clip gain,
+  normalize (peak or -14 LUFS), with undo and redo (a slider's or a
+  fader's whole gesture one step).
+- **A mixer** under the transport: a strip a track (mute, solo, pan,
+  fader, meter, its effects, its sends), buses, and the master (fader,
+  its effects, peak, true peak, momentary, short-term and integrated
+  LUFS as EBU R 128 measures them).
+- **Effects** on tracks, buses and the master, heard as they are
+  changed, rendered the same: a six-band EQ (its graph: a dot a band,
+  dragged for frequency and gain, the wheel for Q, an analyser behind
+  it), compressor, look-ahead limiter, reverb, delay, chorus, flanger,
+  gate, stereo width; their gain reduction shown; dragged to reorder;
+  ready-made chains (Mastering, Vocal, Live recording).
+- **A channel's effects:** a chain of inserts (any number; its page,
+  the channel's name clicked, shows them as tabs) and an FX bank: Mix,
+  Add FX return (Hall, Plate, Room, Cathedral by convolution, Delay,
+  Chorus...); each channel's page has a send knob for each return.
+- **A convolution reverb** of its own: spaces made (hall, room, plate,
+  chamber, cathedral) or a WAV file's impulse response, with no latency.
+- **Plugins:** CLAP and LV2 plugins built for MyNOS, yours in
+  /home/user/.clap and /home/user/.lv2, or packages' (guitarix-lv2:
+  guitarix's effects); each in a process of its own (claphost, lv2host,
+  in this package): one that crashes stops only itself.
+- **Automation:** a track's volume, pan or any effect setting drawn as
+  points over the track (its A button), read every 64 frames.
+- **Regions:** Find songs (F) proposes where a gig's songs are, from its
+  silences; Export regions writes the chosen ones each to its own file:
+  WAV 24 or 16 bits (dithered), 32-bit float or MP3, each brought to a
+  loudness if wished (-14, -16, -23 LUFS; true peak at -1 dBTP at most).
+- **Projects** saved and opened (File; Ctrl+S), saved by themselves
+  every two minutes; Measure loudness (L) through everything.
+
+## Keys
+
+Space plays and stops; Home goes to the start; Ctrl+Z, Ctrl+Y undo and
+redo; Ctrl+X, Ctrl+C, Ctrl+V cut, copy, paste (at the playhead); Delete;
+S splits at the playhead; F finds the songs; Ctrl+S saves; R renders
+the selection; L measures its loudness; M adds a marker, PgUp and PgDn
+go to the marks; B bypasses the effect shown, Shift+B its whole chain
+(A/B); N normalizes the chosen clip, . and , its gain; + - 0
+Z zoom, Up and Down the amplitude, [ and ] the tracks' height.
+
+## The splash
+
+Euterpe playing the double flute (aulos), in the manner of an Attic
+red-figure vase: a generated image (no license applies), from the
+owner, cropped; the title set in DejaVu
+Serif.
