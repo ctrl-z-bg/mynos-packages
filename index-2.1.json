@@ -631,13 +631,13 @@
   },
   {
    "name": "euterpe",
-   "version": "0.2",
-   "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, multiband compressor, limiter, loudness maximizer with true peak, gate, de-esser, exciter, stereo imager, guitar cabinet, reverbs including a convolution reverb with real spaces or your own impulse responses, delay, modulation; the dynamics drawn as curves you drag), clickless edits and clip volume, recording with a metronome and punch in and out (low-latency duplex sound, USB interfaces too), automation, CLAP, LV2 and VST3 plugins (each in a process of its own, their own windows through X), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
+   "version": "0.3",
+   "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, multiband compressor, limiter, loudness maximizer with true peak, gate, de-esser, exciter, stereo imager, guitar cabinet, reverbs including a convolution reverb with real spaces or your own impulse responses, delay, modulation; the dynamics drawn as curves you drag), noise reduction and hum removal, clickless edits, clip volume, time stretch and transpose, recording with a metronome and punch in and out (low-latency duplex sound, USB interfaces too), MIDI tracks played by SoundFonts (SF2) with a piano roll and MIDI files, a drum sequencer, chains and presets of your own, automation, CLAP, LV2 and VST3 plugins (each in a process of its own, their own windows through X), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
    "license": "MIT",
-   "archive": "packages/euterpe-0.2-336dfc0f903f.tar",
-   "size": 6932480,
-   "blake2b-256": "336dfc0f903fa8c121abe251568e2a12c24d6edcd142229891ae85dff5c177ab",
-   "mynos": "2.0.1+1860-9946d5c57",
+   "archive": "packages/euterpe-0.3-78acbabf4a34.tar",
+   "size": 7168000,
+   "blake2b-256": "78acbabf4a34abdcfba836ce37306ef5242699d7b7f1699b37860ccb69adb93b",
+   "mynos": "2.0.1+1883-1c1046b71",
    "category": "multimedia",
    "depends": [],
    "programs": [
@@ -1011,11 +1011,11 @@
   },
   {
    "name": "euterpe",
-   "version": "0.2",
-   "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, multiband compressor, limiter, loudness maximizer with true peak, gate, de-esser, exciter, stereo imager, guitar cabinet, reverbs including a convolution reverb with real spaces or your own impulse responses, delay, modulation; the dynamics drawn as curves you drag), clickless edits and clip volume, recording with a metronome and punch in and out (low-latency duplex sound, USB interfaces too), automation, CLAP, LV2 and VST3 plugins (each in a process of its own, their own windows through X), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
+   "version": "0.3",
+   "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, multiband compressor, limiter, loudness maximizer with true peak, gate, de-esser, exciter, stereo imager, guitar cabinet, reverbs including a convolution reverb with real spaces or your own impulse responses, delay, modulation; the dynamics drawn as curves you drag), noise reduction and hum removal, clickless edits, clip volume, time stretch and transpose, recording with a metronome and punch in and out (low-latency duplex sound, USB interfaces too), MIDI tracks played by SoundFonts (SF2) with a piano roll and MIDI files, a drum sequencer, chains and presets of your own, automation, CLAP, LV2 and VST3 plugins (each in a process of its own, their own windows through X), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.1+1860-9946d5c57",
+   "mynos": "2.0.1+1883-1c1046b71",
    "category": "multimedia",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -1025,15 +1025,15 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.2-x86_64-0982bb832bab.tar.gz",
-     "size": 8801426,
-     "blake2b-256": "0982bb832bab7f73807e1182c8a5b7bd646372f5bfe8fdb3c119f28bfe049ff4",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.3-x86_64-38e68c5a401f.tar.gz",
+     "size": 8923703,
+     "blake2b-256": "38e68c5a401fe5a8e12a4a75be181080639f93f740d1ddb1d21c72869fbb6e74",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.2-aarch64-f0a2a110ed9c.tar.gz",
-     "size": 8836304,
-     "blake2b-256": "f0a2a110ed9cae213b5ec408ac68799ecc71fc9b081b1eea4f93b2b7c013f472",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.3-aarch64-21068c4a9c87.tar.gz",
+     "size": 8975421,
+     "blake2b-256": "21068c4a9c8717ba044c28ab878e44dd3da5041f21c3887f7f52d791d2c8e8c8",
      "compression": "gzip"
     }
    }

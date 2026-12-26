@@ -9,7 +9,7 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
     euterpe gig.wav ...          those files, a track each
     euterpe song.eut             a project saved before
 
-## What it does (version 0.2)
+## What it does (version 0.3)
 
 - **Recordings** of any length: WAV (RF64 past 4 GB; 16, 24, 32-bit or
   float, any channels) read where they are, never copied; FLAC decoded
@@ -29,7 +29,11 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
   split and a delete, say) crossfade over 10 ms around the joint, and an
   edge with no fade of its own fades over 3 ms: no clicks (Options,
   Clickless edges). A clip's volume (before the track's effects and
-  fader): its yellow line dragged up or down, or . and ,. A grid of bars and beats (Grid,
+  fader): its yellow line dragged up or down, or . and ,. Stretch and
+  transpose (T, or Edit): a clip's length from 25 to 400% with its pitch
+  kept, its pitch up or down 24 semitones with its length kept (a phase
+  vocoder; the original untouched, the result cached); Shift and a drag
+  of its right edge stretches it. A grid of bars and beats (Grid,
   or Shift+G: its tempo and meter, Enter sets them) on the ruler and
   over the clips, its beats snapping targets; markers dragged by their
   flags, regions by their edges or whole, snapping too. The Options menu
@@ -51,7 +55,10 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
   compressor each, each band's reduction shown in its region; a band
   clicked shows its knobs, in its colour), imager (three bands' stereo
   width, from mono to twice as wide, each band dragged up or down; the
-  correlation shown), exciter (harmonics added above a frequency: tube,
+  correlation shown), denoise (a noise learned from a pause: select it,
+  Learn the noise; then lowered everywhere by up to its reduction, or
+  heard alone), dehum (50 or 60 Hz and its harmonics notched out),
+  exciter (harmonics added above a frequency: tube,
   even ones, or tape, odd ones), cabinet (a guitar speaker by its
   impulse response: your WAV or FLAC files, or three made from speakers'
   curves; fully wet, low and high cut), de-esser (the sibilance above a frequency lowered alone, or the
@@ -60,7 +67,11 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
   threshold's point dragged, a compressor's ratio by its line above it,
   its knee by the wheel, a limiter's ceiling; each part in the colour of
   the knob that moves it) and their gain reduction on a reverse meter; dragged to reorder;
-  ready-made chains (Mastering, Vocal, Live recording).
+  ready-made chains (Mastering, Vocal, Live recording), and your own:
+  the picker's "Save this chain..." keeps a track's or the master's
+  chain (settings, bypass, plugins' states) in ~/.euterpe/chains, listed
+  then under Chains (From: Yours); an effect's Presets button saves its
+  settings or loads them (~/.euterpe/presets).
 - **A channel's effects:** a chain of inserts (any number; its page,
   the channel's name clicked, shows them as tabs) and an FX bank: Mix,
   Add FX return (Hall, Plate, Room, Cathedral by convolution, Delay,
@@ -90,6 +101,26 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
   Measure the latency: with a cable from the output to the input, six
   clicks played and found again; the round trip kept for that rate and
   used where takes go from then on.
+- **MIDI tracks** (Mix, Add MIDI track; or a .mid file opened: a
+  track a part, channel 10 the drums): MIDI clips on the timeline
+  (dragged by their header, sized by their right edge; a double click
+  on an empty part of the lane adds one of a bar), played by a
+  SoundFont (SF2) of yours (the first one asked for, kept for the next;
+  its presets chosen under the track's name, drums in bank 128),
+  through the track's effects and fader as any track. A double click on
+  a clip opens its piano roll: a click adds a note (dragged: its
+  length), a note dragged moves, its right edge sizes it, the right
+  button takes it away, the wheel on it its velocity; the grid from 1/4
+  to 1/32 and triplets; Quantize. File, Export MIDI writes them as a
+  Standard MIDI File.
+- **A drum sequencer** (Mix, Add drum track): a MIDI track on the
+  SoundFont's drums (its kit chosen under its name: Standard, Room,
+  Power...), its clip a pattern of 1, 2 or 4 bars repeated across it.
+  A double click on the clip opens the steps: a row a drum (the usual
+  ones, or all of General MIDI's), 8, 16 or 32 steps a bar (or 12 and
+  24, triplets); a click turns a step on or off, the wheel its
+  velocity; swing; the step playing lit; the piano roll for the same
+  notes.
 - **Automation:** a track's volume, pan or any effect setting drawn as
   points over the track (its A button), read every 64 frames.
 - **Regions:** Find songs (F) proposes where a gig's songs are, from its
