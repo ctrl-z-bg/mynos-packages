@@ -975,11 +975,11 @@
   {
    "name": "xserver",
    "version": "26.1.0",
-   "revision": 1,
+   "revision": 2,
    "description": "X.Org server 26.1.0 on MyNOS: X11 programs, each window a MyNOS window; ssh -X (nettools) shows those of another machine with it",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.1+1671-ssh-ctrlc-387250a7",
+   "mynos": "2.0.1+1951-a86bf5607",
    "category": "internet",
    "generation": "2.1",
    "min_mynos": "2.0.1+1663",
@@ -990,21 +990,21 @@
    ],
    "archives": {
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/xserver-26.1.0-i386-907c02349604.tar.gz",
-     "size": 2538388,
-     "blake2b-256": "907c02349604e9c233479f49594799ffbe000286e6767ceb586d2320d635bdff",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/xserver-26.1.0-i386-9b39bef2198b.tar.gz",
+     "size": 2546995,
+     "blake2b-256": "9b39bef2198bde9812589736abdda03c146001fcd823922265aaba1da1849cbe",
      "compression": "gzip"
     },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/xserver-26.1.0-x86_64-121981d583cc.tar.gz",
-     "size": 2574905,
-     "blake2b-256": "121981d583ccb0e288f80691057c361e20dc9888e5ca8c5c3f11b819389e4a2c",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/xserver-26.1.0-x86_64-fd701ced6a98.tar.gz",
+     "size": 2581893,
+     "blake2b-256": "fd701ced6a98c11dfa68387f32d5a0068e8f26b7ae97363618a48ebc77bf2ffd",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/xserver-26.1.0-aarch64-a3e26738fed9.tar.gz",
-     "size": 2433941,
-     "blake2b-256": "a3e26738fed99990103652c080a964728bdc41ea381201d3c5f9ca18ed7e3a5a",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/xserver-26.1.0-aarch64-c1328def02a6.tar.gz",
+     "size": 2442831,
+     "blake2b-256": "c1328def02a6c7c8bf6ffd67d7edd6abc9f19fb0ecec40497e6945d035107e05",
      "compression": "gzip"
     }
    }
