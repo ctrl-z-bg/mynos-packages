@@ -9,7 +9,7 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
     euterpe gig.wav ...          those files, a track each
     euterpe song.eut             a project saved before
 
-## What it does (version 0.1d)
+## What it does (version 0.2)
 
 - **Recordings** of any length: WAV (RF64 past 4 GB; 16, 24, 32-bit or
   float, any channels) read where they are, never copied; FLAC decoded
@@ -25,7 +25,11 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
   Snap (G) brings moves, trims and selections onto clips' edges, markers
   and the playhead; Ripple on or off (a gap, or what follows moved back),
   and on all tracks at once. Clips that overlap crossfade (equal power)
-  over the overlap, an X shows where. A grid of bars and beats (Grid,
+  over the overlap, an X shows where; clips butted together (after a
+  split and a delete, say) crossfade over 10 ms around the joint, and an
+  edge with no fade of its own fades over 3 ms: no clicks (Options,
+  Clickless edges). A clip's volume (before the track's effects and
+  fader): its yellow line dragged up or down, or . and ,. A grid of bars and beats (Grid,
   or Shift+G: its tempo and meter, Enter sets them) on the ruler and
   over the clips, its beats snapping targets; markers dragged by their
   flags, regions by their edges or whole, snapping too. The Options menu
@@ -40,7 +44,22 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
   changed, rendered the same: a six-band EQ (its graph: a dot a band,
   dragged for frequency and gain, the wheel for Q, an analyser behind
   it), compressor, look-ahead limiter, reverb, delay, chorus, flanger,
-  gate, stereo width; their gain reduction shown; dragged to reorder;
+  gate, maximizer (louder by its threshold into a true-peak limiter:
+  the peaks between samples kept under its ceiling; its character the
+  release; Match sets the threshold for a loudness target from the
+  master's integrated loudness), multiband compressor (three bands on draggable crossovers, a
+  compressor each, each band's reduction shown in its region; a band
+  clicked shows its knobs, in its colour), imager (three bands' stereo
+  width, from mono to twice as wide, each band dragged up or down; the
+  correlation shown), exciter (harmonics added above a frequency: tube,
+  even ones, or tape, odd ones), cabinet (a guitar speaker by its
+  impulse response: your WAV or FLAC files, or three made from speakers'
+  curves; fully wet, low and high cut), de-esser (the sibilance above a frequency lowered alone, or the
+  whole; its band heard alone to find it), stereo width; the dynamics'
+  curves drawn (input against output, the level now a dot on it; the
+  threshold's point dragged, a compressor's ratio by its line above it,
+  its knee by the wheel, a limiter's ceiling; each part in the colour of
+  the knob that moves it) and their gain reduction on a reverse meter; dragged to reorder;
   ready-made chains (Mastering, Vocal, Live recording).
 - **A channel's effects:** a chain of inserts (any number; its page,
   the channel's name clicked, shows them as tabs) and an FX bank: Mix,
@@ -59,6 +78,18 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
   window opens from its panel's Window button (with the xserver and
   xlibs packages): what is turned there is part of the project (undo,
   saving, automation), and Euterpe's knobs move it.
+- **Recording** (a card that records and plays on one clock: soundd's
+  duplex stream): a track's R arms it, Rec (or Shift+R) records from the
+  playhead while the project plays, the armed tracks heard through their
+  effects; the take is placed where it was played, the round trip
+  taken into account. Mix, Add track gives an empty track, armed.
+  Options: a metronome while recording (on the project's tempo and
+  meter, the bar's first beat higher; heard, not recorded), a bar counted
+  in, and punch in and out on the selection (a bar of pre-roll before it,
+  only the selection kept, the recording stopped at its end). Mix,
+  Measure the latency: with a cable from the output to the input, six
+  clicks played and found again; the round trip kept for that rate and
+  used where takes go from then on.
 - **Automation:** a track's volume, pan or any effect setting drawn as
   points over the track (its A button), read every 64 frames.
 - **Regions:** Find songs (F) proposes where a gig's songs are, from its
