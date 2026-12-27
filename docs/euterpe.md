@@ -9,7 +9,7 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
     euterpe gig.wav ...          those files, a track each
     euterpe song.eut             a project saved before
 
-## What it does (version 0.4)
+## What it does (version 0.5)
 
 - **Recordings** of any length: WAV (RF64 past 4 GB; 16, 24, 32-bit or
   float, any channels) read where they are, never copied; FLAC decoded
@@ -132,6 +132,19 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
   just makes it even. Range (6 dB) and speed (Fast, Medium, Slow) are
   set in the dialog; gaps and breaths are not pushed up. The points can
   be edited by hand afterwards; Undo takes them all back.
+- **Several cores:** the tracks, the buses and FX returns are mixed side
+  by side on all the processor's cores (up to 8), and playing,
+  recording and the background jobs (export, stretch, align) each run on
+  a core of their own; on a Raspberry Pi 5 a mix of 16 tracks with
+  effects plays and exports about 2.2 times faster than on one core.
+  EUTERPE_DOMAINS=1 keeps it to one.
+- **32-bit MyNOS too:** on an i386, pkg compiles Euterpe from its
+  sources when it installs it (bytecode: the lighter effects play live,
+  the convolution reverb and the cabinet are for rendering). Its plugin
+  hosts are a package of their own there, euterpe-hosts, installed with
+  it;
+  the plugins (guitarix-lv2, mda-vst3) are built for the i386 too, and
+  run natively in their own processes.
 - **SoundFonts:** MIDI and drum tracks play through a SoundFont
   (.sf2) of yours: copy one to `/home/user/soundfonts/` (not into
   `/usr/local/pkg/euterpe`, which `pkg` replaces), then choose it in a
