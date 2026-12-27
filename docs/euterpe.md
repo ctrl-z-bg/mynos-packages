@@ -9,7 +9,7 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
     euterpe gig.wav ...          those files, a track each
     euterpe song.eut             a project saved before
 
-## What it does (version 0.3)
+## What it does (version 0.4)
 
 - **Recordings** of any length: WAV (RF64 past 4 GB; 16, 24, 32-bit or
   float, any channels) read where they are, never copied; FLAC decoded
@@ -113,6 +113,36 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
   button takes it away, the wheel on it its velocity; the grid from 1/4
   to 1/32 and triplets; Quantize. File, Export MIDI writes them as a
   Standard MIDI File.
+- **Mixing aids:** each channel's Ø inverts its polarity. Mix, Align
+  tracks: tracks recorded of one sound (a board's feed and the room's
+  microphones, say) lined up with the first chosen (or the first
+  track): the delay found (up to 200 ms) and the clips moved by it, the
+  polarity flipped where it is reversed; only where the match is
+  clear. Mix, Gain staging: every audio track brought to -18 dBFS RMS
+  (its clips' gains, before its effects), measured where it plays.
+  The EQ's Masking button: while playing, the other tracks' spectra
+  drawn behind its curve (the loudest of them in each sixth of an
+  octave), this track's as a line, and red at the foot where it and
+  another are both loud and within 6 dB, the track it meets most named
+  with the range.
+- **Vocal riding:** choose the vocal's track (drag across it), then Mix,
+  Ride vocal. Its volume lane is written so quiet words come up and loud
+  ones go down: it keeps the vocal the same distance over the rest of
+  the mix (typed, or where it sits now), or with Follow the music off
+  just makes it even. Range (6 dB) and speed (Fast, Medium, Slow) are
+  set in the dialog; gaps and breaths are not pushed up. The points can
+  be edited by hand afterwards; Undo takes them all back.
+- **SoundFonts:** MIDI and drum tracks play through a SoundFont
+  (.sf2) of yours: copy one to `/home/user/soundfonts/` (not into
+  `/usr/local/pkg/euterpe`, which `pkg` replaces), then choose it in a
+  track's instrument picker (under its name). The one Euterpe suggests:
+  FluidR3_GM (by Frank Wen, MIT licence, 141 MB), every General MIDI
+  instrument and drum kit: on a PC with Debian or Ubuntu,
+  `sudo apt install fluid-soundfont-gm` puts it in
+  `/usr/share/sounds/sf2/FluidR3_GM.sf2` (other distributions: their
+  fluid-soundfont package); copy it over (a USB stick, or scp).
+  Smaller ones work too (GeneralUser GS, TimGM6mb); a SoundFont's own
+  modulators are not read yet. None comes with Euterpe.
 - **A drum sequencer** (Mix, Add drum track): a MIDI track on the
   SoundFont's drums (its kit chosen under its name: Standard, Room,
   Power...), its clip a pattern of 1, 2 or 4 bars repeated across it.

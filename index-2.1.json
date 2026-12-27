@@ -631,13 +631,13 @@
   },
   {
    "name": "euterpe",
-   "version": "0.3",
+   "version": "0.4",
    "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, multiband compressor, limiter, loudness maximizer with true peak, gate, de-esser, exciter, stereo imager, guitar cabinet, reverbs including a convolution reverb with real spaces or your own impulse responses, delay, modulation; the dynamics drawn as curves you drag), noise reduction and hum removal, clickless edits, clip volume, time stretch and transpose, recording with a metronome and punch in and out (low-latency duplex sound, USB interfaces too), MIDI tracks played by SoundFonts (SF2) with a piano roll and MIDI files, a drum sequencer, chains and presets of your own, automation, CLAP, LV2 and VST3 plugins (each in a process of its own, their own windows through X), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
    "license": "MIT",
-   "archive": "packages/euterpe-0.3-78acbabf4a34.tar",
-   "size": 7168000,
-   "blake2b-256": "78acbabf4a34abdcfba836ce37306ef5242699d7b7f1699b37860ccb69adb93b",
-   "mynos": "2.0.1+1883-1c1046b71",
+   "archive": "packages/euterpe-0.4-4950fa1600d7.tar",
+   "size": 7249920,
+   "blake2b-256": "4950fa1600d7bd580a28cad8735296a1bc007933bb0f69710bd0d15317e0dfae",
+   "mynos": "2.0.1+2016-6029af720",
    "category": "multimedia",
    "depends": [],
    "programs": [
@@ -1011,11 +1011,11 @@
   },
   {
    "name": "euterpe",
-   "version": "0.3",
+   "version": "0.4",
    "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, multiband compressor, limiter, loudness maximizer with true peak, gate, de-esser, exciter, stereo imager, guitar cabinet, reverbs including a convolution reverb with real spaces or your own impulse responses, delay, modulation; the dynamics drawn as curves you drag), noise reduction and hum removal, clickless edits, clip volume, time stretch and transpose, recording with a metronome and punch in and out (low-latency duplex sound, USB interfaces too), MIDI tracks played by SoundFonts (SF2) with a piano roll and MIDI files, a drum sequencer, chains and presets of your own, automation, CLAP, LV2 and VST3 plugins (each in a process of its own, their own windows through X), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.1+1883-1c1046b71",
+   "mynos": "2.0.1+2016-6029af720",
    "category": "multimedia",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -1025,15 +1025,15 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.3-x86_64-38e68c5a401f.tar.gz",
-     "size": 8923703,
-     "blake2b-256": "38e68c5a401fe5a8e12a4a75be181080639f93f740d1ddb1d21c72869fbb6e74",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.4-x86_64-1fe3bda1c8fe.tar.gz",
+     "size": 9007387,
+     "blake2b-256": "1fe3bda1c8fefd35b04e7c1e7f2ab6c0b589af9297f7925ab8b91b70a8e182b1",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.3-aarch64-21068c4a9c87.tar.gz",
-     "size": 8975421,
-     "blake2b-256": "21068c4a9c8717ba044c28ab878e44dd3da5041f21c3887f7f52d791d2c8e8c8",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.4-aarch64-a82b12e00c7b.tar.gz",
+     "size": 9063492,
+     "blake2b-256": "a82b12e00c7bcab14e0d09d7292eb5f9a429269c01da39dfa2ba519e91041a98",
      "compression": "gzip"
     }
    }
