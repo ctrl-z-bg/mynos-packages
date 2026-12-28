@@ -9,12 +9,12 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
     euterpe gig.wav ...          those files, a track each
     euterpe song.eut             a project saved before
 
-## What it does (version 0.5)
+## What it does (version 0.5.1)
 
 - **Recordings** of any length: WAV (RF64 past 4 GB; 16, 24, 32-bit or
   float, any channels) read where they are, never copied; FLAC decoded
   once; MP3, Ogg, Opus, AAC through mediad. Their waveforms computed
-  once and kept in /home/user/.euterpe. A file at another rate than the
+  once and kept in ~/.euterpe. A file at another rate than the
   project's (the first file's) resampled to it once, kept there too.
 - **A timeline:** tracks of clips, zoomed in time and amplitude, a
   selection dragged across tracks. Editing never changes the files:
@@ -39,7 +39,7 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
   flags, regions by their edges or whole, snapping too. The Options menu
   says what snaps to what (the grid, clips' edges, markers and regions,
   the playhead), shows the grid, sets ripple; kept from one session to
-  the next (/home/user/.euterpe/options).
+  the next (~/.euterpe/options).
 - **A mixer** under the transport: a strip a track (mute, solo, pan,
   fader, meter, its effects, its sends), buses, and the master (fader,
   its effects, peak, true peak, momentary, short-term and integrated
@@ -81,9 +81,9 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
   (York Minster, Hamilton Mausoleum, Elveden Hall, a typing room, from
   OpenAIR, CC BY 4.0; Aula Carolina, a lecture room, a meeting room, an
   office, a stairway, from RWTH Aachen's AIR database, MIT: irs/CREDITS.txt),
-  or your own WAV or FLAC impulse responses (in /home/user/.euterpe/irs).
+  or your own WAV or FLAC impulse responses (in ~/.euterpe/irs).
 - **Plugins:** CLAP, LV2 and VST3 plugins built for MyNOS, yours in
-  /home/user/.euterpe/clap, .euterpe/lv2 and .euterpe/vst3, or packages'
+  ~/.euterpe/clap, .euterpe/lv2 and .euterpe/vst3, or packages'
   (guitarix-lv2: guitarix's effects; mda-vst3: mda's); each in a process
   of its own (claphost, lv2host, vst3host, in this package): one that crashes stops only itself. A plugin's own
   window opens from its panel's Window button (with the xserver and
@@ -132,6 +132,19 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
   just makes it even. Range (6 dB) and speed (Fast, Medium, Slow) are
   set in the dialog; gaps and breaths are not pushed up. The points can
   be edited by hand afterwards; Undo takes them all back.
+- **The mixer to your screen:** drag the top edge of the transport bar
+  to make the mixer taller or shorter (its faders follow); below a
+  height it turns compact (each channel: its name, M S, a volume
+  encoder, a light that shows sound, red when it clipped, and its
+  effects); View, Show or hide the mixer (X) takes it away. Kept between
+  sessions; a small screen begins compact. The channels scroll sideways
+  (the wheel over them) and the tracks up and down (the wheel over their
+  names, or the bar at the right) when they do not all fit. While it
+  plays or records, the view follows the playhead a page at a time
+  (Options, Follow the playhead while playing).
+- **Undo** (Ctrl+Z, Ctrl+Y) takes back everything you change: edits,
+  each move of a fader or knob, a turn of the wheel on one, the master's
+  volume, a plugin's settings changed in its own window.
 - **Several cores:** the tracks, the buses and FX returns are mixed side
   by side on all the processor's cores (up to 8), and playing,
   recording and the background jobs (export, stretch, align) each run on
@@ -146,7 +159,7 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
   the plugins (guitarix-lv2, mda-vst3) are built for the i386 too, and
   run natively in their own processes.
 - **SoundFonts:** MIDI and drum tracks play through a SoundFont
-  (.sf2) of yours: copy one to `/home/user/soundfonts/` (not into
+  (.sf2) of yours: copy one to `~/soundfonts/` (not into
   `/usr/local/pkg/euterpe`, which `pkg` replaces), then choose it in a
   track's instrument picker (under its name). The one Euterpe suggests:
   FluidR3_GM (by Frank Wen, MIT licence, 141 MB), every General MIDI
