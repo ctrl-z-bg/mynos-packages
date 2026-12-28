@@ -791,42 +791,6 @@
    }
   },
   {
-   "name": "scummvm",
-   "version": "2026.4.0",
-   "revision": 2,
-   "description": "ScummVM 2026.4.0: the adventure games of LucasArts, Revolution, Sierra... with the game files you have (Beneath a Steel Sky, Flight of the Amazon Queen, Lure of the Temptress are free); type scummvm",
-   "license": "GPL-3.0-or-later",
-   "kind": "native",
-   "mynos": "2.0.1+1571-d0ca5f528",
-   "category": "emulators",
-   "generation": "2.1",
-   "min_mynos": "2.1",
-   "depends": [],
-   "programs": [
-    "scummvm"
-   ],
-   "archives": {
-    "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-i386-c5ae71087965.tar.gz",
-     "size": 6510405,
-     "blake2b-256": "c5ae710879651d7dafb784c60e0e1c9e2bca0c4e31d2751828a9f3fed322a12a",
-     "compression": "gzip"
-    },
-    "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-x86_64-d8418725e821.tar.gz",
-     "size": 6367562,
-     "blake2b-256": "d8418725e8218c34d91547fdf8aa75f45526ab00330c5c4dc4eb48fd4864a98a",
-     "compression": "gzip"
-    },
-    "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/scummvm-2026.4.0-aarch64-ac730b815583.tar.gz",
-     "size": 6315414,
-     "blake2b-256": "ac730b815583f06dae9738d618bb756ef8b6753d77af83ecdbacde1c3a3455d0",
-     "compression": "gzip"
-    }
-   }
-  },
-  {
    "name": "ariadne",
    "version": "0.19",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
@@ -1229,6 +1193,2178 @@
      "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-hosts-0.5-i386-697997eb785a.tar.gz",
      "size": 1320762,
      "blake2b-256": "697997eb785a669063591b3c2fac37f84e8d8d35c69e5c14eb34fd1adf0b5f4f",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "SDL2",
+   "version": "2.32.76",
+   "description": "SDL 2's interface over SDL 3 (sdl2-compat)",
+   "license": "zlib",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "SDL3"
+   ],
+   "programs": [
+    "sdl2-config"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL2-2.32.76-aarch64-d903ad4aef28.tgz",
+     "size": 648850,
+     "blake2b-256": "d903ad4aef2824e354904c059f2ee98039f7276431b58b78657705730614b1d7",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL2-2.32.76-i386-10b3a551293d.tgz",
+     "size": 656854,
+     "blake2b-256": "10b3a551293df0d8918c6a6daf598a6c446b76da37b414da4802aa49401d8fb9",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL2-2.32.76.tgz",
+     "size": 648239,
+     "blake2b-256": "79477756056a697d0a4fb261919c355b91716fe50abda230039ed82ed1290751",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "SDL2_net",
+   "version": "2.2.0nb9",
+   "description": "Small sample cross-platform networking library",
+   "license": "zlib",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "SDL2"
+   ],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL2_net-2.2.0nb9-aarch64-a52dbdb39406.tgz",
+     "size": 27412,
+     "blake2b-256": "a52dbdb39406c79165e08996c5cada4790f983daf714058e8a377a8264c54bc2",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL2_net-2.2.0nb9-i386-1c3c15ac450b.tgz",
+     "size": 27741,
+     "blake2b-256": "1c3c15ac450b6599fe20e7864508583e7cb21372abf78ceb8b2ec151eb16c5f2",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL2_net-2.2.0nb9.tgz",
+     "size": 27189,
+     "blake2b-256": "9a1d0e90645d73a33560f4fd945b2bf8cc4c46010629e286ed8480fde4894dcd",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "SDL3",
+   "version": "3.4.16",
+   "description": "Simple DirectMedia Layer - cross-platform multimedia library",
+   "license": "zlib",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libiconv"
+   ],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL3-3.4.16-aarch64-61ed13891af6.tgz",
+     "size": 1369598,
+     "blake2b-256": "61ed13891af6fcb86ab0e3730327749c9669addd5e6ea9feb194309565db673c",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL3-3.4.16-i386-f8046a783c7b.tgz",
+     "size": 1440566,
+     "blake2b-256": "f8046a783c7bcbf92c92df180913354ca6ab50e18b1caf07395bf88510c64049",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL3-3.4.16.tgz",
+     "size": 1414741,
+     "blake2b-256": "1ccddd2a7030e65205f38c29deca100d7d6f59a9efb50eca9f9a6cfa09129e80",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "brotli",
+   "version": "1.2.1",
+   "description": "Generic-purpose lossless compression algorithm",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "brotli"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/brotli-1.2.1-aarch64-7ad177c4a5b9.tgz",
+     "size": 428593,
+     "blake2b-256": "7ad177c4a5b940e70f445ca2cea52dc72ad78e9020768f7f14c99982cccd0e45",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/brotli-1.2.1-i386-cf0315927eba.tgz",
+     "size": 410097,
+     "blake2b-256": "cf0315927eba3751d77e0516ef349df4e9862f79767d33897e432cd0915775a9",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/brotli-1.2.1.tgz",
+     "size": 424774,
+     "blake2b-256": "28ff73b4674a4bf32f71b21e2694daa53c73a50b3702f3a4f937947be2e179ff",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "bzip2",
+   "version": "1.0.8",
+   "description": "Block-sorting file compressor",
+   "license": "zlib",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "bunzip2",
+    "bzcat",
+    "bzcmp",
+    "bzdiff",
+    "bzegrep",
+    "bzfgrep",
+    "bzgrep",
+    "bzip2",
+    "bzip2recover",
+    "bzless",
+    "bzmore"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/bzip2-1.0.8-aarch64-1601cc229961.tgz",
+     "size": 105669,
+     "blake2b-256": "1601cc229961db8ad30f533021c8e09ebdccca79f4b97503da851167b9c24bc0",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/bzip2-1.0.8-i386-06c0f5e8f9bd.tgz",
+     "size": 104645,
+     "blake2b-256": "06c0f5e8f9bdcf5aae3e9cb52ed04c11a814b9ca1b29f793ec20ba5500bf6a8f",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/bzip2-1.0.8.tgz",
+     "size": 101596,
+     "blake2b-256": "3bd0a5b5c82cf56626b3f84d072724dcd548f84e8aa5396cfb0ce736f1181495",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "curl",
+   "version": "8.23.0",
+   "description": "Client that groks URLs",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "nghttp2",
+    "openssl",
+    "zlib"
+   ],
+   "programs": [
+    "curl",
+    "curl-config",
+    "wcurl"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/curl-8.23.0-aarch64-2c37c4705ba2.tgz",
+     "size": 1793114,
+     "blake2b-256": "2c37c4705ba227b1b562084472c045dfaf3f643373ce28303ef033836af6191b",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/curl-8.23.0-i386-fccf39b17c66.tgz",
+     "size": 1967178,
+     "blake2b-256": "fccf39b17c6692e67fe70e10d668a7811346a3bd034e1502bb6639460f07bde9",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/curl-8.23.0.tgz",
+     "size": 1818333,
+     "blake2b-256": "305b5e8b631c2773eeff12c651ebe3a9f8c513cd7bb046ec9a7162c6afd084ff",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "db4",
+   "version": "4.8.30nb1",
+   "description": "Berkeley DB version 4 from Oracle",
+   "license": "sleepycat-public",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "db4_archive",
+    "db4_checkpoint",
+    "db4_deadlock",
+    "db4_dump",
+    "db4_hotbackup",
+    "db4_load",
+    "db4_printlog",
+    "db4_recover",
+    "db4_sql",
+    "db4_stat",
+    "db4_upgrade",
+    "db4_verify"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/db4-4.8.30nb1-aarch64-21a1d8877001.tgz",
+     "size": 23273702,
+     "blake2b-256": "21a1d8877001465cb21a71eeda0bb73bc8bb1049eb47b5d29d989205a4468af9",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/db4-4.8.30nb1-i386-c4e4b57baacf.tgz",
+     "size": 23879674,
+     "blake2b-256": "c4e4b57baacf7c45e7cfd8bdd7191e579730566bebe1f4a27c65be028d3412c1",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/db4-4.8.30nb1.tgz",
+     "size": 23373362,
+     "blake2b-256": "f56e5e48e0faedce17042b117e56143a52f68106ac598130c85f23f1d01ea896",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "dosbox-x",
+   "version": "0.84.3nb16",
+   "description": "DOSBox fork with enhancements",
+   "license": "gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "fluidsynth",
+    "freetype2",
+    "ncurses",
+    "physfs",
+    "png",
+    "SDL2",
+    "SDL2_net"
+   ],
+   "programs": [
+    "dosbox-x"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/dosbox-x-0.84.3nb16-aarch64-32422c20e66a.tgz",
+     "size": 7420080,
+     "blake2b-256": "32422c20e66ae6853df3e8fe7a4fc19c091621543fe9769d42bbd5fadb6e5562",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/dosbox-x-0.84.3nb16-i386-52b137121d53.tgz",
+     "size": 7929912,
+     "blake2b-256": "52b137121d53f437e31cb296b17abe24e30ebd438dcf5438a62895ed882dca59",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/dosbox-x-0.84.3nb16.tgz",
+     "size": 7862170,
+     "blake2b-256": "e00a3eb409600c84e90c9fefa8ddd1e14e4b6083b29e3ecb5e1b193a54c4ed89",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "editline",
+   "version": "3.1.20250104nb1",
+   "description": "NetBSD Editline library (libedit) for generic line editing",
+   "license": "modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "ncurses"
+   ],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/editline-3.1.20250104nb1-aarch64-ae6c7ed2ef16.tgz",
+     "size": 244108,
+     "blake2b-256": "ae6c7ed2ef16863a378f600799bb6bb2473e506ab77f8a9760b97f564c2bb014",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/editline-3.1.20250104nb1-i386-ebdf0ffd456f.tgz",
+     "size": 260329,
+     "blake2b-256": "ebdf0ffd456f65f0fce2acafc762a038b531a58ab754dd7c0da7ddd32da5d6be",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/editline-3.1.20250104nb1.tgz",
+     "size": 245376,
+     "blake2b-256": "755a12a629171ec0c62a7b05424ed317ea4e70515e6335b49cd39bd6432b618c",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "expat",
+   "version": "2.11.0",
+   "description": "XML parser library written in C",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "xmlwf"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/expat-2.11.0-aarch64-1f8da34fa92f.tgz",
+     "size": 282360,
+     "blake2b-256": "1f8da34fa92fc776dd945b57d7907e8897eb7255ce1da6a3c266f48333bd716e",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/expat-2.11.0-i386-4c0e199b37de.tgz",
+     "size": 327244,
+     "blake2b-256": "4c0e199b37ded30563b3acdaf4d318b7f56455b538f6d97609a340b86ee0a12d",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/expat-2.11.0.tgz",
+     "size": 300612,
+     "blake2b-256": "550c5f846a849365381590c762655020f83d97bcd779830c9d0f27ae272a6e67",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "faad2",
+   "version": "2.11.3",
+   "description": "AAC decoding library",
+   "license": "gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "faad"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/faad2-2.11.3-aarch64-77739a92c4a8.tgz",
+     "size": 380120,
+     "blake2b-256": "77739a92c4a80b23ebc822fcebd731cef4c7798c2bfdadba9198214df4c7a169",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/faad2-2.11.3-i386-db41ef5cfc6b.tgz",
+     "size": 379013,
+     "blake2b-256": "db41ef5cfc6bf0ee93aff04d4a76222f9d9a6f8f3ec5951a915da35c9ec4c719",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/faad2-2.11.3.tgz",
+     "size": 379730,
+     "blake2b-256": "35ab5357693b1bd11a66aeba42b2685e46ef114ed59ff9255cb18a8a205091c4",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "flac",
+   "version": "1.5.0nb1",
+   "description": "Free lossless audio codec",
+   "license": "modified-bsd AND gnu-gpl-v2 AND gnu-lgpl-v2.1",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libogg"
+   ],
+   "programs": [
+    "flac",
+    "metaflac"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/flac-1.5.0nb1-aarch64-a36aa6de3458.tgz",
+     "size": 774585,
+     "blake2b-256": "a36aa6de3458f5175098711769f68d5c37985b52fc343b80b968fad1e3788eea",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/flac-1.5.0nb1-i386-693830ea7aed.tgz",
+     "size": 766158,
+     "blake2b-256": "693830ea7aeda7af6176b1651f9b440156c40200301e7af5bb465d810ac4d9a9",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/flac-1.5.0nb1.tgz",
+     "size": 817826,
+     "blake2b-256": "dd6f59c5f7125433863dc3b375e0729f13eefeb7ffaf438c00dedafa65bbdb68",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "fluidsynth",
+   "version": "2.6.0nb1",
+   "description": "Software synthesizer based on SoundFont2",
+   "license": "gnu-lgpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "editline",
+    "libsndfile"
+   ],
+   "programs": [
+    "fluidsynth"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/fluidsynth-2.6.0nb1-aarch64-1d274e7390d6.tgz",
+     "size": 819141,
+     "blake2b-256": "1d274e7390d615550eaee90ccac1dce51a6c5ee954f61bf0b7df5c9397ed617c",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/fluidsynth-2.6.0nb1-i386-0ee86efd1729.tgz",
+     "size": 936260,
+     "blake2b-256": "0ee86efd172942175d7a810934a929fe2200754bff88b50beca451782500f1f6",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/fluidsynth-2.6.0nb1.tgz",
+     "size": 869301,
+     "blake2b-256": "b0b147ba7fbf43bcfdf463ef1efd85135f3e64aabade013e73b0cb6d358caaf9",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "freetype2",
+   "version": "2.14.3",
+   "description": "Font rendering engine and library API",
+   "license": "gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "brotli",
+    "bzip2",
+    "png",
+    "zlib"
+   ],
+   "programs": [
+    "freetype-config"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/freetype2-2.14.3-aarch64-21da01437129.tgz",
+     "size": 1035993,
+     "blake2b-256": "21da014371298819e4804fee70c112770f02877619374b6b0bbf456268fef5d3",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/freetype2-2.14.3-i386-6c5ca56e78a7.tgz",
+     "size": 1101196,
+     "blake2b-256": "6c5ca56e78a706f73bf6a903ab640a13da642d48f74b0ad1ba8de5c2521bdb55",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/freetype2-2.14.3.tgz",
+     "size": 1056669,
+     "blake2b-256": "6ae161a2a0101d57c8f72c4b996ebc29a892b4a7f6fd22683fa24852d986c764",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "fribidi",
+   "version": "1.0.18",
+   "description": "Free Implementation of the Unicode Bidirectional Algorithm",
+   "license": "gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "fribidi"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/fribidi-1.0.18-aarch64-f613a25de500.tgz",
+     "size": 97799,
+     "blake2b-256": "f613a25de500904865d2b4daed957c4aedb0f26a98a59833538716b90266b2bf",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/fribidi-1.0.18-i386-7b805119062e.tgz",
+     "size": 102684,
+     "blake2b-256": "7b805119062e7621066190a0c44dc26cc95ae93de535e6616ff88aa94eba6971",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/fribidi-1.0.18.tgz",
+     "size": 99449,
+     "blake2b-256": "5a7cc672dc76cbbff10ffbc2d1062cec2908a63f02216cf59cfef1c991f83fe5",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "gcem",
+   "version": "1.18.0",
+   "description": "Templated C++ library for computation of mathematical functions",
+   "license": "apache-2.0",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/gcem-1.18.0-aarch64-4c1473aa7d8f.tgz",
+     "size": 34942,
+     "blake2b-256": "4c1473aa7d8f81c9f3f8d03dada2b94b8ae71d4e2a4cce2afbda7f8930622286",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/gcem-1.18.0-i386-12fa58f1b0df.tgz",
+     "size": 34939,
+     "blake2b-256": "12fa58f1b0dfd6b1e5eadc5848cb80e2c2dbad90cfb07891e30173d344a49f2e",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/gcem-1.18.0.tgz",
+     "size": 34934,
+     "blake2b-256": "54eb30cf19e5f15f66716048d7d3ad7cefaf624037c0210f247e87bd13c29095",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "gdbm",
+   "version": "1.26",
+   "description": "The GNU database manager",
+   "license": "gnu-gpl-v3",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "ncurses",
+    "pkg_install-info",
+    "readline"
+   ],
+   "programs": [
+    "gdbm_dump",
+    "gdbm_load",
+    "gdbmtool"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/gdbm-1.26-aarch64-aee2b28747de.tgz",
+     "size": 341029,
+     "blake2b-256": "aee2b28747de1d4f908c5cd4d82da090317c03a3eb66dc0be7bc3a113a141ad9",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/gdbm-1.26-i386-9705ca2de6c0.tgz",
+     "size": 357054,
+     "blake2b-256": "9705ca2de6c0f3fa35399d2ee987fd8657d139d4847cadf2b2fc95d36f664db5",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/gdbm-1.26.tgz",
+     "size": 340667,
+     "blake2b-256": "a248433e62987e748d908ce8a616b570929906178ea23ce00558977c80ae71f1",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "gdbm_compat",
+   "version": "1.26",
+   "description": "The GNU database manager Compat library for dbm and ndbm",
+   "license": "gnu-gpl-v3",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "gdbm"
+   ],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/gdbm_compat-1.26-aarch64-181e745bef79.tgz",
+     "size": 13519,
+     "blake2b-256": "181e745bef796509a9674c367b97faee3f2062351e4a3b401e953b1ab5a71d14",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/gdbm_compat-1.26-i386-a74ca8b6ca1d.tgz",
+     "size": 13796,
+     "blake2b-256": "a74ca8b6ca1d99ffcc263cf26c1a17e23581556629ec5cabfcbe4d37862bf6e3",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/gdbm_compat-1.26.tgz",
+     "size": 13173,
+     "blake2b-256": "74856759af2fe1ce792f203bb16dc8d3accdba5c86cac1334f9d848d82cb59e5",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "giflib",
+   "version": "6.1.3",
+   "description": "GIF image format library",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/giflib-6.1.3-aarch64-7babb2da15e7.tgz",
+     "size": 47624,
+     "blake2b-256": "7babb2da15e783ecdef6575577cda7d829cdb13e1e5277707005d277d54c1a63",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/giflib-6.1.3-i386-b4b953d89e37.tgz",
+     "size": 50031,
+     "blake2b-256": "b4b953d89e378d5daa98d741a7cec42862a159a069a6fcfc8c4a85fe4bf85b4a",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/giflib-6.1.3.tgz",
+     "size": 46283,
+     "blake2b-256": "d6a2e9d0a54c987b1f9518294724a14bd81403811bc1496edd10c39cd7cce01e",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "git-base",
+   "version": "2.55.0nb1",
+   "description": "GIT Tree History Storage Tool (base package)",
+   "license": "gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "curl",
+    "expat",
+    "openssl",
+    "pcre2",
+    "zlib"
+   ],
+   "programs": [
+    "git",
+    "git-cvsserver",
+    "git-receive-pack",
+    "git-shell",
+    "git-upload-archive",
+    "git-upload-pack",
+    "scalar"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/git-base-2.55.0nb1-aarch64-475c126fa384.tgz",
+     "size": 22265713,
+     "blake2b-256": "475c126fa38439a952f0a55143f46d2539ba9a6e65430dc15585b2b413524039",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/git-base-2.55.0nb1-i386-16e09ddb7d08.tgz",
+     "size": 24933143,
+     "blake2b-256": "16e09ddb7d088a1f6680e67c615e4adcb6e7688e69998b94bf051c95b5fb5fd0",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/git-base-2.55.0nb1.tgz",
+     "size": 22677872,
+     "blake2b-256": "bbaa732bfa982f2c68abd9061c6469da6c375f6c89f084723bd37e4f7de7b015",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "hicolor-icon-theme",
+   "version": "0.18",
+   "description": "Standard icon theme called hicolor",
+   "license": "gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/hicolor-icon-theme-0.18-aarch64-c19924ce4bbd.tgz",
+     "size": 16735,
+     "blake2b-256": "c19924ce4bbd4ffce740f054017bef8d30cb61cd96eec9a7a54f236bff612816",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/hicolor-icon-theme-0.18-i386-5bd56be7fa04.tgz",
+     "size": 16737,
+     "blake2b-256": "5bd56be7fa042892451859b9471a5f25a6f4cd5f22db78eddae81e5f563967da",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/hicolor-icon-theme-0.18.tgz",
+     "size": 16726,
+     "blake2b-256": "a3b86ac69179797bf13b75759dd6febe3c9898cd545c062b57dd9fc205603bb6",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "lame",
+   "version": "4.0nb1",
+   "description": "Fast, high quality MP3 encoder",
+   "license": "gnu-lgpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libiconv",
+    "mpg123",
+    "ncurses"
+   ],
+   "programs": [
+    "lame"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/lame-4.0nb1-aarch64-666a93a7c2b6.tgz",
+     "size": 525677,
+     "blake2b-256": "666a93a7c2b6f23abc966aab1f0f350fc640def3238c0bc004c0d16aedf9b8d5",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/lame-4.0nb1-i386-a6985be51a9b.tgz",
+     "size": 543040,
+     "blake2b-256": "a6985be51a9b6941ceb6bd0c7e8a581534608d6fda9dfab0e6e900dce7c0131e",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/lame-4.0nb1.tgz",
+     "size": 531727,
+     "blake2b-256": "fedc16ac0179fe8c30d547df13b5cd8deba4b09e80f089169a42591f07731eb5",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "less",
+   "version": "704",
+   "description": "Pager similar to more and pg",
+   "license": "2-clause-bsd OR gnu-gpl-v3",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "ncurses"
+   ],
+   "programs": [
+    "less",
+    "lesskey"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/less-704-aarch64-a58d34e02da2.tgz",
+     "size": 169105,
+     "blake2b-256": "a58d34e02da24e7fe3c0068600af22e2a6d1fc36cf54ea1c770fede29dfeadce",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/less-704-i386-f18f5c1dd032.tgz",
+     "size": 181359,
+     "blake2b-256": "f18f5c1dd03252cade885edfc05dcd1b141a5dabe1310b3b34eb31a14db52b7a",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/less-704.tgz",
+     "size": 170035,
+     "blake2b-256": "db0d98557d898975212ccef5dafa341a376ffe94464b26cdfb63997cfbcf9b88",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libarchive",
+   "version": "3.8.9",
+   "description": "Library to read/create different archive formats",
+   "license": "2-clause-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "bzip2",
+    "xz",
+    "zlib"
+   ],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libarchive-3.8.9-aarch64-1b0ffb2f7b25.tgz",
+     "size": 1104176,
+     "blake2b-256": "1b0ffb2f7b25f4648502002ce30575d8ded9b55bfa669e1476dbe0080ab4fa67",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libarchive-3.8.9-i386-45a1199837b9.tgz",
+     "size": 1206948,
+     "blake2b-256": "45a1199837b9b70f9778578fa99e7674c97194c6bf028f2c6b1683ed790718f6",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libarchive-3.8.9.tgz",
+     "size": 1106154,
+     "blake2b-256": "c198f0eedcf6d4f7bf26acb8255f18991b7b227a1157716082e1e77af44f869c",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libfetch",
+   "version": "2.40nb6",
+   "description": "Library to access HTTP/FTP server",
+   "license": "modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libfetch-2.40nb6-aarch64-6ba12c20fca7.tgz",
+     "size": 45678,
+     "blake2b-256": "6ba12c20fca7a5e3e63d8546d0cbf4b0bf1cd244a283e396295a9fddf2fb058c",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libfetch-2.40nb6-i386-41318d069cd7.tgz",
+     "size": 48551,
+     "blake2b-256": "41318d069cd7fb21147ece71962fdc02f723e2540f7f3ef54c13c3eefbdd8663",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libfetch-2.40nb6.tgz",
+     "size": 45152,
+     "blake2b-256": "50889ae0ffe27a127dfa5776d86534bc43ba977939751d97de047c79b28f5e06",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libffi",
+   "version": "3.8.1",
+   "description": "Foreign function interface",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "pkg_install-info"
+   ],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libffi-3.8.1-aarch64-cf1b43dd72a0.tgz",
+     "size": 73882,
+     "blake2b-256": "cf1b43dd72a0f0a94cf2394ff53e54cb067bbc613060f603c48ecfbe9337a242",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libffi-3.8.1-i386-5925b1ffdc62.tgz",
+     "size": 76048,
+     "blake2b-256": "5925b1ffdc62af978a3199d66d89131309b565581bd36030a1f740b02e17a642",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libffi-3.8.1.tgz",
+     "size": 84898,
+     "blake2b-256": "797a90ef985c2f12597eca5df3d51e14c385dd718968e800e56b9438d4138c56",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libiconv",
+   "version": "1.19",
+   "description": "Character set conversion library",
+   "license": "gnu-gpl-v3 AND gnu-lgpl-v2.1",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "iconv"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libiconv-1.19-aarch64-caf0bdc860d2.tgz",
+     "size": 1397747,
+     "blake2b-256": "caf0bdc860d2113f9b838d388378b7a1a7a0f3b540efc0fa9c0fd7f67b00d9a0",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libiconv-1.19-i386-7e85249804ba.tgz",
+     "size": 1405697,
+     "blake2b-256": "7e85249804babd32a544978d99c65da30b2ee20b3136e369498695c2f1eaa437",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libiconv-1.19.tgz",
+     "size": 1402725,
+     "blake2b-256": "442913501842d7f64db6472219af7d625ef938a371e485cd73514c259e73c9b1",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libjpeg-turbo",
+   "version": "3.2.0nb2",
+   "description": "Accelerated libjpeg with SIMD instructions",
+   "license": "gnu-lgpl-v2 AND ijg",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "zlib"
+   ],
+   "programs": [
+    "cjpeg",
+    "djpeg",
+    "jpegtran",
+    "rdjpgcom",
+    "tjbench",
+    "wrjpgcom"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libjpeg-turbo-3.2.0nb2-aarch64-f34a5899405a.tgz",
+     "size": 1396119,
+     "blake2b-256": "f34a5899405a3b3934b6a8214768cef1b094db07261b001ce2f06ae9ce3828f6",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libjpeg-turbo-3.2.0nb2-i386-89094a3aaff3.tgz",
+     "size": 1483332,
+     "blake2b-256": "89094a3aaff3e7943d9b22257bc7174095fdd562b6ff48e590a9bb6df056267f",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libjpeg-turbo-3.2.0nb2.tgz",
+     "size": 1471409,
+     "blake2b-256": "4563cdc7e9c98d1054db7037f04bb408fcb44fe98e39beb93ff23e855a2a861c",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libmad",
+   "version": "0.15.1bnb3",
+   "description": "High-quality MPEG audio decoder",
+   "license": "gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libmad-0.15.1bnb3-aarch64-675dd9d8d043.tgz",
+     "size": 144625,
+     "blake2b-256": "675dd9d8d04387d0dbfb90e272fb36c46dfeca45105de774659bb5b8a7df60d5",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libmad-0.15.1bnb3-i386-a43713506690.tgz",
+     "size": 149607,
+     "blake2b-256": "a43713506690417da7ada102cf79f1a30418190c88635ba35b1d481b93e1c0b0",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libmad-0.15.1bnb3.tgz",
+     "size": 143597,
+     "blake2b-256": "9783fccd1f194a519add9b2e31f2435cb5113aeb900237011bb265dbd14bfe38",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libmpeg2",
+   "version": "0.5.1",
+   "description": "Library for decoding mpeg-2 and mpeg-1 video streams",
+   "license": "",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libmpeg2-0.5.1-aarch64-52f15c59fc99.tgz",
+     "size": 111878,
+     "blake2b-256": "52f15c59fc999238a26e16ace2650637bb50a5219bbe166ffa2b5a0931953305",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libmpeg2-0.5.1-i386-f74db8292c80.tgz",
+     "size": 129520,
+     "blake2b-256": "f74db8292c80f98a18b6adb59dbd66c3094d8a0f4240cc4cabc1711a6fb4123e",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libmpeg2-0.5.1.tgz",
+     "size": 130898,
+     "blake2b-256": "74c195d984fe373354624bb3c8ba86f43d9d90d23a7e988429ad94c7d0ebd868",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libnbcompat",
+   "version": "20251029",
+   "description": "Portable NetBSD compatibility library",
+   "license": "2-clause-bsd AND modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libnbcompat-20251029-aarch64-e19af13f76d0.tgz",
+     "size": 133985,
+     "blake2b-256": "e19af13f76d02151ad6305c9565ebf361d0a43fcd8455299c4bf4119d8f44f01",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libnbcompat-20251029-i386-b3598c153877.tgz",
+     "size": 138083,
+     "blake2b-256": "b3598c15387757e00b70cf828f997651bb786db6d6fb899b58518b0bad4e78c1",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libnbcompat-20251029.tgz",
+     "size": 134799,
+     "blake2b-256": "6b622b66ae18a3ff598f9174548dc9bfc1cbb8662d663a6153363ff812e9935e",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libogg",
+   "version": "1.3.6",
+   "description": "Ogg project codecs library",
+   "license": "modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libogg-1.3.6-aarch64-94615fe9ae1d.tgz",
+     "size": 234328,
+     "blake2b-256": "94615fe9ae1d795e6abb2eda869bbb5aa57ef88a5de166be850f1216879f48fd",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libogg-1.3.6-i386-b09368065289.tgz",
+     "size": 237953,
+     "blake2b-256": "b0936806528955ae14bdecd260238b6ca73509874d7195e8771e9f3bf42c2600",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libogg-1.3.6.tgz",
+     "size": 234407,
+     "blake2b-256": "5af1dea5cc5de9174c176e2a234bbcdc8538dca4d299078f543e81844b345be8",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libopus",
+   "version": "1.6.1nb1",
+   "description": "Totally open, royalty-free, highly versatile audio codec library",
+   "license": "modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libopus-1.6.1nb1-aarch64-68476cc02124.tgz",
+     "size": 558318,
+     "blake2b-256": "68476cc02124efb03bf875b99d4f78a60a50959760e1833eb944981325e2c69b",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libopus-1.6.1nb1-i386-e800666bd9b7.tgz",
+     "size": 607170,
+     "blake2b-256": "e800666bd9b7c79518c19dadb53154df99085b525c88ddccc190ed9561ef9e39",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libopus-1.6.1nb1.tgz",
+     "size": 602081,
+     "blake2b-256": "974251f31d909f3a1289e7d146a99184e0b22aacc62105623467871b5d58edaf",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libsndfile",
+   "version": "1.2.2nb3",
+   "description": "Library for reading and writing audio files",
+   "license": "gnu-lgpl-v2.1",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "flac",
+    "lame",
+    "libogg",
+    "libopus",
+    "libvorbis",
+    "mpg123",
+    "ncurses"
+   ],
+   "programs": [
+    "sndfile-cmp",
+    "sndfile-concat",
+    "sndfile-convert",
+    "sndfile-deinterleave",
+    "sndfile-info",
+    "sndfile-interleave",
+    "sndfile-metadata-get",
+    "sndfile-metadata-set",
+    "sndfile-play",
+    "sndfile-salvage"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libsndfile-1.2.2nb3-aarch64-fa28873c5629.tgz",
+     "size": 682181,
+     "blake2b-256": "fa28873c5629de1c7c9bd0ad97171986ac8af49c9c605f143c8eb441fd3b646d",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libsndfile-1.2.2nb3-i386-e212b35feff1.tgz",
+     "size": 764719,
+     "blake2b-256": "e212b35feff1ab07966751d526f04649796f054f78cc3f555f9a0773ac3549c9",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libsndfile-1.2.2nb3.tgz",
+     "size": 692794,
+     "blake2b-256": "3fc2c2c97d4d265314be8a48b87b84c957ae58cdc5640ab8c477c0075582b455",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libtheora",
+   "version": "1.2.0nb1",
+   "description": "Video codec for Ogg multimedia streaming",
+   "license": "modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libogg",
+    "libvorbis"
+   ],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libtheora-1.2.0nb1-aarch64-4d70079978fb.tgz",
+     "size": 673238,
+     "blake2b-256": "4d70079978fb5cf51bb9f6ee0bbd3a56e7853a95670f33a8fd6aa519f83b8bbe",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libtheora-1.2.0nb1-i386-862bf3c63d0f.tgz",
+     "size": 706310,
+     "blake2b-256": "862bf3c63d0fc3b91bd43a0ac6cb816c9640bd0747a871f9c09d8bfc64ffe835",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libtheora-1.2.0nb1.tgz",
+     "size": 715292,
+     "blake2b-256": "6280f17f91c127c930813d08a89363d19740cf9b5a35b6151b4164c191823e68",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libuuid",
+   "version": "2.42.3",
+   "description": "Generate unique identifiers for objects",
+   "license": "modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "uuidgen"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libuuid-2.42.3-aarch64-e626bf12c68e.tgz",
+     "size": 57814,
+     "blake2b-256": "e626bf12c68ef628acfb28b9d6cf0f56e583caddb411512379933aaf4f590c1c",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libuuid-2.42.3-i386-766ef8d5048c.tgz",
+     "size": 56669,
+     "blake2b-256": "766ef8d5048c75d6250eadbc8c36951348182c15cdfd8b558ab97933cb8dd225",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libuuid-2.42.3.tgz",
+     "size": 51797,
+     "blake2b-256": "778d3a69d61f3f1fcfcc416da9e951ddba3801be4383e0cea80ee72270c20a11",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libvorbis",
+   "version": "1.3.7",
+   "description": "Library for the Ogg Vorbis audio encoding format",
+   "license": "modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libogg"
+   ],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libvorbis-1.3.7-aarch64-78716afdb0f6.tgz",
+     "size": 643199,
+     "blake2b-256": "78716afdb0f670211070501062de92b4cd5ced3473056efc1ab71903d11e5241",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libvorbis-1.3.7-i386-bdb3b97d8051.tgz",
+     "size": 643206,
+     "blake2b-256": "bdb3b97d8051a431ff56c21d05f115e3e7a767333823ce4b9063782b8ce54241",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libvorbis-1.3.7.tgz",
+     "size": 648450,
+     "blake2b-256": "2a6433d95a5b640bb3917113c97d553f497947ad738c7fc338743fc3511ba086",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libxml2",
+   "version": "2.15.4",
+   "description": "XML parser library from the GNOME project",
+   "license": "modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libiconv",
+    "xmlcatmgr",
+    "zlib"
+   ],
+   "programs": [
+    "xml2-config",
+    "xmlcatalog",
+    "xmllint"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libxml2-2.15.4-aarch64-d8f59542c5b2.tgz",
+     "size": 1406843,
+     "blake2b-256": "d8f59542c5b25b3adbf964ab19f4b3de2be5391c3090e7f21395f784334ae5ae",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libxml2-2.15.4-i386-f86883bee833.tgz",
+     "size": 1553570,
+     "blake2b-256": "f86883bee83332ce2828f9dc72b1736eacd4b944b31a486ae139fae3fd665f79",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libxml2-2.15.4.tgz",
+     "size": 1443370,
+     "blake2b-256": "98e51f0dd7fdf81095dc88afdd541826bf860c6158f89ecb88e0529b9e017f93",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "lua54",
+   "version": "5.4.9",
+   "description": "Lightweight, embeddable scripting language (v5.4)",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "editline"
+   ],
+   "programs": [
+    "lua5.4",
+    "luac5.4"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/lua54-5.4.9-aarch64-5b874644965b.tgz",
+     "size": 533663,
+     "blake2b-256": "5b874644965bf5b212fb5833709f060e92b2e0c6e71728244711490783e30780",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/lua54-5.4.9-i386-7640f1985d8b.tgz",
+     "size": 605568,
+     "blake2b-256": "7640f1985d8b2670db4554254d2f3eddb894b897ebde7bd28d0e5bab9f8d5223",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/lua54-5.4.9.tgz",
+     "size": 544162,
+     "blake2b-256": "51dfbe3dc2e843e04eba5a08ca4278c20a0c8c50fcc6d5a5acf8c5fec53fb9ec",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "mpdecimal",
+   "version": "4.0.1",
+   "description": "C/C++ arbitrary precision decimal floating point libraries",
+   "license": "2-clause-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/mpdecimal-4.0.1-aarch64-a443ee78706f.tgz",
+     "size": 759029,
+     "blake2b-256": "a443ee78706fcae466bfc48835c58389abd55519d6fb224084ab2ad89a762526",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/mpdecimal-4.0.1-i386-c6b379a6282f.tgz",
+     "size": 831063,
+     "blake2b-256": "c6b379a6282f906867121f2ec020677d033d9a35db329bbe9cca019db766ecb3",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/mpdecimal-4.0.1.tgz",
+     "size": 779948,
+     "blake2b-256": "2fc298539b869dd4690a4e724543e21c22c88f8e1851eb885cb3e881f440a442",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "mpg123",
+   "version": "1.33.7",
+   "description": "MPEG layer 1, 2, and 3 audio player",
+   "license": "gnu-lgpl-v2.1",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "mpg123",
+    "mpg123-id3dump",
+    "mpg123-strip",
+    "out123"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/mpg123-1.33.7-aarch64-d8350cdd16f7.tgz",
+     "size": 538674,
+     "blake2b-256": "d8350cdd16f79e54dc978ab71d74195505b31dba8e7b452c83dc48d7f542d7dd",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/mpg123-1.33.7-i386-4f2e1eaeacdc.tgz",
+     "size": 503002,
+     "blake2b-256": "4f2e1eaeacdc033af25a7a54bc4427fda4e3efebb5b1088e357a9c61a35fa003",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/mpg123-1.33.7.tgz",
+     "size": 519813,
+     "blake2b-256": "9839eb62a5edb254609b88ff76a69526cf20fb03a0742701e5fb84b9c3754de8",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "ncurses",
+   "version": "6.6",
+   "description": "CRT screen handling and optimization package",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "captoinfo",
+    "clear",
+    "infocmp",
+    "infotocap",
+    "ncurses6-config",
+    "reset",
+    "tabs",
+    "tic",
+    "toe",
+    "tput",
+    "tset"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/ncurses-6.6-aarch64-b0a197ecb0b5.tgz",
+     "size": 1735895,
+     "blake2b-256": "b0a197ecb0b52a43cda32089145dd48c0fc164d833fbc3a5908d3816657776cb",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/ncurses-6.6-i386-432abf96d8a6.tgz",
+     "size": 1798509,
+     "blake2b-256": "432abf96d8a66cb26e4d0447a656503533b12c17a27df68a7e892f98bd1a0651",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/ncurses-6.6.tgz",
+     "size": 1747414,
+     "blake2b-256": "d64f58610b42c0fc4eddd1889d006449ddfff9717c3d9b0bff34359dd5ad1726",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "nghttp2",
+   "version": "1.70.0",
+   "description": "Implementation of HTTP/2 in C",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libxml2"
+   ],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/nghttp2-1.70.0-aarch64-3a0dd09e2706.tgz",
+     "size": 277646,
+     "blake2b-256": "3a0dd09e2706ce4d5e3f0b116dcea393d7c6018200267cc9a64277fd83316a21",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/nghttp2-1.70.0-i386-68c9e09939b1.tgz",
+     "size": 299463,
+     "blake2b-256": "68c9e09939b15352480e2edb04f88ace9075372cf620869dfaa713a7d3c9a7f8",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/nghttp2-1.70.0.tgz",
+     "size": 278698,
+     "blake2b-256": "4fb84765dd13eb9981c42bceee32acdb71368cc711d9c0dc490c48f97e1795f5",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "openssl",
+   "version": "3.6.5",
+   "description": "Secure Socket Layer and cryptographic library",
+   "license": "openssl",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "c_rehash",
+    "openssl"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/openssl-3.6.5-aarch64-3bc8e2e9c663.tgz",
+     "size": 10151565,
+     "blake2b-256": "3bc8e2e9c6639084734cb68823877efff73366a845c2410779dfe7e497f1dc52",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/openssl-3.6.5-i386-b2a816bb41d2.tgz",
+     "size": 9449748,
+     "blake2b-256": "b2a816bb41d20e29c52d3ab6e73ee36598284eb96f998e8bb2baacf24be42887",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/openssl-3.6.5.tgz",
+     "size": 9383848,
+     "blake2b-256": "f6a0a9112bd643e1793d07c25d332f5899ddb1cd9b8208a5e4ea076322caaa02",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "pcre2",
+   "version": "10.49",
+   "description": "Perl Compatible Regular Expressions library (major version 2)",
+   "license": "modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "bzip2",
+    "zlib"
+   ],
+   "programs": [
+    "pcre2-config",
+    "pcre2grep",
+    "pcre2test"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/pcre2-10.49-aarch64-0a9f34bf0944.tgz",
+     "size": 2006314,
+     "blake2b-256": "0a9f34bf09443a9337f4f91adfa70698ad40e7bc37f588fbde672973f445093b",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/pcre2-10.49-i386-be5e22610ec4.tgz",
+     "size": 2108253,
+     "blake2b-256": "be5e22610ec409e69454f9d9ce917d69d43d55e0b8415513bd4c37a4810009dc",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/pcre2-10.49.tgz",
+     "size": 2078115,
+     "blake2b-256": "f5ec901c3fb0fa2fa171892d81c1da6e464703fa86e2f4dfb371828322d41360",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "physfs",
+   "version": "3.2.0",
+   "description": "Library providing abstract access to various archives",
+   "license": "zlib",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "editline",
+    "ncurses",
+    "zlib"
+   ],
+   "programs": [
+    "test_physfs"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/physfs-3.2.0-aarch64-0d30ff9b9f8a.tgz",
+     "size": 224337,
+     "blake2b-256": "0d30ff9b9f8a2e902f2e7543ad7cec86b53551d078bc0a4ddd916a974e85662b",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/physfs-3.2.0-i386-e0c36d2064b6.tgz",
+     "size": 242583,
+     "blake2b-256": "e0c36d2064b6cef798e704025b533df46789d4cb79e16dc82b688480a98da344",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/physfs-3.2.0.tgz",
+     "size": 224634,
+     "blake2b-256": "c7da9b335f934ad3cfd1a5e5fc50c06b0c955c0910e3dc21799d1ed67e974ed4",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "pkg_install-info",
+   "version": "4.5nb3",
+   "description": "Standalone GNU info file installation utility",
+   "license": "gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "pkg_install-info"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/pkg_install-info-4.5nb3-aarch64-58e0fc543881.tgz",
+     "size": 16503,
+     "blake2b-256": "58e0fc543881612b91cf840d96d52159d19ed69f7575af7c76a7cee4156d3670",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/pkg_install-info-4.5nb3-i386-352cdea563a3.tgz",
+     "size": 17591,
+     "blake2b-256": "352cdea563a3d94f24d2cdf40d63752b5e6d9a7b8028b9a9a8d23c0a0a782c86",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/pkg_install-info-4.5nb3.tgz",
+     "size": 17215,
+     "blake2b-256": "4af548a9c6989aa5647c086cb264772d2cbd7f00bf6604cec5fb57eb0eb073b5",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "pkg_install",
+   "version": "20260227",
+   "description": "Package management and administration tools for pkgsrc",
+   "license": "modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/pkg_install-20260227-aarch64-a99538bba83d.tgz",
+     "size": 1471054,
+     "blake2b-256": "a99538bba83de3cc4e2aa3fa285954c0ad922e939c718961498b69e0b016e309",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/pkg_install-20260227-i386-29acce5f4438.tgz",
+     "size": 1595088,
+     "blake2b-256": "29acce5f443823f0e356a1daff91d2c0a6f37c51d4f9493183aefe96cafa0373",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/pkg_install-20260227.tgz",
+     "size": 1465745,
+     "blake2b-256": "109396885be4fa5bc7c372239427125076db73e4a196dcd44f4a209e7bd0053b",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "pkgin",
+   "version": "26.4.0",
+   "description": "Apt / yum like tool for managing pkgsrc binary packages",
+   "license": "modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libarchive",
+    "pkg_install",
+    "sqlite3"
+   ],
+   "programs": [
+    "pkgin"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/pkgin-26.4.0-aarch64-508aab732149.tgz",
+     "size": 83345,
+     "blake2b-256": "508aab732149acc0548a6338f578493a1285dc631084343e67fc0daf6434da6d",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/pkgin-26.4.0-i386-f29da9c04146.tgz",
+     "size": 93912,
+     "blake2b-256": "f29da9c0414613fb77dfc8f22e9cc0ae3c7099a620517d473a94c1b34d5a6ae5",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/pkgin-26.4.0.tgz",
+     "size": 83048,
+     "blake2b-256": "144c7a6c9f5ee1797f0ee92604ff6ea3c236e8b394c01ff6e3acfc995a1a09d4",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "png",
+   "version": "1.6.59",
+   "description": "Library for manipulating PNG images",
+   "license": "zlib",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "zlib"
+   ],
+   "programs": [
+    "libpng-config",
+    "libpng16-config",
+    "png-fix-itxt",
+    "pngfix"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/png-1.6.59-aarch64-7d00e07e662f.tgz",
+     "size": 395136,
+     "blake2b-256": "7d00e07e662f04912e38b289cdafdec580aa50d820da887928f54dbf745869db",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/png-1.6.59-i386-9b46a7407ece.tgz",
+     "size": 423000,
+     "blake2b-256": "9b46a7407ece83cb3fbf1fb9aa6e63e61fcc41f4c8a06b5296e25b53890a43ab",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/png-1.6.59.tgz",
+     "size": 401573,
+     "blake2b-256": "560dfc78b3ab96437782f58ac7f25b62018eb63dc0db8d335a9d0289524d130a",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "python313",
+   "version": "3.13.15",
+   "description": "Interpreted, interactive, object-oriented programming language",
+   "license": "python-software-foundation",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "bzip2",
+    "db4",
+    "expat",
+    "gdbm_compat",
+    "libffi",
+    "libuuid",
+    "mpdecimal",
+    "ncurses",
+    "openssl",
+    "readline",
+    "sqlite3",
+    "xz",
+    "zlib"
+   ],
+   "programs": [
+    "idle3.13",
+    "pydoc3.13",
+    "python3.13",
+    "python3.13-config"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/python313-3.13.15-aarch64-152b0dd0c6a9.tgz",
+     "size": 46591605,
+     "blake2b-256": "152b0dd0c6a9c736c45f9a5238251f6e90a42a09993185251057d80a5e742ee8",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/python313-3.13.15-i386-d5b3796527a2.tgz",
+     "size": 46986214,
+     "blake2b-256": "d5b3796527a20c4dcaf8f4b841be6aebb58c5eab1940809aacaffd38fd3e2bf4",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/python313-3.13.15.tgz",
+     "size": 46680797,
+     "blake2b-256": "48a17c7fe6377caced191139380d4f8b01b734ea82c85971f882df67f76069c8",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "readline",
+   "version": "8.3nb1",
+   "description": "GNU library that can recall and edit previous input",
+   "license": "gnu-gpl-v3",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "ncurses",
+    "pkg_install-info"
+   ],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/readline-8.3nb1-aarch64-7823458ce163.tgz",
+     "size": 759693,
+     "blake2b-256": "7823458ce1631e9b66801af638c3c69f0384543afff913664b7d82713bd14254",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/readline-8.3nb1-i386-b51f89a99fc6.tgz",
+     "size": 768889,
+     "blake2b-256": "b51f89a99fc6aea30d748e297fb38baecef935f6d46e5af750ebe1f988a9776c",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/readline-8.3nb1.tgz",
+     "size": 751340,
+     "blake2b-256": "93e0c0b999a5bb44f496e66cf98083d13057703e78daeb025ef2a07666d039cf",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "scummvm",
+   "version": "2026.3.0nb2",
+   "description": "LucasArts Script Creation Utility for Maniac Mansion",
+   "license": "gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "curl",
+    "faad2",
+    "flac",
+    "fluidsynth",
+    "freetype2",
+    "fribidi",
+    "giflib",
+    "hicolor-icon-theme",
+    "libjpeg-turbo",
+    "libmad",
+    "libmpeg2",
+    "libtheora",
+    "libvorbis",
+    "png",
+    "SDL2",
+    "SDL2_net",
+    "zlib"
+   ],
+   "programs": [
+    "scummvm"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/scummvm-2026.3.0nb2-aarch64-0f26537af6f3.tgz",
+     "size": 124882452,
+     "blake2b-256": "0f26537af6f3ae4a1c507d8de5ca827166ab38dc61d6843007602bc5c7ea33bb",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/scummvm-2026.3.0nb2-i386-be22fe04519d.tgz",
+     "size": 128680925,
+     "blake2b-256": "be22fe04519da1c188e3fe123efb9fb963d78e63fe8db152f69f232437859977",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/scummvm-2026.3.0nb2.tgz",
+     "size": 125300360,
+     "blake2b-256": "4a635a3d540afc742949307d07d199aa152f6ad91ac15838d21241ba4c5cec78",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "sqlite3",
+   "version": "3.53.4",
+   "description": "SQL Database Engine in a C Library",
+   "license": "public-domain",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "editline"
+   ],
+   "programs": [
+    "sqlite3"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/sqlite3-3.53.4-aarch64-501032d62a5a.tgz",
+     "size": 2952962,
+     "blake2b-256": "501032d62a5a9dba1b4520159dd8b2c08177fcda9a62cb6ca41b5bc5ee8da410",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/sqlite3-3.53.4-i386-de4805f0ae29.tgz",
+     "size": 3294479,
+     "blake2b-256": "de4805f0ae296e30e22be501dc6207acdaaf75ab7f2c6f3909a6d526c9717e46",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/sqlite3-3.53.4.tgz",
+     "size": 3023042,
+     "blake2b-256": "d5f7c38785c65f24c10a0f44f66ea297d503e1b2ecafd8442897c14af37a2c95",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "xmlcatmgr",
+   "version": "2.2nb1",
+   "description": "XML and SGML catalog manager",
+   "license": "modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "xmlcatmgr"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/xmlcatmgr-2.2nb1-aarch64-98c193d83c69.tgz",
+     "size": 30173,
+     "blake2b-256": "98c193d83c698041a4df943e0361dc6e0bc3b0bf4429e2966693516fb4680164",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/xmlcatmgr-2.2nb1-i386-8c84b7445073.tgz",
+     "size": 31919,
+     "blake2b-256": "8c84b74450733ce86f7d26c03153f6a482ac53d182bf0c4dd3e473bbfb9a2cab",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/xmlcatmgr-2.2nb1.tgz",
+     "size": 30288,
+     "blake2b-256": "9e7126e6b1d9085d0d462089ef48a94380225e705738d084f7cfd8e742c902cf",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "xz",
+   "version": "5.8.4",
+   "description": "General-purpose data compression software (5.4)",
+   "license": "public-domain AND gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "lzcat",
+    "lzcmp",
+    "lzdiff",
+    "lzegrep",
+    "lzfgrep",
+    "lzgrep",
+    "lzless",
+    "lzma",
+    "lzmadec",
+    "lzmainfo",
+    "lzmore",
+    "unlzma",
+    "unxz",
+    "xz",
+    "xzcat",
+    "xzcmp",
+    "xzdec",
+    "xzdiff",
+    "xzegrep",
+    "xzfgrep",
+    "xzgrep",
+    "xzless",
+    "xzmore"
+   ],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/xz-5.8.4-aarch64-7d714276da01.tgz",
+     "size": 459170,
+     "blake2b-256": "7d714276da015ae2e5a2bb313f0a9833de2104b44808aae77676be06458c2af5",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/xz-5.8.4-i386-14ffe0e11594.tgz",
+     "size": 497159,
+     "blake2b-256": "14ffe0e11594f962f76efc713ec9bdff4c039fbc3b22233681035997264df6b9",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/xz-5.8.4.tgz",
+     "size": 462665,
+     "blake2b-256": "ec3ad49cea9934e829fafb454d05a1992b908f5f9eeeb98622bdbba53700098b",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "zlib",
+   "version": "1.3.1",
+   "description": "General purpose data compression library",
+   "license": "zlib",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/zlib-1.3.1-aarch64-c669868e03e5.tgz",
+     "size": 146248,
+     "blake2b-256": "c669868e03e5d18005b95912f2f95f444185ca0110cd844b1626708d9fcad087",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/zlib-1.3.1-i386-39fd20674ccf.tgz",
+     "size": 147065,
+     "blake2b-256": "39fd20674ccf0c27a009506e26edff0d323f8733f10cf47ec98578bbbc938f89",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/zlib-1.3.1.tgz",
+     "size": 148856,
+     "blake2b-256": "dc07cb8aae86286fc4ef0b4b320c7b4077644e86d69d4cdef9ea104651f48fc6",
      "compression": "gzip"
     }
    }
