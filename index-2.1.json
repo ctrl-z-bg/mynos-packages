@@ -147,13 +147,13 @@
   },
   {
    "name": "camlboy",
-   "version": "1.10",
-   "description": "A Game Boy, in a window and as a service (emu/1: camlboy<pid>): CAMLBOY, the emulator in OCaml by linoscope; full speed under KVM or on a PC, a third of it in QEMU without KVM; its picture crisp, as on a television (scanlines) or an LCD (the Video menu); a game with it (camlboy tobutobugirl)",
+   "version": "1.11",
+   "description": "A Game Boy, in a window and as a service (emu/1: camlboy<pid>): CAMLBOY, the emulator in OCaml by linoscope; the link cable between two, over the network; full speed under KVM or on a PC, a third of it in QEMU without KVM; its picture crisp, as on a television (scanlines) or an LCD (the Video menu); a game with it (camlboy tobutobugirl)",
    "license": "MIT; the game: MIT and CC-BY-4.0",
-   "archive": "packages/camlboy-1.10-c4c14c0fced0.tar",
-   "size": 1290240,
-   "blake2b-256": "c4c14c0fced0b2a82ef0d2117996838904ca0e12b871a85d69256822a27f6453",
-   "mynos": "2.0.1+1199-zpub-44c9527c7",
+   "archive": "packages/camlboy-1.11-ed4998299e7c.tar",
+   "size": 1392640,
+   "blake2b-256": "ed4998299e7c8de8c735fed4a051d464329232ca3ed9db22f6a3d77e79333c6f",
+   "mynos": "2.0.1+2223-pub-f0718fba",
    "category": "emulators",
    "depends": [],
    "programs": [
@@ -259,13 +259,13 @@
   },
   {
    "name": "msx",
-   "version": "2.14",
+   "version": "2.15",
    "description": "An MSX1 or an MSX2, in a window and as a service (emu/1: msx<pid>, msx2<pid>): cartridges (MegaROMs too), the TMS9918A or the V9938, the PSG and the Konami SCC, on the MSX2 a memory mapper and the clock; pokes from a .pok beside the game (F2); C-BIOS with it, a real BIOS if you have one; its picture crisp, as on a television (scanlines) or an LCD (the Video menu); a game with it (msx westen); type msx or msx2 [cartridge.rom]",
    "license": "MIT; C-BIOS: BSD; the game: Apache-2.0",
-   "archive": "packages/msx-2.14-392bda08878e.tar",
-   "size": 1259520,
-   "blake2b-256": "392bda08878e53d38469bfec2088cef6d42ec992832c34a3dfc57b0f58dd9aa7",
-   "mynos": "2.0.1+1199-zpub-44c9527c7",
+   "archive": "packages/msx-2.15-6e73c6508e6f.tar",
+   "size": 1331200,
+   "blake2b-256": "6e73c6508e6ff1cbff0bac405f09fa624c8fa1b8d053f7d87a15d1b5818f9f79",
+   "mynos": "2.0.1+2223-pub-f0718fba",
    "category": "emulators",
    "depends": [],
    "programs": [
@@ -602,13 +602,13 @@
   },
   {
    "name": "zxspectrum",
-   "version": "1.14",
-   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes (.tap, .tzx, turbo loaders too) played or loaded at once, snapshots, RZX recordings, the Interface 1 and its Microdrives (.mdr), the DivIDE (.hdf, .img; ESXDOS to be added), the beeper, on the 128K its banks and the AY; pokes from a .pok beside the game (F2); two games with it (zxspectrum glazx, zxspectrum snake); its picture crisp, as on a television (scanlines) or an LCD (the Video menu); type zxspectrum [file.tap|.tzx], or zx128",
+   "version": "1.15",
+   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes (.tap, .tzx, turbo loaders too) played or loaded at once, snapshots, RZX recordings, the Interface 1 and its Microdrives (.mdr), the DivIDE (.hdf, .img; ESXDOS to be added), the Spectranet (its sockets those of MyNOS; its firmware to be added), the beeper, on the 128K its banks and the AY; pokes from a .pok beside the game (F2); two games with it (zxspectrum glazx, zxspectrum snake); its picture crisp, as on a television (scanlines) or an LCD (the Video menu); type zxspectrum [file.tap|.tzx], or zx128",
    "license": "MIT; the ROM: Amstrad; the games: MIT",
-   "archive": "packages/zxspectrum-1.14-029cad339456.tar",
-   "size": 1208320,
-   "blake2b-256": "029cad339456ae2dc929b88a0cfff13f91bb4f82574c5e64f6dcda1eded422d2",
-   "mynos": "2.0.1+1199-zpub-44c9527c7",
+   "archive": "packages/zxspectrum-1.15-0131c4b6f4d8.tar",
+   "size": 1351680,
+   "blake2b-256": "0131c4b6f4d8b692fd91c96bbebf981a51d4386fabb57e5117e4bcdf4748afa9",
+   "mynos": "2.0.1+2223-pub-f0718fba",
    "category": "emulators",
    "depends": [],
    "programs": [
@@ -817,11 +817,11 @@
   },
   {
    "name": "camlboy",
-   "version": "1.4",
-   "description": "A Game Boy, in a window and as a service (emu/1: camlboy<pid>): CAMLBOY, the emulator in OCaml by linoscope; full speed under KVM or on a PC, a third of it in QEMU without KVM; a game with it (camlboy tobutobugirl)",
+   "version": "1.11",
+   "description": "A Game Boy, in a window and as a service (emu/1: camlboy<pid>): CAMLBOY, the emulator in OCaml by linoscope; the link cable between two, over the network; full speed under KVM or on a PC, a third of it in QEMU without KVM; its picture crisp, as on a television (scanlines) or an LCD (the Video menu); a game with it (camlboy tobutobugirl)",
    "license": "MIT; the game: MIT and CC-BY-4.0",
    "kind": "native",
-   "mynos": "2.0.1+480-fs-eeaa69ef-dirty",
+   "mynos": "2.0.1+2223-pub-f0718fba",
    "category": "emulators",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -831,22 +831,38 @@
    ],
    "archives": {
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/camlboy-1.4-aarch64-59756cec92a0.tar.gz",
-     "size": 1836628,
-     "blake2b-256": "59756cec92a091ce4b58c79550df8a165635b51c72b53dd6a9b6fd02d9ece06d",
-     "compression": "gzip",
-     "installed": 5081,
-     "links": 0
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/camlboy-1.11-aarch64-1fe050d27fa9.tar.gz",
+     "size": 2104746,
+     "installed": 5735,
+     "links": 0,
+     "blake2b-256": "1fe050d27fa9260edde6ea57f3688e6620e1cefdc274daff8ea5a012a986ce38",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/camlboy-1.11-x86_64-5160beaec446.tar.gz",
+     "size": 2011936,
+     "installed": 5426,
+     "links": 0,
+     "blake2b-256": "5160beaec446b88fc023a7e0a4f622b96625e9125b29297f6a47cfdecc8ca740",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/camlboy-1.11-i386-9497a6979423.tar.gz",
+     "size": 1966213,
+     "installed": 4990,
+     "links": 0,
+     "blake2b-256": "9497a69794230944272972e055ce9e5bbddc55dfe2118028a43ae4203aa88b75",
+     "compression": "gzip"
     }
    }
   },
   {
    "name": "msx",
-   "version": "2.8",
-   "description": "An MSX1 or an MSX2, in a window and as a service (emu/1: msx<pid>, msx2<pid>): cartridges (MegaROMs too), the TMS9918A or the V9938, the PSG and the Konami SCC, on the MSX2 a memory mapper and the clock; pokes from a .pok beside the game (F2); C-BIOS with it, a real BIOS if you have one; a game with it (msx westen); type msx or msx2 [cartridge.rom]",
+   "version": "2.15",
+   "description": "An MSX1 or an MSX2, in a window and as a service (emu/1: msx<pid>, msx2<pid>): cartridges (MegaROMs too), the TMS9918A or the V9938, the PSG and the Konami SCC, on the MSX2 a memory mapper and the clock; pokes from a .pok beside the game (F2); C-BIOS with it, a real BIOS if you have one; its picture crisp, as on a television (scanlines) or an LCD (the Video menu); a game with it (msx westen); type msx or msx2 [cartridge.rom]",
    "license": "MIT; C-BIOS: BSD; the game: Apache-2.0",
    "kind": "native",
-   "mynos": "2.0.1+581-c8e8f9f7",
+   "mynos": "2.0.1+2223-pub-f0718fba",
    "category": "emulators",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -857,22 +873,38 @@
    ],
    "archives": {
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/msx-2.8-aarch64-2d77eb8c14bb.tar.gz",
-     "size": 1925929,
-     "blake2b-256": "2d77eb8c14bb9aba599bb854502056910c2f74a5b4743d6fb0edd0c520ddbfdb",
-     "compression": "gzip",
-     "installed": 5059,
-     "links": 0
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/msx-2.15-aarch64-45896b1bf71b.tar.gz",
+     "size": 2200730,
+     "installed": 5731,
+     "links": 0,
+     "blake2b-256": "45896b1bf71bc03f2e9e853921ecd3fb81067d10128f802c5f51c4d0037d741c",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/msx-2.15-x86_64-fd1ead0b5d05.tar.gz",
+     "size": 2100742,
+     "installed": 5457,
+     "links": 0,
+     "blake2b-256": "fd1ead0b5d0505b35592345de5b2cd55a029c349b95f2118f7f1004f2d459fe6",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/msx-2.15-i386-bda1e9d3e05b.tar.gz",
+     "size": 2052195,
+     "installed": 5015,
+     "links": 0,
+     "blake2b-256": "bda1e9d3e05b015fd940f30971e4d5907331a2fd7f6afdde1e96aa4c5523277e",
+     "compression": "gzip"
     }
    }
   },
   {
    "name": "zxspectrum",
-   "version": "1.8",
-   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes (.tap, .tzx, turbo loaders too) played or loaded at once, snapshots, RZX recordings, the beeper, on the 128K its banks and the AY; pokes from a .pok beside the game (F2); two games with it (zxspectrum glazx, zxspectrum snake); type zxspectrum [file.tap|.tzx], or zx128",
+   "version": "1.15",
+   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes (.tap, .tzx, turbo loaders too) played or loaded at once, snapshots, RZX recordings, the Interface 1 and its Microdrives (.mdr), the DivIDE (.hdf, .img; ESXDOS to be added), the Spectranet (its sockets those of MyNOS; its firmware to be added), the beeper, on the 128K its banks and the AY; pokes from a .pok beside the game (F2); two games with it (zxspectrum glazx, zxspectrum snake); its picture crisp, as on a television (scanlines) or an LCD (the Video menu); type zxspectrum [file.tap|.tzx], or zx128",
    "license": "MIT; the ROM: Amstrad; the games: MIT",
    "kind": "native",
-   "mynos": "2.0.1+784-pub-30bf1915",
+   "mynos": "2.0.1+2223-pub-f0718fba",
    "category": "emulators",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -883,12 +915,28 @@
    ],
    "archives": {
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/zxspectrum-1.8-aarch64-bab575899480.tar.gz",
-     "size": 1916237,
-     "blake2b-256": "bab575899480aeda6285e3713c2e5ef330ed105a099efff1d27c689ec4ad7d8f",
-     "compression": "gzip",
-     "installed": 4997,
-     "links": 0
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/zxspectrum-1.15-aarch64-20a4e1ffbca8.tar.gz",
+     "size": 2252920,
+     "installed": 5839,
+     "links": 0,
+     "blake2b-256": "20a4e1ffbca825e42abbd7958a28ed92788eb56643738fd6a14926830458cd11",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/zxspectrum-1.15-x86_64-423fe90614c6.tar.gz",
+     "size": 2147317,
+     "installed": 5548,
+     "links": 0,
+     "blake2b-256": "423fe90614c654c330e8a1f84431e21e6c119c6d739077e202e8eab3aec0e531",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/zxspectrum-1.15-i386-767cf51fb645.tar.gz",
+     "size": 2097738,
+     "installed": 5098,
+     "links": 0,
+     "blake2b-256": "767cf51fb6457020f86651498368a4f218a8375cd564580ea9fb22b505d3ee0e",
+     "compression": "gzip"
     }
    }
   },
