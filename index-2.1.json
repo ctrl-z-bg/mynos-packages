@@ -755,42 +755,6 @@
    }
   },
   {
-   "name": "dosbox",
-   "version": "0.74-3",
-   "revision": 1,
-   "description": "DOSBox 0.74-3, a PC with DOS in a window: games and programs of the eighties and nineties, the Sound Blaster heard; C: is /home/user/dos; type dosbox",
-   "license": "GPL-2.0-or-later",
-   "kind": "native",
-   "mynos": "2.0.1+1372-ports-review-f78e1255",
-   "category": "emulators",
-   "generation": "2.1",
-   "min_mynos": "2.1",
-   "depends": [],
-   "programs": [
-    "dosbox"
-   ],
-   "archives": {
-    "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/dosbox-0.74-3-i386-64944ccb225f.tar.gz",
-     "size": 1418166,
-     "blake2b-256": "64944ccb225ffcb49421b0aa337b1ab9eaf13ed883059478e91c0b8bea8bf9e0",
-     "compression": "gzip"
-    },
-    "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/dosbox-0.74-3-x86_64-17300e0e911b.tar.gz",
-     "size": 1423280,
-     "blake2b-256": "17300e0e911be57d1f908a739f801ccfec4eb94b00c973818d09a7cc3924562a",
-     "compression": "gzip"
-    },
-    "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/dosbox-0.74-3-aarch64-37293ffb4fcc.tar.gz",
-     "size": 1295971,
-     "blake2b-256": "37293ffb4fccfbfa91ccb834fbdc59edd0805d1c29c83fb56d32d60a0808b9c6",
-     "compression": "gzip"
-    }
-   }
-  },
-  {
    "name": "ariadne",
    "version": "0.19",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
