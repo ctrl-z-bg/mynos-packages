@@ -9,7 +9,7 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
     euterpe gig.wav ...          those files, a track each
     euterpe song.eut             a project saved before
 
-## What it does (version 0.5.2)
+## What it does (version 0.5.3)
 
 - **Recordings** of any length: WAV (RF64 past 4 GB; 16, 24, 32-bit or
   float, any channels) read where they are, never copied; FLAC decoded
@@ -84,7 +84,8 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
   or your own WAV or FLAC impulse responses (in ~/.euterpe/irs).
 - **Plugins:** CLAP, LV2 and VST3 plugins built for MyNOS, yours in
   ~/.euterpe/clap, .euterpe/lv2 and .euterpe/vst3, or packages'
-  (guitarix-lv2: guitarix's effects; mda-vst3: mda's); each in a process
+  (guitarix-lv2: guitarix's effects; mda-vst3: mda's), or those pkgsrc
+  installs (in /usr/local/lib/clap, lv2 and vst3); each in a process
   of its own (claphost, lv2host, vst3host, in this package): one that crashes stops only itself. A plugin's own
   window opens from its panel's Window button (with the xserver and
   xlibs packages): what is turned there is part of the project (undo,
@@ -93,7 +94,15 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
   duplex stream): a track's R arms it, Rec (or Shift+R) records from the
   playhead while the project plays, the armed tracks heard through their
   effects; the take is placed where it was played, the round trip
-  taken into account. Mix, Add track gives an empty track, armed.
+  taken into account. + Track under the tracks (or Mix, Add track)
+  gives an empty track, armed. A microphone alone (a USB one, the
+  sound going out through HDMI: no one clock) records too, against the
+  ordinary playing: no metronome or monitoring then, the take placed
+  where the playing was when its first sound came. Options, Sound
+  input and Sound output: which device records and which plays
+  (soundd's devices; Automatic, the last plugged in), kept in
+  ~/.euterpe/devices; the output is every program's (soundd has one
+  mix).
   Options: a metronome while recording (on the project's tempo and
   meter, the bar's first beat higher; heard, not recorded), a bar counted
   in, and punch in and out on the selection (a bar of pre-roll before it,
