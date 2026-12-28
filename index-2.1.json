@@ -708,6 +708,12 @@
      "size": 12817165,
      "blake2b-256": "5e401be4e65d34833c065c95b9cf9baa5e83a7438f442c2723335c14ece82774",
      "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ocamlopt-5.5.2-i386-cdb084f226da.tar.gz",
+     "size": 12052002,
+     "blake2b-256": "cdb084f226daf13f9dd1a413607bc702bd49c63adc55244d4d4061e9ae968532",
+     "compression": "gzip"
     }
    }
   },
@@ -846,6 +852,12 @@
      "size": 5931326,
      "blake2b-256": "6c9efb0b9e672881358ef925f2df9d25374d57b5cc0b8e2dec00b4e54f850fe2",
      "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.19-i386-283d8d07f774.tar.gz",
+     "size": 5506175,
+     "blake2b-256": "283d8d07f77410caf2ed342e6c51e905d87c3a56d423458320ef33ba92e2bf1a",
+     "compression": "gzip"
     }
    }
   },
@@ -946,6 +958,12 @@
      "size": 1866972,
      "blake2b-256": "25227ceb1389dbfee72ed48f1619e202a8c0641441c15927aff9a6816b3151cd",
      "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/pdf-0.2-i386-6242cff35d1e.tar.gz",
+     "size": 1816924,
+     "blake2b-256": "6242cff35d1e231ab397f87c028453f316e531ec9183718bf57e732ed391a474",
+     "compression": "gzip"
     }
    }
   },
@@ -1042,6 +1060,12 @@
      "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.5-aarch64-8dff73d951ad.tar.gz",
      "size": 9090138,
      "blake2b-256": "8dff73d951ad2d54d9fb39b32c4b69cec264b56a10afc08d4faa95633f1b241d",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.5-i386-103c8ac11fb0.tar.gz",
+     "size": 9103203,
+     "blake2b-256": "103c8ac11fb03f2a293e7e87915293c7fc871bd4ab340621b042f9b921515f9b",
      "compression": "gzip"
     }
    }
@@ -1165,6 +1189,12 @@
      "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/orpheus-0.5-aarch64-c33b4069cc47.tar.gz",
      "size": 12134371,
      "blake2b-256": "c33b4069cc47590e41613d274c18c5f8b20379af8e919b8f81021e35730ada90",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/orpheus-0.5-i386-dfae672d3a7e.tar.gz",
+     "size": 12036849,
+     "blake2b-256": "dfae672d3a7e98ffa402085d64e9bd5e340a30ff535c9ff6e30c9109aa2c1fe7",
      "compression": "gzip"
     }
    }
