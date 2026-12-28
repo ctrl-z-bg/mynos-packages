@@ -684,11 +684,11 @@
   {
    "name": "ocamlopt",
    "version": "5.5.2",
-   "revision": 1,
+   "revision": 2,
    "description": "The OCaml native compiler for MyNOS (with GNU as and ld): pkg optimize and the Packages window compile packages to native code with it, often several times faster; ocamlopt prog.ml -o prog for your own programs",
    "license": "OCaml: LGPL-2.1-only WITH OCaml-LGPL-linking-exception; GNU binutils: GPL-3.0-or-later; musl: MIT; libgcc: GPL-3.0-or-later WITH GCC-exception-3.1; MyNOS libraries: GPL-2.0-or-later",
    "kind": "native",
-   "mynos": "2.0.1+1708-3841e838b",
+   "mynos": "2.0.1+2173-ocr2-daf80857",
    "category": "programming",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -698,21 +698,21 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ocamlopt-5.5.2-x86_64-edef6826dd3c.tar.gz",
-     "size": 12098511,
-     "blake2b-256": "edef6826dd3c1994d51aafe4b950f550022da3a614b97724ee978b5df2584d7a",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ocamlopt-5.5.2-x86_64-12af891f1aaf.tar.gz",
+     "size": 12263923,
+     "blake2b-256": "12af891f1aaffd847a534e39ecd3ad58f27c8d0f26895593df3d87b690ed185a",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ocamlopt-5.5.2-aarch64-5e401be4e65d.tar.gz",
-     "size": 12817165,
-     "blake2b-256": "5e401be4e65d34833c065c95b9cf9baa5e83a7438f442c2723335c14ece82774",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ocamlopt-5.5.2-aarch64-df4e033f86b3.tar.gz",
+     "size": 13002673,
+     "blake2b-256": "df4e033f86b343131d8d90eabe0923b01c6515df5956b46f5d994b9ad3387a3d",
      "compression": "gzip"
     },
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ocamlopt-5.5.2-i386-cdb084f226da.tar.gz",
-     "size": 12052002,
-     "blake2b-256": "cdb084f226daf13f9dd1a413607bc702bd49c63adc55244d4d4061e9ae968532",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ocamlopt-5.5.2-i386-4d750d555158.tar.gz",
+     "size": 12228881,
+     "blake2b-256": "4d750d5551583b22dc68d18d982fa7e1fecd6a45a0076a033284f4cc403f914e",
      "compression": "gzip"
     }
    }
