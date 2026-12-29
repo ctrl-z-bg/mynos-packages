@@ -1299,7 +1299,7 @@
    "mynos": "2.0.1+2331-bc818393",
    "category": "programming",
    "generation": "2.1",
-   "min_mynos": "2.1.1",
+   "min_mynos": "2.1.2",
    "depends": [],
    "programs": [
     "gcc",
