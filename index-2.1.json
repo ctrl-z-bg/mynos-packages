@@ -3917,6 +3917,511 @@
      "compression": "gzip"
     }
    }
+  },
+  {
+   "name": "emacs30-nox11",
+   "version": "30.2nb1",
+   "description": "GNU editing macros (editor)",
+   "license": "gnu-gpl-v3",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "productivity",
+   "pkgsrc_category": "editors",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "ncurses",
+    "pkg_install-info"
+   ],
+   "programs": [
+    "ctags",
+    "ebrowse",
+    "emacs",
+    "emacs-30.2",
+    "emacsclient",
+    "etags"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/emacs30-nox11-30.2nb1.tgz",
+     "size": 57474911,
+     "installed": 129030,
+     "links": 8385,
+     "blake2b-256": "0267c9facf4c8d616167eafbe49699ddd791bdd56b296f80cdb47f6229a41dd3",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "emacs30",
+   "version": "30.2nb14",
+   "description": "GNU editing macros (editor)",
+   "license": "gnu-gpl-v3",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "productivity",
+   "pkgsrc_category": "editors",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "giflib",
+    "hicolor-icon-theme",
+    "libjpeg-turbo",
+    "libSM",
+    "libXaw",
+    "libxml2",
+    "libXpm",
+    "libXrender",
+    "ncurses",
+    "pkg_install-info",
+    "png",
+    "sqlite3",
+    "tiff"
+   ],
+   "programs": [
+    "ctags",
+    "ebrowse",
+    "emacs",
+    "emacs-30.2",
+    "emacsclient",
+    "etags"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/emacs30-30.2nb14.tgz",
+     "size": 58087604,
+     "installed": 130523,
+     "links": 9293,
+     "blake2b-256": "52ea38bb1f41a762f196f4b7743d27d810dacd3e6c9427c6f8ecfecfcb1a37aa",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "jbigkit",
+   "version": "2.1nb1",
+   "description": "JBIG-KIT lossless image compression library",
+   "license": "gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "graphics",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "jbgtopbm",
+    "jbgtopbm85",
+    "pbmtojbg",
+    "pbmtojbg85"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/jbigkit-2.1nb1.tgz",
+     "size": 109678,
+     "installed": 331,
+     "links": 152,
+     "blake2b-256": "8c74a77aa630a1fa2ba8de61047058ad3792d604d289af7197619d4007837740",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "lerc",
+   "version": "4.3.0",
+   "description": "Limited Error Raster Compression library",
+   "license": "apache-2.0",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "graphics",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/lerc-4.3.0.tgz",
+     "size": 351076,
+     "installed": 1045,
+     "links": 1014,
+     "blake2b-256": "cc900f3d3ca2a75035f8a2a1fc40c8860c44b59ad8ace63ab242f7c22d0c0196",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libICE",
+   "version": "1.1.2",
+   "description": "Inter Client Exchange (ICE) library for X",
+   "license": "",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libICE-1.1.2.tgz",
+     "size": 149244,
+     "installed": 552,
+     "links": 225,
+     "blake2b-256": "80b793cb5cff1df60d52ad63875f6bcd20bfa1c6d5cbe8fd8944743c43fc38c9",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libSM",
+   "version": "1.2.6",
+   "description": "X Session Management Library",
+   "license": "",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libICE"
+   ],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libSM-1.2.6.tgz",
+     "size": 75404,
+     "installed": 329,
+     "links": 86,
+     "blake2b-256": "e471077bbe220916364163b558c10203fc17ebf343a87d01d86a88ad4844754c",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libX11",
+   "version": "1.8.13",
+   "description": "Base X libraries from modular Xorg X11",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libXau",
+    "libxcb",
+    "libXdmcp"
+   ],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libX11-1.8.13.tgz",
+     "size": 2249953,
+     "installed": 7278,
+     "links": 2805,
+     "blake2b-256": "9d713cda04a2b3c93590d97a39948000f6e7f02f4599d7d8332c471b547583e4",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libXau",
+   "version": "1.0.12",
+   "description": "Authorization Protocol for X from X.org",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXau-1.0.12.tgz",
+     "size": 16217,
+     "installed": 59,
+     "links": 33,
+     "blake2b-256": "d231268a82db6ce6e9b1d7daa4db35b4e5b6ce0e01f46caed1c08eb43bef4038",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libXaw",
+   "version": "1.0.16",
+   "description": "X Athena Widgets Library from modular Xorg X11",
+   "license": "",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libICE",
+    "libSM",
+    "libX11",
+    "libXext",
+    "libXmu",
+    "libXpm",
+    "libXt"
+   ],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXaw-1.0.16.tgz",
+     "size": 964519,
+     "installed": 3126,
+     "links": 1768,
+     "blake2b-256": "86c31e0fe414849e395c083216312e4eaa49f657a461759f20a981375a145f77",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libXdmcp",
+   "version": "1.1.5",
+   "description": "X Display Manager Control Protocol library from X.org",
+   "license": "",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXdmcp-1.1.5.tgz",
+     "size": 37545,
+     "installed": 174,
+     "links": 59,
+     "blake2b-256": "e9a3af8060c62117d741d2b5f41bed5b6e00ead8338bc03fdb05948bd088aba2",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libXext",
+   "version": "1.3.7",
+   "description": "X Extension library",
+   "license": "",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libX11"
+   ],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXext-1.3.7.tgz",
+     "size": 125808,
+     "installed": 531,
+     "links": 177,
+     "blake2b-256": "6915be0c72e3074575d0bac9419ac025ef8508abd9a542173197abe75f11e042",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libXmu",
+   "version": "1.3.1",
+   "description": "X Miscellaneous Utilities library",
+   "license": "",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libXext",
+    "libXt"
+   ],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXmu-1.3.1.tgz",
+     "size": 165732,
+     "installed": 608,
+     "links": 295,
+     "blake2b-256": "67a5f2c817152fe2aa4ff25c393a6f3daaac3f89f17f3a6567ba5ec33d656c4d",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libXpm",
+   "version": "3.5.19",
+   "description": "X PixMap Library from modular Xorg X11",
+   "license": "",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libX11",
+    "libXext",
+    "libXt"
+   ],
+   "programs": [
+    "cxpm",
+    "sxpm"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXpm-3.5.19.tgz",
+     "size": 121040,
+     "installed": 369,
+     "links": 157,
+     "blake2b-256": "18d6f4da4c24f2e4851ae81e87500ec09835bdd8a69846b72d1091370eb39474",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libXrender",
+   "version": "0.9.12",
+   "description": "X Render Library",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libX11",
+    "libXext"
+   ],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXrender-0.9.12.tgz",
+     "size": 53129,
+     "installed": 174,
+     "links": 104,
+     "blake2b-256": "1cf9270f7f55f2875a5103cd3b2112b79ba7018b3d8653ad70c5ee39ba4bc914",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libXt",
+   "version": "1.3.1",
+   "description": "X Toolkit Intrinsics library",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libICE",
+    "libSM",
+    "libX11"
+   ],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXt-1.3.1.tgz",
+     "size": 762485,
+     "installed": 3142,
+     "links": 908,
+     "blake2b-256": "6275b3a20b0bcd464e966714f8dbefe1b0c2462601064d8ab63e178a044962f8",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libxcb",
+   "version": "1.17.0",
+   "description": "X protocol C-language Binding",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libXau",
+    "libXdmcp"
+   ],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libxcb-1.17.0.tgz",
+     "size": 1029460,
+     "installed": 7154,
+     "links": 2475,
+     "blake2b-256": "dd99cfcd2bbab01be4b32ac5b80a267ccab317555806edf7c30893dccb5ced58",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "tiff",
+   "version": "4.7.2",
+   "description": "Library and tools for reading and writing TIFF data files",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "graphics",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "jbigkit",
+    "lerc",
+    "libjpeg-turbo",
+    "xz",
+    "zlib"
+   ],
+   "programs": [
+    "fax2ps",
+    "fax2tiff",
+    "pal2rgb",
+    "ppm2tiff",
+    "raw2tiff",
+    "tiff2bw",
+    "tiff2pdf",
+    "tiff2ps",
+    "tiff2rgba",
+    "tiffcmp",
+    "tiffcp",
+    "tiffcrop",
+    "tiffdither",
+    "tiffdump",
+    "tiffinfo",
+    "tiffmedian",
+    "tiffset",
+    "tiffsplit"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/tiff-4.7.2.tgz",
+     "size": 2372212,
+     "installed": 9423,
+     "links": 4191,
+     "blake2b-256": "3cc19204a277e552f00fb1e6232cf3ad6fc4bcb234d095e488db4b3e250feb5e",
+     "compression": "gzip"
+    }
+   }
   }
  ]
 }
