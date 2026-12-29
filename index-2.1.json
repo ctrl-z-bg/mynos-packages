@@ -3568,7 +3568,7 @@
   },
   {
    "name": "python313",
-   "version": "3.13.15",
+   "version": "3.13.15nb1",
    "description": "Interpreted, interactive, object-oriented programming language",
    "license": "python-software-foundation",
    "kind": "pkgsrc",
@@ -3600,27 +3600,27 @@
    ],
    "archives": {
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/python313-3.13.15-aarch64-152b0dd0c6a9.tgz",
-     "size": 46591605,
-     "installed": 166007,
-     "links": 5681,
-     "blake2b-256": "152b0dd0c6a9c736c45f9a5238251f6e90a42a09993185251057d80a5e742ee8",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/python313-3.13.15nb1-aarch64-58066549c7c3.tgz",
+     "size": 46593699,
+     "installed": 166001,
+     "links": 5676,
+     "blake2b-256": "58066549c7c30a57a9104c8b4e4bc95fe1bfdd52f8a215929db2034940e2e5e2",
      "compression": "gzip"
     },
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/python313-3.13.15-i386-d5b3796527a2.tgz",
-     "size": 46986214,
-     "installed": 164073,
-     "links": 5559,
-     "blake2b-256": "d5b3796527a20c4dcaf8f4b841be6aebb58c5eab1940809aacaffd38fd3e2bf4",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/python313-3.13.15nb1-i386-18b523dff1ef.tgz",
+     "size": 46986667,
+     "installed": 164070,
+     "links": 5558,
+     "blake2b-256": "18b523dff1efa29db8c687c8f3528df83d751faa3637a1957bcdb3aeb3bdb7ae",
      "compression": "gzip"
     },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/python313-3.13.15.tgz",
-     "size": 46680797,
-     "installed": 165904,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/python313-3.13.15nb1.tgz",
+     "size": 46679067,
+     "installed": 165902,
      "links": 5681,
-     "blake2b-256": "48a17c7fe6377caced191139380d4f8b01b734ea82c85971f882df67f76069c8",
+     "blake2b-256": "58f5e03cfe19d27404f8fd767ae22687cb9a0197fd361add527cf102ded78167",
      "compression": "gzip"
     }
    }
