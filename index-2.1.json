@@ -4422,6 +4422,34 @@
      "compression": "gzip"
     }
    }
+  },
+  {
+   "name": "perl",
+   "version": "5.44.0nb2",
+   "description": "Practical Extraction and Report Language",
+   "license": "gnu-gpl-v2 OR artistic",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "programming",
+   "pkgsrc_category": "lang",
+   "generation": "2.1",
+   "min_mynos": "2.1.2",
+   "depends": [],
+   "programs": [
+    "perllink",
+    "perl",
+    "perl5.44.0"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/perl-5.44.0nb2.tgz",
+     "size": 22283513,
+     "installed": 83593,
+     "links": 4334,
+     "blake2b-256": "73defc58cc92140dc34179f075407ac5782f85ec854dc98536f43ef2ca8f3943",
+     "compression": "gzip"
+    }
+   }
   }
  ]
 }
