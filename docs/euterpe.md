@@ -10,7 +10,7 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
     euterpe song.eut             a project saved before
     euterpe --plugins            the plugins found (and what failed), no window
 
-## What it does (version 0.5.7)
+## What it does (version 0.5.8)
 
 - **Recordings** of any length: WAV (RF64 past 4 GB; 16, 24, 32-bit or
   float, any channels) read where they are, never copied; FLAC decoded
@@ -109,8 +109,10 @@ OCaml (doc/decisions/daw.md). Named for the muse of music.
   settings or loads them (~/.euterpe/presets).
 - **A channel's effects:** a chain of inserts (any number; its page,
   the channel's name clicked, shows them as tabs) and an FX bank: Mix,
-  Add FX return (Hall, Plate, Room, Cathedral by convolution, Delay,
-  Chorus...); each channel's page has a send knob for each return.
+  Add FX return opens the same picker as the effects (any effect or
+  plugin, set all wet; or an empty return). A track's Add effect offers
+  its sends there too: Send to each return, or to a new one; each
+  channel's page has a send knob for each return.
 - **A convolution reverb** of its own, with no latency: spaces made
   (hall, room, plate, chamber, cathedral), real spaces that come with it
   (York Minster, Hamilton Mausoleum, Elveden Hall, a typing room, from
