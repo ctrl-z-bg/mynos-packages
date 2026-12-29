@@ -1290,6 +1290,64 @@
    }
   },
   {
+   "name": "gcc",
+   "version": "14.2.0",
+   "revision": 1,
+   "description": "The GNU C and C++ compilers (gcc, g++) with the GNU assembler, linker and binutils, to compile C and C++ programs on MyNOS; C11, C17, C++17, C++20 and later, the standard library, threads and exceptions",
+   "license": "GCC, GNU binutils: GPL-3.0-or-later; libgcc, libstdc++: GPL-3.0-or-later WITH GCC-exception-3.1; GMP, MPFR, MPC: LGPL-3.0-or-later; musl: MIT; MyNOS libraries: LGPL-2.1-only WITH OCaml-LGPL-linking-exception",
+   "kind": "native",
+   "mynos": "2.0.1+2331-bc818393",
+   "category": "programming",
+   "generation": "2.1",
+   "min_mynos": "2.1.1",
+   "depends": [],
+   "programs": [
+    "gcc",
+    "g++",
+    "cpp",
+    "as",
+    "ld",
+    "ar",
+    "nm",
+    "ranlib",
+    "strip",
+    "objdump",
+    "objcopy",
+    "readelf",
+    "size",
+    "strings",
+    "addr2line",
+    "c++filt",
+    "gcov"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/gcc-14.2.0-x86_64-fff5ce88d4b7.tar.gz",
+     "size": 55694772,
+     "installed": 155297,
+     "links": 0,
+     "blake2b-256": "fff5ce88d4b7f6b9828261cdd874fc966d5ca633dabb55ca6295cff252ef3a52",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/gcc-14.2.0-i386-7e70cccc4feb.tar.gz",
+     "size": 56634320,
+     "installed": 156106,
+     "links": 0,
+     "blake2b-256": "7e70cccc4feb07ce1f6efae75b6d3cee7acea9c24db0e243a35e4f65c3fb11e3",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/gcc-14.2.0-aarch64-74a6f924719a.tar.gz",
+     "size": 53588200,
+     "installed": 153335,
+     "links": 0,
+     "blake2b-256": "74a6f924719a2cf81367f33479b587f820e4e97f2bfa676d34648d5c22c703ab",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
    "name": "SDL2",
    "version": "2.32.76",
    "description": "SDL 2's interface over SDL 3 (sdl2-compat)",
