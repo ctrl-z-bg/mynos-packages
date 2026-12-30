@@ -4450,6 +4450,48 @@
      "compression": "gzip"
     }
    }
+  },
+  {
+   "name": "py313-mynos",
+   "version": "0.1.0",
+   "description": "MyNOS's services from Python, and Python's as MyNOS's (import mynos)",
+   "license": "gnu-lgpl-v2.1",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "programming",
+   "pkgsrc_category": "devel",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "python313"
+   ],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/py313-mynos-0.1.0-aarch64-9b80615b3468.tgz",
+     "size": 61446,
+     "installed": 208,
+     "links": 0,
+     "blake2b-256": "9b80615b3468665cfc7d464f46cdacca1b6febba85814af92afe940e732dbdde",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/py313-mynos-0.1.0-i386-fb044ee75adb.tgz",
+     "size": 61443,
+     "installed": 208,
+     "links": 0,
+     "blake2b-256": "fb044ee75adb318e6b1084d25d5d7e809ae7e68d003fbcc95436b40bbc1d884d",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/py313-mynos-0.1.0.tgz",
+     "size": 61445,
+     "installed": 208,
+     "links": 0,
+     "blake2b-256": "0a37c408464d5b7aa3b9d322796af5121f8d84a8f3589952796db4380b9174c3",
+     "compression": "gzip"
+    }
+   }
   }
  ]
 }
