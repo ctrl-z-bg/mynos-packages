@@ -1679,7 +1679,7 @@
   },
   {
    "name": "dosbox-x",
-   "version": "0.84.3nb16",
+   "version": "0.84.3nb17",
    "description": "DOSBox fork with enhancements",
    "license": "gnu-gpl-v2",
    "kind": "pkgsrc",
@@ -1702,27 +1702,27 @@
    ],
    "archives": {
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/dosbox-x-0.84.3nb16-aarch64-32422c20e66a.tgz",
-     "size": 7420080,
-     "installed": 15228,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/dosbox-x-0.84.3nb17-aarch64-66c732ad0e7d.tgz",
+     "size": 7421411,
+     "installed": 15232,
      "links": 0,
-     "blake2b-256": "32422c20e66ae6853df3e8fe7a4fc19c091621543fe9769d42bbd5fadb6e5562",
+     "blake2b-256": "66c732ad0e7df3c2002f1d5956d9983b3bc7071f25731e5049fb3928b8283498",
      "compression": "gzip"
     },
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/dosbox-x-0.84.3nb16-i386-52b137121d53.tgz",
-     "size": 7929912,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/dosbox-x-0.84.3nb17-i386-b118af0d3999.tgz",
+     "size": 7932174,
      "installed": 16779,
      "links": 0,
-     "blake2b-256": "52b137121d53f437e31cb296b17abe24e30ebd438dcf5438a62895ed882dca59",
+     "blake2b-256": "b118af0d3999fec2b0389cc0fe24bb67ee55bf2a2848ee6f3766264baf4b1868",
      "compression": "gzip"
     },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/dosbox-x-0.84.3nb16.tgz",
-     "size": 7862170,
-     "installed": 16317,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/dosbox-x-0.84.3nb17.tgz",
+     "size": 7864312,
+     "installed": 16321,
      "links": 0,
-     "blake2b-256": "e00a3eb409600c84e90c9fefa8ddd1e14e4b6083b29e3ecb5e1b193a54c4ed89",
+     "blake2b-256": "6d3191990dc3562544825b1d78c6cfdd38d939a9ed8ba83e7b28fb92859ec44c",
      "compression": "gzip"
     }
    }
