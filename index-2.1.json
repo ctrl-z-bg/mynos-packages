@@ -1435,7 +1435,7 @@
   },
   {
    "name": "SDL3",
-   "version": "3.4.16",
+   "version": "3.4.16nb1",
    "description": "Simple DirectMedia Layer - cross-platform multimedia library",
    "license": "zlib",
    "kind": "pkgsrc",
@@ -1445,32 +1445,39 @@
    "generation": "2.1",
    "min_mynos": "",
    "depends": [
-    "libiconv"
+    "libiconv",
+    "libXcursor",
+    "libXext",
+    "libXfixes",
+    "libXi",
+    "libXrandr",
+    "libXrender",
+    "libXScrnSaver"
    ],
    "programs": [],
    "archives": {
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL3-3.4.16-aarch64-61ed13891af6.tgz",
-     "size": 1369598,
-     "installed": 5524,
-     "links": 3534,
-     "blake2b-256": "61ed13891af6fcb86ab0e3730327749c9669addd5e6ea9feb194309565db673c",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL3-3.4.16nb1-aarch64-8ffcf0d40da8.tgz",
+     "size": 1449483,
+     "installed": 5685,
+     "links": 3854,
+     "blake2b-256": "8ffcf0d40da8f1d223ba5d63171523586aaf40d6f48c195e5009352258c26116",
      "compression": "gzip"
     },
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL3-3.4.16-i386-f8046a783c7b.tgz",
-     "size": 1440566,
-     "installed": 5726,
-     "links": 3961,
-     "blake2b-256": "f8046a783c7bcbf92c92df180913354ca6ab50e18b1caf07395bf88510c64049",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL3-3.4.16nb1-i386-266421db0d85.tgz",
+     "size": 1525803,
+     "installed": 5907,
+     "links": 4322,
+     "blake2b-256": "266421db0d85eb3e1bf26db303bc062dce6e92bf1db217f4d6efe18507434f63",
      "compression": "gzip"
     },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL3-3.4.16.tgz",
-     "size": 1414741,
-     "installed": 5672,
-     "links": 3797,
-     "blake2b-256": "1ccddd2a7030e65205f38c29deca100d7d6f59a9efb50eca9f9a6cfa09129e80",
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL3-3.4.16nb1.tgz",
+     "size": 1490782,
+     "installed": 5828,
+     "links": 4109,
+     "blake2b-256": "0be7a2ec3604cc846dc65ad42de4acd3987983647111aa3b5f96ed1943173c29",
      "compression": "gzip"
     }
    }
@@ -4023,6 +4030,22 @@
      "links": 152,
      "blake2b-256": "8c74a77aa630a1fa2ba8de61047058ad3792d604d289af7197619d4007837740",
      "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/jbigkit-2.1nb1-aarch64-2a8d7340f18e.tgz",
+     "size": 106629,
+     "installed": 298,
+     "links": 149,
+     "blake2b-256": "2a8d7340f18efbaefa5e56d05d16e101c60207060497826a0b8b5b566be51993",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/jbigkit-2.1nb1-i386-6431ca4bc5ba.tgz",
+     "size": 108668,
+     "installed": 295,
+     "links": 142,
+     "blake2b-256": "6431ca4bc5baeb57c757ece457477bf69a40c02a960f2147c0c4cc733b5563b1",
+     "compression": "gzip"
     }
    }
   },
@@ -4046,6 +4069,22 @@
      "installed": 1045,
      "links": 1014,
      "blake2b-256": "cc900f3d3ca2a75035f8a2a1fc40c8860c44b59ad8ace63ab242f7c22d0c0196",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/lerc-4.3.0-aarch64-a64eade7f046.tgz",
+     "size": 300409,
+     "installed": 847,
+     "links": 815,
+     "blake2b-256": "a64eade7f046fc898408f153582bb75925c20a50a6edc8b9551c731f6e052d68",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/lerc-4.3.0-i386-2c68395656c3.tgz",
+     "size": 353766,
+     "installed": 967,
+     "links": 936,
+     "blake2b-256": "2c68395656c36d7b3674ee6c4a1609a087da239b97b5a58b61e4c31ee43ebb74",
      "compression": "gzip"
     }
    }
@@ -4125,6 +4164,22 @@
      "links": 2805,
      "blake2b-256": "9d713cda04a2b3c93590d97a39948000f6e7f02f4599d7d8332c471b547583e4",
      "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libX11-1.8.13-aarch64-d2b491869b27.tgz",
+     "size": 2231679,
+     "installed": 7253,
+     "links": 2798,
+     "blake2b-256": "d2b491869b2767755cb3e12c7daf142aa32cbd2a0ba68aceb12225c94c4471c5",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libX11-1.8.13-i386-b17d5da72922.tgz",
+     "size": 2317049,
+     "installed": 7188,
+     "links": 2894,
+     "blake2b-256": "b17d5da72922c19d7fa9f55638876a01c58ffdbf1df8c168ad386525b96c8f1f",
+     "compression": "gzip"
     }
    }
   },
@@ -4148,6 +4203,22 @@
      "installed": 59,
      "links": 33,
      "blake2b-256": "d231268a82db6ce6e9b1d7daa4db35b4e5b6ce0e01f46caed1c08eb43bef4038",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXau-1.0.12-aarch64-3c117092f380.tgz",
+     "size": 16849,
+     "installed": 62,
+     "links": 36,
+     "blake2b-256": "3c117092f380418f930bacf101f2cefb94e5cfb16b9003e2013e4d550230f000",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXau-1.0.12-i386-fa6ed7c1ecf3.tgz",
+     "size": 16899,
+     "installed": 53,
+     "links": 23,
+     "blake2b-256": "fa6ed7c1ecf369ddf635757e4e31f71da39cf4e4aa76241ff17249b2c4c5b3dc",
      "compression": "gzip"
     }
    }
@@ -4205,6 +4276,22 @@
      "links": 59,
      "blake2b-256": "e9a3af8060c62117d741d2b5f41bed5b6e00ead8338bc03fdb05948bd088aba2",
      "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXdmcp-1.1.5-aarch64-afd8622f4472.tgz",
+     "size": 36952,
+     "installed": 172,
+     "links": 54,
+     "blake2b-256": "afd8622f44721fdc36c6e1daea1d1e93edc505a0b09df7c420103a3f6e24085a",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXdmcp-1.1.5-i386-a35de0b6c5f8.tgz",
+     "size": 37799,
+     "installed": 168,
+     "links": 49,
+     "blake2b-256": "a35de0b6c5f8192e7172955927b880d155b3b36c63ce85bab838783879ade78c",
+     "compression": "gzip"
     }
    }
   },
@@ -4230,6 +4317,22 @@
      "installed": 531,
      "links": 177,
      "blake2b-256": "6915be0c72e3074575d0bac9419ac025ef8508abd9a542173197abe75f11e042",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXext-1.3.7-aarch64-2f5e29581b8b.tgz",
+     "size": 126591,
+     "installed": 534,
+     "links": 173,
+     "blake2b-256": "2f5e29581b8b9a403d380defbcf7aed183163001bfa2821b244c68f029e1add8",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXext-1.3.7-i386-16dc73ded621.tgz",
+     "size": 133659,
+     "installed": 527,
+     "links": 178,
+     "blake2b-256": "16dc73ded6210da076d97e1b90e27166e6385c815cfde80b2de1bc317a4bcb23",
      "compression": "gzip"
     }
    }
@@ -4316,6 +4419,22 @@
      "links": 104,
      "blake2b-256": "1cf9270f7f55f2875a5103cd3b2112b79ba7018b3d8653ad70c5ee39ba4bc914",
      "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXrender-0.9.12-aarch64-8f18b364ee27.tgz",
+     "size": 52938,
+     "installed": 167,
+     "links": 90,
+     "blake2b-256": "8f18b364ee275097ea9560f71a5fea4e6727c75787a0252c2f67e77097a9c581",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXrender-0.9.12-i386-e3eede2dd6dd.tgz",
+     "size": 57022,
+     "installed": 167,
+     "links": 93,
+     "blake2b-256": "e3eede2dd6ddbce46f7d1696097cf35eddeefb9f749a5fb16e2343026d0fc6df",
+     "compression": "gzip"
     }
    }
   },
@@ -4371,6 +4490,22 @@
      "links": 2475,
      "blake2b-256": "dd99cfcd2bbab01be4b32ac5b80a267ccab317555806edf7c30893dccb5ced58",
      "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libxcb-1.17.0-aarch64-aea92d11c76a.tgz",
+     "size": 1044021,
+     "installed": 7089,
+     "links": 2344,
+     "blake2b-256": "aea92d11c76aa4221126df3e55d45793efea5aae17f207d02bb184526b926985",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libxcb-1.17.0-i386-e146ad33b458.tgz",
+     "size": 1073451,
+     "installed": 6992,
+     "links": 2270,
+     "blake2b-256": "e146ad33b458078a002ca8858d8bf3b93932c7fcc5a716ed25f79481e005e491",
+     "compression": "gzip"
     }
    }
   },
@@ -4419,6 +4554,22 @@
      "installed": 9423,
      "links": 4191,
      "blake2b-256": "3cc19204a277e552f00fb1e6232cf3ad6fc4bcb234d095e488db4b3e250feb5e",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/tiff-4.7.2-aarch64-f0dd194ba519.tgz",
+     "size": 1912446,
+     "installed": 7765,
+     "links": 1240,
+     "blake2b-256": "f0dd194ba51938688783d54b520ad1f2a949cab0d3b36cecf7304abfdcdea149",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/tiff-4.7.2-i386-4720a1cef6b8.tgz",
+     "size": 1994987,
+     "installed": 7804,
+     "links": 1398,
+     "blake2b-256": "4720a1cef6b8892f1c5fac1cad6a79d8a214590d3b08e706e0328888ad5c5e7c",
      "compression": "gzip"
     }
    }
@@ -4522,6 +4673,22 @@
      "links": 370,
      "blake2b-256": "135b34caab37c1375110a92c550e33ebdbf93c4ffe76a1028355d1a4d818e891",
      "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL2_image-2.6.3nb9-aarch64-1f798f57434c.tgz",
+     "size": 224248,
+     "installed": 531,
+     "links": 360,
+     "blake2b-256": "1f798f57434c77931aa07e8a149516a6f8fe2d10e253856e832f64ef1777c440",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL2_image-2.6.3nb9-i386-8bd4950247da.tgz",
+     "size": 227713,
+     "installed": 536,
+     "links": 390,
+     "blake2b-256": "8bd4950247da2824d46cf137add8ab00ffa83c625936b219445a1a223df21219",
+     "compression": "gzip"
     }
    }
   },
@@ -4554,6 +4721,22 @@
      "installed": 774,
      "links": 483,
      "blake2b-256": "cd996298004550190a309bc89e404a701262760b84fa61e6776088c3e5112aa5",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL2_mixer-2.8.2nb2-aarch64-55b7358f95cc.tgz",
+     "size": 285952,
+     "installed": 762,
+     "links": 484,
+     "blake2b-256": "55b7358f95ccc5e2c8eaf71db456e1a6fd42a950eefb9a92f7c20b7119be1c1c",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL2_mixer-2.8.2nb2-i386-ab1ecb04f4cb.tgz",
+     "size": 306017,
+     "installed": 765,
+     "links": 526,
+     "blake2b-256": "ab1ecb04f4cb5d9eeb95f2d3ef3fd220756143bc6b042ce0d1b680dc5c694c5f",
      "compression": "gzip"
     }
    }
@@ -4595,6 +4778,22 @@
      "links": 0,
      "blake2b-256": "273765ebdcd2eead865932a8eb50fdf230dd5a4e971f6f6c0ad4055febf96d06",
      "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/chocolate-doom-3.1.0nb4-aarch64-918569ea456c.tgz",
+     "size": 3460642,
+     "installed": 8928,
+     "links": 0,
+     "blake2b-256": "918569ea456c9e5302cc7a8704c6962d57becb83c154266bba44ae55fa2daf04",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/chocolate-doom-3.1.0nb4-i386-ba139952b90a.tgz",
+     "size": 3359370,
+     "installed": 8306,
+     "links": 0,
+     "blake2b-256": "ba139952b90a84823c96cb6c9551f95f39323f5f1fc882d381f44e4584e874ba",
+     "compression": "gzip"
     }
    }
   },
@@ -4618,6 +4817,22 @@
      "installed": 60187,
      "links": 0,
      "blake2b-256": "dfbe6bfb00632b8c85b9f7f04a547dd947be65c4285204df8dc43ef50440255f",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/freedoom-0.13.0-aarch64-6d51f5320e62.tgz",
+     "size": 23975703,
+     "installed": 60187,
+     "links": 0,
+     "blake2b-256": "6d51f5320e62ab9214e8c9564de66f5d61312ce6c627ceaed44d21b8c2b62b2a",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/freedoom-0.13.0-i386-081c48848205.tgz",
+     "size": 23975762,
+     "installed": 60186,
+     "links": 0,
+     "blake2b-256": "081c48848205fa0a40a1aa245ed04a0cda944a3edb79cbc6737f635cc7ed31cb",
      "compression": "gzip"
     }
    }
@@ -4644,6 +4859,22 @@
      "installed": 1309,
      "links": 1026,
      "blake2b-256": "2fca2bbd526b6c5f2dafe06318a4a45b723e18c80b292075229ee0976d4a4a66",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/game-music-emu-0.6.5-aarch64-8022eaab10fa.tgz",
+     "size": 463703,
+     "installed": 1201,
+     "links": 970,
+     "blake2b-256": "8022eaab10fa2fea9aa8d26d597c358d2e41d1c325b1d0f0dd0e574cf908ecc4",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/game-music-emu-0.6.5-i386-7c78a1a010c4.tgz",
+     "size": 528251,
+     "installed": 1266,
+     "links": 1089,
+     "blake2b-256": "7c78a1a010c4a6a54f0f8141e3a39d9b1f5d91dcbd57d1b99b2d7b3a363bf44f",
      "compression": "gzip"
     }
    }
@@ -4707,6 +4938,22 @@
      "links": 1438,
      "blake2b-256": "4d55cb6199f377dfef7e94738a925aa30ad194880a542375a38c3559f072a461",
      "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libwebp-1.6.0nb3-aarch64-2d26394c707c.tgz",
+     "size": 434824,
+     "installed": 931,
+     "links": 1078,
+     "blake2b-256": "2d26394c707cfe75736380d6cd666809ca44af7abd92a76701bd3ff92c798583",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libwebp-1.6.0nb3-i386-1a9744380046.tgz",
+     "size": 449646,
+     "installed": 1003,
+     "links": 1223,
+     "blake2b-256": "1a974438004629bad3e884da768cd34f2285b137691cd8593e0495f1af66afbb",
+     "compression": "gzip"
     }
    }
   },
@@ -4730,6 +4977,22 @@
      "installed": 711,
      "links": 1368,
      "blake2b-256": "07824af7aace60380a693446152d1d21483beecf1af1fd782faa4d4888ef1f16",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libxmp-4.7.0-aarch64-1cfb7f155575.tgz",
+     "size": 360627,
+     "installed": 688,
+     "links": 1322,
+     "blake2b-256": "1cfb7f155575b8e42fd178ace91099916f97cdb95040fffdcc0fc030d5156c42",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libxmp-4.7.0-i386-e2ac97a99496.tgz",
+     "size": 388236,
+     "installed": 784,
+     "links": 1514,
+     "blake2b-256": "e2ac97a99496e6a00fc0013369db00abff5296ad140e593b7f658dc218bb58d0",
      "compression": "gzip"
     }
    }
@@ -4758,6 +5021,22 @@
      "installed": 332,
      "links": 204,
      "blake2b-256": "1365a6a1b63a76ed975724d8d099b3704782abe0ccc1d7b0f7ce897ee88be3bc",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/opusfile-0.12nb3-aarch64-2c677e6ae37e.tgz",
+     "size": 122001,
+     "installed": 328,
+     "links": 200,
+     "blake2b-256": "2c677e6ae37e928f11885482327ea9bc5691017070c6bca4fa3165d1b8830ab3",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/opusfile-0.12nb3-i386-e3e4a3f1e51a.tgz",
+     "size": 142743,
+     "installed": 353,
+     "links": 228,
+     "blake2b-256": "e3e4a3f1e51a41dcbe97343d71ef54cb8e1ea1626e84b41a9c88699d645c36ff",
      "compression": "gzip"
     }
    }
@@ -4825,7 +5104,7 @@
   },
   {
    "name": "vice",
-   "version": "3.10nb6",
+   "version": "3.10nb7",
    "description": "Emulator for C64, C128, CBM-II, PET, VIC20, Plus4 and C16",
    "license": "gnu-gpl-v2",
    "kind": "pkgsrc",
@@ -4850,6 +5129,7 @@
     "c1541",
     "cartconv",
     "petcat",
+    "vice-roms",
     "vsid",
     "x128",
     "x64",
@@ -4863,12 +5143,28 @@
     "xvic"
    ],
    "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/vice-3.10nb7-aarch64-19318affcb9c.tgz",
+     "size": 21240246,
+     "installed": 51276,
+     "links": 4884,
+     "blake2b-256": "19318affcb9cd422b5dff272ae62e6d7826a42754df975dcd30ceac5d0bb2f53",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/vice-3.10nb7-i386-21abe94a1450.tgz",
+     "size": 22633712,
+     "installed": 52699,
+     "links": 5073,
+     "blake2b-256": "21abe94a14503c7f20ced3d751523b801cdfca945197321e920f655c77a4476d",
+     "compression": "gzip"
+    },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/vice-3.10nb6.tgz",
-     "size": 21885463,
-     "installed": 51480,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/vice-3.10nb7.tgz",
+     "size": 21892019,
+     "installed": 51495,
      "links": 4891,
-     "blake2b-256": "84f01461891afa10b5479446133c417a2ddc1f7a5e6fa7b1f16912e584bac0c1",
+     "blake2b-256": "50298048dbf731a544ebd13e8173828b19cc9ad358b7c3b05e7f5887c88d22e9",
      "compression": "gzip"
     }
    }
@@ -4900,6 +5196,239 @@
      "installed": 1187,
      "links": 392,
      "blake2b-256": "8b937c1f460fd55c47c32e12321ac300ed3a1b5e1b112519cdd164ae1c1a2ac5",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/wavpack-5.9.0-aarch64-bc1d7f653a4c.tgz",
+     "size": 660783,
+     "installed": 1117,
+     "links": 339,
+     "blake2b-256": "bc1d7f653a4c8b38ab9a59d730dc8b93c0a0598384e03e6dea927b5c211b228a",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/wavpack-5.9.0-i386-fe37e5b56ccc.tgz",
+     "size": 705124,
+     "installed": 1217,
+     "links": 424,
+     "blake2b-256": "fe37e5b56ccc66fa571be1fd892c1e1fae64e4984818ba4ac391923ac7924dbd",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libXScrnSaver",
+   "version": "1.2.5nb1",
+   "description": "X11 Screen Saver Library",
+   "license": "",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libX11",
+    "libXext"
+   ],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXScrnSaver-1.2.5nb1-aarch64-1c8d96b669ee.tgz",
+     "size": 15468,
+     "installed": 47,
+     "links": 27,
+     "blake2b-256": "1c8d96b669ee3880b2d22482342b6c55609915e449a6747482908567210dde3d",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXScrnSaver-1.2.5nb1-i386-6698931015f7.tgz",
+     "size": 15735,
+     "installed": 45,
+     "links": 23,
+     "blake2b-256": "6698931015f72813cafa5cb5723a0fd48ecc9b9a213296b2ff13230867ebcbe7",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXScrnSaver-1.2.5nb1.tgz",
+     "size": 15267,
+     "installed": 46,
+     "links": 25,
+     "blake2b-256": "1b5b43305d976a0222d4e2b4ae90488a3f29a4aece57cdb7dc36c83a62942041",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libXcursor",
+   "version": "1.2.3",
+   "description": "Client-side cursor loading library for X",
+   "license": "",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libX11",
+    "libXfixes",
+    "libXrender"
+   ],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXcursor-1.2.3-aarch64-4d5603bf865e.tgz",
+     "size": 61480,
+     "installed": 193,
+     "links": 103,
+     "blake2b-256": "4d5603bf865ed9dbf0bb9786f66714366cba574e661f2b4020cec817aad43b78",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXcursor-1.2.3-i386-54d533a6e85e.tgz",
+     "size": 64627,
+     "installed": 188,
+     "links": 104,
+     "blake2b-256": "54d533a6e85e378de5482927146246c7a4b1a208db5252b2fe7225dbcadc8b6f",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXcursor-1.2.3.tgz",
+     "size": 60914,
+     "installed": 189,
+     "links": 101,
+     "blake2b-256": "ba1aa3ae6dbb30ffc2317a753ef0bd4eb66634f9fa32c448f279a8227c0774a1",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libXfixes",
+   "version": "6.0.2",
+   "description": "Xfixes library and extension of X RandR from modular X.org",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libX11"
+   ],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXfixes-6.0.2-aarch64-d90ce4396d34.tgz",
+     "size": 16025,
+     "installed": 46,
+     "links": 55,
+     "blake2b-256": "d90ce4396d345b9172703ffd70ca1b6ce69dd030d8a6119429e2dfccf47ca2b7",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXfixes-6.0.2-i386-2bc5d74c28e7.tgz",
+     "size": 16208,
+     "installed": 44,
+     "links": 50,
+     "blake2b-256": "2bc5d74c28e7302e644e227b63136016cf85109016a8ba00a3834810bfa81ac7",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXfixes-6.0.2.tgz",
+     "size": 15673,
+     "installed": 45,
+     "links": 53,
+     "blake2b-256": "8846f2d4c2525208a58efeddf59c74d75755ca2e28086ee0340f512d1e302a3f",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libXi",
+   "version": "1.8.3",
+   "description": "X Input extension library",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libX11",
+    "libXext",
+    "libXfixes"
+   ],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXi-1.8.3-aarch64-cee8f93036f8.tgz",
+     "size": 171633,
+     "installed": 858,
+     "links": 149,
+     "blake2b-256": "cee8f93036f8c5427046c573974585207aae366f6ce6e3cbfce2c2679ad3366e",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXi-1.8.3-i386-ce61b70a0b63.tgz",
+     "size": 180733,
+     "installed": 862,
+     "links": 159,
+     "blake2b-256": "ce61b70a0b63811c29a64926457bf20c96d15481a7bf4e15777fb90c13b6fab4",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXi-1.8.3.tgz",
+     "size": 173378,
+     "installed": 873,
+     "links": 152,
+     "blake2b-256": "ab5bb777228d8fd669076733dbb9f43d576595c86bced76eb3d215294fc450f0",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libXrandr",
+   "version": "1.5.5",
+   "description": "X RandR Library from X.org",
+   "license": "",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "x11",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libX11",
+    "libXext",
+    "libXrender"
+   ],
+   "programs": [],
+   "archives": {
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXrandr-1.5.5-aarch64-7225277e84bf.tgz",
+     "size": 30960,
+     "installed": 95,
+     "links": 99,
+     "blake2b-256": "7225277e84bf96887f541362a9cfce567b0d35ffedf4162d643aef11bdb0e2b0",
+     "compression": "gzip"
+    },
+    "i386": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXrandr-1.5.5-i386-f792995dd7b1.tgz",
+     "size": 33311,
+     "installed": 96,
+     "links": 102,
+     "blake2b-256": "f792995dd7b1e888dee27e8ed70077ef24f3211d9ed216a9930a2a8f92690326",
+     "compression": "gzip"
+    },
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXrandr-1.5.5.tgz",
+     "size": 31106,
+     "installed": 94,
+     "links": 98,
+     "blake2b-256": "2e8a0c865cb45749ef2602a5719be7cde2a4836089aed9b9f718fced47d42376",
      "compression": "gzip"
     }
    }
