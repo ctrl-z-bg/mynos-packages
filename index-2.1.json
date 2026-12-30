@@ -4492,6 +4492,417 @@
      "compression": "gzip"
     }
    }
+  },
+  {
+   "name": "SDL2_image",
+   "version": "2.6.3nb9",
+   "description": "Load images as SDL surfaces",
+   "license": "zlib",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "graphics",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libjpeg-turbo",
+    "libwebp",
+    "png",
+    "SDL2",
+    "tiff"
+   ],
+   "programs": [
+    "showimage2"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL2_image-2.6.3nb9.tgz",
+     "size": 220950,
+     "installed": 551,
+     "links": 370,
+     "blake2b-256": "135b34caab37c1375110a92c550e33ebdbf93c4ffe76a1028355d1a4d818e891",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "SDL2_mixer",
+   "version": "2.8.2nb2",
+   "description": "Sample multi-channel audio mixer library",
+   "license": "zlib",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "audio",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "flac",
+    "game-music-emu",
+    "libvorbis",
+    "libxmp",
+    "mpg123",
+    "opusfile",
+    "SDL2",
+    "wavpack"
+   ],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/SDL2_mixer-2.8.2nb2.tgz",
+     "size": 284254,
+     "installed": 774,
+     "links": 483,
+     "blake2b-256": "cd996298004550190a309bc89e404a701262760b84fa61e6776088c3e5112aa5",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "chocolate-doom",
+   "version": "3.1.0nb4",
+   "description": "Doom/Heretic/Hexen/Strife source port",
+   "license": "gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "games",
+   "pkgsrc_category": "games",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "hicolor-icon-theme",
+    "png",
+    "SDL2",
+    "SDL2_mixer",
+    "SDL2_net"
+   ],
+   "programs": [
+    "chocolate-doom",
+    "chocolate-doom-setup",
+    "chocolate-heretic",
+    "chocolate-heretic-setup",
+    "chocolate-hexen",
+    "chocolate-hexen-setup",
+    "chocolate-server",
+    "chocolate-strife",
+    "chocolate-strife-setup"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/chocolate-doom-3.1.0nb4.tgz",
+     "size": 3447803,
+     "installed": 8711,
+     "links": 0,
+     "blake2b-256": "273765ebdcd2eead865932a8eb50fdf230dd5a4e971f6f6c0ad4055febf96d06",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "freedoom",
+   "version": "0.13.0",
+   "description": "Free content game for Doom engine",
+   "license": "modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "games",
+   "pkgsrc_category": "games",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/freedoom-0.13.0.tgz",
+     "size": 23975749,
+     "installed": 60187,
+     "links": 0,
+     "blake2b-256": "dfbe6bfb00632b8c85b9f7f04a547dd947be65c4285204df8dc43ef50440255f",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "game-music-emu",
+   "version": "0.6.5",
+   "description": "Video game music file emulation/playback library",
+   "license": "gnu-lgpl-v2.1 AND gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "audio",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "zlib"
+   ],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/game-music-emu-0.6.5.tgz",
+     "size": 487562,
+     "installed": 1309,
+     "links": 1026,
+     "blake2b-256": "2fca2bbd526b6c5f2dafe06318a4a45b723e18c80b292075229ee0976d4a4a66",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "gmp",
+   "version": "6.3.0",
+   "description": "Library for arbitrary precision arithmetic",
+   "license": "gnu-lgpl-v3 OR gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "devel",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "pkg_install-info"
+   ],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/gmp-6.3.0.tgz",
+     "size": 1460751,
+     "installed": 4913,
+     "links": 4956,
+     "blake2b-256": "acdad6009926f520678b61a8a5d2c590170090204ade978b2a27ca681881e569",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libwebp",
+   "version": "1.6.0nb3",
+   "description": "WebP image format library and tools",
+   "license": "modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "graphics",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "giflib",
+    "libjpeg-turbo",
+    "png",
+    "tiff"
+   ],
+   "programs": [
+    "cwebp",
+    "dwebp",
+    "gif2webp",
+    "img2webp",
+    "webpinfo",
+    "webpmux"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libwebp-1.6.0nb3.tgz",
+     "size": 496387,
+     "installed": 1111,
+     "links": 1438,
+     "blake2b-256": "4d55cb6199f377dfef7e94738a925aa30ad194880a542375a38c3559f072a461",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "libxmp",
+   "version": "4.7.0",
+   "description": "Player for many different Amiga and PC module formats",
+   "license": "gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "audio",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libxmp-4.7.0.tgz",
+     "size": 362806,
+     "installed": 711,
+     "links": 1368,
+     "blake2b-256": "07824af7aace60380a693446152d1d21483beecf1af1fd782faa4d4888ef1f16",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "opusfile",
+   "version": "0.12nb3",
+   "description": "Decoding and seeking API for opus files",
+   "license": "modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "audio",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libogg",
+    "libopus",
+    "openssl"
+   ],
+   "programs": [],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/opusfile-0.12nb3.tgz",
+     "size": 122046,
+     "installed": 332,
+     "links": 204,
+     "blake2b-256": "1365a6a1b63a76ed975724d8d099b3704782abe0ccc1d7b0f7ce897ee88be3bc",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "ossp-uuid",
+   "version": "1.6.2nb11",
+   "description": "C-API and command line tool for generating UUIDs",
+   "license": "mit",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "devel",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "uuid",
+    "uuid-config"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/ossp-uuid-1.6.2nb11.tgz",
+     "size": 244599,
+     "installed": 658,
+     "links": 636,
+     "blake2b-256": "7847b64ab9c8699f13adfff023f415e7f2a76deaaae169491d663343faf2e9bf",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "swi-prolog-lite",
+   "version": "8.0.2nb3",
+   "description": "ISO/Edinburgh-style Prolog compiler",
+   "license": "gnu-lgpl-v2.1",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "programming",
+   "pkgsrc_category": "lang",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "gmp",
+    "libarchive",
+    "ncurses",
+    "ossp-uuid",
+    "readline",
+    "zlib"
+   ],
+   "programs": [
+    "swipl",
+    "swipl-ld"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/swi-prolog-lite-8.0.2nb3.tgz",
+     "size": 3366277,
+     "installed": 12418,
+     "links": 3190,
+     "blake2b-256": "1acb0097cc482d69477b8fa14dac8adf7bb0940f5995a3fe780c3e495e5571c7",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "vice",
+   "version": "3.10nb6",
+   "description": "Emulator for C64, C128, CBM-II, PET, VIC20, Plus4 and C16",
+   "license": "gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "emulators",
+   "pkgsrc_category": "emulators",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "curl",
+    "flac",
+    "giflib",
+    "lame",
+    "libvorbis",
+    "mpg123",
+    "png",
+    "SDL2",
+    "SDL2_image",
+    "zlib"
+   ],
+   "programs": [
+    "c1541",
+    "cartconv",
+    "petcat",
+    "vsid",
+    "x128",
+    "x64",
+    "x64dtv",
+    "x64sc",
+    "xcbm2",
+    "xcbm5x0",
+    "xpet",
+    "xplus4",
+    "xscpu64",
+    "xvic"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/vice-3.10nb6.tgz",
+     "size": 21885463,
+     "installed": 51480,
+     "links": 4891,
+     "blake2b-256": "84f01461891afa10b5479446133c417a2ddc1f7a5e6fa7b1f16912e584bac0c1",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "wavpack",
+   "version": "5.9.0",
+   "description": "Audio codec for lossless, lossy and hybrid compression",
+   "license": "modified-bsd",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "libraries",
+   "pkgsrc_category": "audio",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "libiconv"
+   ],
+   "programs": [
+    "wavpack",
+    "wvgain",
+    "wvtag",
+    "wvunpack"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/wavpack-5.9.0.tgz",
+     "size": 678608,
+     "installed": 1187,
+     "links": 392,
+     "blake2b-256": "8b937c1f460fd55c47c32e12321ac300ed3a1b5e1b112519cdd164ae1c1a2ac5",
+     "compression": "gzip"
+    }
+   }
   }
  ]
 }
