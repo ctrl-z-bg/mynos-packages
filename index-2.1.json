@@ -5528,6 +5528,42 @@
      "compression": "gzip"
     }
    }
+  },
+  {
+   "name": "wine",
+   "version": "11.0",
+   "description": "Windows programs on MyNOS (Wine 11.0, 64-bit, X11)",
+   "license": "gnu-lgpl-v2.1",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "emulators",
+   "pkgsrc_category": "emulators",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "freetype2",
+    "libX11",
+    "libXcursor",
+    "libXext",
+    "libXfixes",
+    "libXi",
+    "libXrandr",
+    "libXrender"
+   ],
+   "programs": [
+    "wine",
+    "wineserver"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/wine-11.0.tgz",
+     "size": 66249670,
+     "installed": 208076,
+     "links": 10,
+     "blake2b-256": "514ecd71a63adc1e5046960fa6b601d00e0f1a337b2611bd202bb400224bd348",
+     "compression": "gzip"
+    }
+   }
   }
  ]
 }
