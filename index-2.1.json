@@ -62,13 +62,13 @@
   },
   {
    "name": "ariadne",
-   "version": "0.19",
+   "version": "0.20",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
-   "archive": "packages/ariadne-0.19-815994d636d0.tar",
-   "size": 9676800,
-   "blake2b-256": "815994d636d06eedf8c38435f01fea6b0bd4e17e1958149bdfbd93df1497efa2",
-   "mynos": "2.0.1+1726-ssh-ctrlc-f302b97b",
+   "archive": "packages/ariadne-0.20-f354f96d7589.tar",
+   "size": 9809920,
+   "blake2b-256": "f354f96d758956daed8a66d439cc07be7a4d6d9d2e69d4fe6d4252805c0f9556",
+   "mynos": "2.0.1+2482-next-ff05457df",
    "category": "internet",
    "depends": [],
    "programs": [
@@ -776,11 +776,11 @@
   },
   {
    "name": "ariadne",
-   "version": "0.19",
+   "version": "0.20",
    "description": "Ariadne, the web browser: HTML, CSS (flexbox, grid, web fonts), JavaScript (QuickJS, in jsd), forms, downloads; ariadne URL opens a window, ariadne --dump URL prints a page",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.1+1726-ssh-ctrlc-f302b97b",
+   "mynos": "2.0.1+2482-next-ff05457df",
    "category": "internet",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -790,28 +790,28 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.19-x86_64-96b5cf96fe17.tar.gz",
-     "size": 5573118,
-     "blake2b-256": "96b5cf96fe170caee45f96357e156ad33b0dd9ac64ed0f3d952edb19cdbea83c",
-     "compression": "gzip",
-     "installed": 16906,
-     "links": 0
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.20-x86_64-f2b89d33dfce.tar.gz",
+     "size": 5749063,
+     "installed": 17381,
+     "links": 0,
+     "blake2b-256": "f2b89d33dfceeb77ef98e5a5ecf379fa2190eaaaf5325d70da65352be58bdf21",
+     "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.19-aarch64-6c9efb0b9e67.tar.gz",
-     "size": 5931326,
-     "blake2b-256": "6c9efb0b9e672881358ef925f2df9d25374d57b5cc0b8e2dec00b4e54f850fe2",
-     "compression": "gzip",
-     "installed": 17356,
-     "links": 0
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.20-aarch64-f92763fec121.tar.gz",
+     "size": 6126795,
+     "installed": 17901,
+     "links": 0,
+     "blake2b-256": "f92763fec121e867bf7f3ed9d42ce760dbfdfdc35a50eae3623ddf7761b3c644",
+     "compression": "gzip"
     },
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.19-i386-283d8d07f774.tar.gz",
-     "size": 5506175,
-     "blake2b-256": "283d8d07f77410caf2ed342e6c51e905d87c3a56d423458320ef33ba92e2bf1a",
-     "compression": "gzip",
-     "installed": 15957,
-     "links": 0
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/ariadne-0.20-i386-316f511536f6.tar.gz",
+     "size": 5682396,
+     "installed": 16407,
+     "links": 0,
+     "blake2b-256": "316f511536f697028c96a9a55fddca9b6d0b97b693fbea42ddc3304fb34f35e5",
+     "compression": "gzip"
     }
    }
   },
