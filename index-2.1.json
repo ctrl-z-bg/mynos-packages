@@ -5601,6 +5601,62 @@
      "compression": "gzip"
     }
    }
+  },
+  {
+   "name": "bash",
+   "version": "5.3.20",
+   "description": "The GNU Bourne Again Shell",
+   "license": "gnu-gpl-v3",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "system",
+   "pkgsrc_category": "shells",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [
+    "ncurses",
+    "pkg_install-info"
+   ],
+   "programs": [
+    "bash",
+    "bashbug"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/bash-5.3.20.tgz",
+     "size": 3345770,
+     "installed": 10660,
+     "links": 0,
+     "blake2b-256": "3b7a4ab10d1a192a69692029d8b9c0e14e8ba26718b56c98071c4f6f54ab0555",
+     "compression": "gzip"
+    }
+   }
+  },
+  {
+   "name": "busybox",
+   "version": "1.38.0",
+   "description": "Small versions of the common Unix commands in one program",
+   "license": "gnu-gpl-v2",
+   "kind": "pkgsrc",
+   "mynos": "",
+   "category": "system",
+   "pkgsrc_category": "sysutils",
+   "generation": "2.1",
+   "min_mynos": "",
+   "depends": [],
+   "programs": [
+    "busybox"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/busybox-1.38.0.tgz",
+     "size": 607564,
+     "installed": 964,
+     "links": 0,
+     "blake2b-256": "20c716fa57d9771f23de41aad1ff160bdbebafb48ecd92e3aafa256c6cedfb64",
+     "compression": "gzip"
+    }
+   }
   }
  ]
 }
