@@ -5567,8 +5567,8 @@
   },
   {
    "name": "wine",
-   "version": "11.0nb2",
-   "description": "Windows programs on MyNOS (Wine 11.0, 64-bit, X11, sound)",
+   "version": "11.0nb3",
+   "description": "Windows programs on MyNOS (Wine 11.0, 64-bit and 32-bit, X11, sound)",
    "license": "gnu-lgpl-v2.1",
    "kind": "pkgsrc",
    "mynos": "",
@@ -5593,11 +5593,11 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/wine-11.0nb2.tgz",
-     "size": 66286710,
-     "installed": 208127,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/wine-11.0nb3.tgz",
+     "size": 124978421,
+     "installed": 392351,
      "links": 10,
-     "blake2b-256": "32f549bcd9fabb9444e9486fa5f9f10b319037d0b58248e4303b419378603b44",
+     "blake2b-256": "f4e3ea78c8220ec320a3d9555f50a2f940692fda7a60bfe712b7ebdb9edf480c",
      "compression": "gzip"
     }
    }
