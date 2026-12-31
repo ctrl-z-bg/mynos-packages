@@ -635,13 +635,13 @@
   },
   {
    "name": "euterpe",
-   "version": "0.6.1",
+   "version": "0.6.2",
    "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, multiband compressor, limiter, loudness maximizer with true peak, gate, de-esser, exciter, stereo imager, guitar cabinet, reverbs including a convolution reverb with real spaces or your own impulse responses, delay, modulation; the dynamics drawn as curves you drag), noise reduction and hum removal, clickless edits, clip volume, time stretch and transpose, recording with a metronome and punch in and out (low-latency duplex sound, USB interfaces too), MIDI tracks played by SoundFonts (SF2) with a piano roll and MIDI files, a drum sequencer, chains and presets of your own, automation, CLAP, LV2 and VST3 plugins (each in a process of its own, their own windows through X), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
    "license": "MIT",
-   "archive": "packages/euterpe-0.6.1-d56c8642a7d7.tar",
-   "size": 7618560,
-   "blake2b-256": "d56c8642a7d734226e58634bb86a0de4c8b0427e8a1b15272d88ac159b0f4074",
-   "mynos": "2.0.1+2481-5d1bae1a",
+   "archive": "packages/euterpe-0.6.2-7632f3ea2644.tar",
+   "size": 7639040,
+   "blake2b-256": "7632f3ea2644918613448fd1cf1562dab3300b2698a4224b590e4cb5580fed55",
+   "mynos": "2.0.1+2546-9d7d07e7",
    "category": "multimedia",
    "depends": [],
    "programs": [
@@ -1061,11 +1061,11 @@
   },
   {
    "name": "euterpe",
-   "version": "0.6.1",
+   "version": "0.6.2",
    "description": "Euterpe, a digital audio workstation for mixing and mastering: WAV, FLAC, MP3 and other recordings on a timeline, non-destructive editing with undo, a mixer with buses, FX returns and send knobs, effects in chains (a parametric EQ with an analyser, compressor, multiband compressor, limiter, loudness maximizer with true peak, gate, de-esser, exciter, stereo imager, guitar cabinet, reverbs including a convolution reverb with real spaces or your own impulse responses, delay, modulation; the dynamics drawn as curves you drag), noise reduction and hum removal, clickless edits, clip volume, time stretch and transpose, recording with a metronome and punch in and out (low-latency duplex sound, USB interfaces too), MIDI tracks played by SoundFonts (SF2) with a piano roll and MIDI files, a drum sequencer, chains and presets of your own, automation, CLAP, LV2 and VST3 plugins (each in a process of its own, their own windows through X), loudness meters (LUFS, true peak), regions (a gig cut into its songs), projects, export to WAV or MP3 brought to a loudness",
    "license": "MIT",
    "kind": "native",
-   "mynos": "2.0.1+2481-5d1bae1a",
+   "mynos": "2.0.1+2546-9d7d07e7",
    "category": "multimedia",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -1075,27 +1075,27 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.6.1-x86_64-764e2298d142.tar.gz",
-     "size": 9237009,
-     "installed": 15411,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.6.2-x86_64-14443b0bf8ea.tar.gz",
+     "size": 9377423,
+     "installed": 15947,
      "links": 0,
-     "blake2b-256": "764e2298d142ff2a3f64b697cd597c70b1ec39579a8ff63e95ed2ea453ad2b7a",
+     "blake2b-256": "14443b0bf8eabd6480a107f1c09083bbad78e67563f07cff4c425cba06336cb6",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.6.1-aarch64-95e66fc72657.tar.gz",
-     "size": 9319734,
-     "installed": 15626,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.6.2-aarch64-2fb475c146ff.tar.gz",
+     "size": 9537642,
+     "installed": 16148,
      "links": 0,
-     "blake2b-256": "95e66fc726572fc7245ecf1a70610f7e7b012d052995cd6d551a1dc45d26f533",
+     "blake2b-256": "2fb475c146ff7801f01730503d47679f2a8a619c8fdbc4800f651b6272fb2c1c",
      "compression": "gzip"
     },
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.6.1-i386-a52be562f595.tar.gz",
-     "size": 9307184,
-     "installed": 15070,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/euterpe-0.6.2-i386-f281b82facfc.tar.gz",
+     "size": 9445270,
+     "installed": 15682,
      "links": 0,
-     "blake2b-256": "a52be562f5954cdcb369a20104ebb0af07241dcfd3c74eda5cddc4dbb192767d",
+     "blake2b-256": "f281b82facfcd54c42787f159f6ededba04f150bb1a62b5271955296bf24dd2d",
      "compression": "gzip"
     }
    }
