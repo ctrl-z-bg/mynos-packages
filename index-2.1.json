@@ -1183,6 +1183,42 @@
    }
   },
   {
+   "name": "mesa",
+   "version": "26.3.3",
+   "revision": 1,
+   "description": "OpenGL, OpenGL ES 3.1 and EGL (Mesa): drawn by the graphics chip on a Raspberry Pi 4, 400, 5 or 500, by the processor elsewhere; in MyNOS's own windows, or X programs' (GLX, VirtualGL; with the xserver package: glxgears)",
+   "license": "MIT AND LicenseRef-wxWindows-3.1 AND Zlib AND GPL-3.0-or-later WITH GCC-exception-3.1",
+   "kind": "native",
+   "mynos": "2.0.1+2535-353306e200",
+   "category": "system",
+   "generation": "2.1",
+   "min_mynos": "2.0.1+1296",
+   "depends": [
+    "xlibs"
+   ],
+   "programs": [
+    "glxgears"
+   ],
+   "archives": {
+    "x86_64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/mesa-26.3.3-x86_64-ff9ceff8c48e.tar.gz",
+     "size": 7188209,
+     "blake2b-256": "ff9ceff8c48e4663ea0ace689ee5b5ef824ca95d86cfb5461e80f44541a6c6e7",
+     "compression": "gzip",
+     "installed": 27326,
+     "links": 0
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/mesa-26.3.3-aarch64-5ae7018152c1.tar.gz",
+     "size": 6999719,
+     "blake2b-256": "5ae7018152c16d99af31d390d1e377b7866f2e233cc5e2bcdd56d05fbccaed8d",
+     "compression": "gzip",
+     "installed": 26234,
+     "links": 0
+    }
+   }
+  },
+  {
    "name": "mda-vst3",
    "version": "3.8.1",
    "revision": 1,
