@@ -1186,11 +1186,11 @@
   {
    "name": "mesa",
    "version": "26.3.3",
-   "revision": 2,
-   "description": "OpenGL, OpenGL ES 3.1 and EGL (Mesa): drawn by the graphics chip on a Raspberry Pi 4, 400, 5 or 500, by the processor elsewhere; in MyNOS's own windows, or X programs' (GLX, VirtualGL; with the xserver package: glxgears)",
+   "revision": 3,
+   "description": "OpenGL, OpenGL ES 3.1 and EGL (Mesa): drawn by the graphics chip on a Raspberry Pi 4, 400, 5 or 500 and on a PC with Intel's Ivy Bridge (HD 2500, 4000), by the processor elsewhere; in MyNOS's own windows, or X programs' (GLX, VirtualGL; with the xserver package: glxgears)",
    "license": "MIT AND LicenseRef-wxWindows-3.1 AND Zlib AND GPL-3.0-or-later WITH GCC-exception-3.1",
    "kind": "native",
-   "mynos": "2.0.1+2663-78b52c56",
+   "mynos": "2.0.1+2683-ef0c7ca98e",
    "category": "system",
    "generation": "2.1",
    "min_mynos": "2.0.1+1296",
@@ -1202,19 +1202,19 @@
    ],
    "archives": {
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/mesa-26.3.3-x86_64-34f20049d0f9.tar.gz",
-     "size": 9608747,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/mesa-26.3.3-x86_64-51ac5e10d3af.tar.gz",
+     "size": 9608596,
      "installed": 35827,
      "links": 0,
-     "blake2b-256": "34f20049d0f92597c67d6ada4bc26be6380030dea60027f82dadc02f8334b730",
+     "blake2b-256": "51ac5e10d3af60f48f7ef9e6a88bff65631c734ebbac3901826b753ab38b39ca",
      "compression": "gzip"
     },
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/mesa-26.3.3-aarch64-6a5a3ead609b.tar.gz",
-     "size": 7009379,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/mesa-26.3.3-aarch64-13af067ff328.tar.gz",
+     "size": 7009121,
      "installed": 26250,
      "links": 0,
-     "blake2b-256": "6a5a3ead609b7e388d99b93dd1b514f2069b86dae4ed4f3e787d03dc18258ae0",
+     "blake2b-256": "13af067ff328d916fcd6301b4bef42087fc84143db5be80ba058776c24d545ed",
      "compression": "gzip"
     }
    }
