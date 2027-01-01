@@ -513,13 +513,13 @@
   },
   {
    "name": "zeta",
-   "version": "0.22",
-   "description": "Zeta, a language for Z80 games (MSX1, MSX2, ZX Spectrum 48K and 128K, from one source), and its compiler: zt build game.zt makes a cartridge or a snapshot; zt run plays it (msx, zxspectrum, zx128), zt test runs its scenarios on each machine, zt profile times it; MegaROMs with bank auto, the audio bank, Spectrum loading screens and ZX0-compressed pictures, turbo tapes (zt build --tzx: a loader of its own, a labyrinth drawn as it loads), the MSX2 bitmap worlds and hardware scrollers, isometric rooms on the Spectrum and the MSX1; AY songs with tones (Vortex Tracker samples), an echo, packed with ZX0; cheats (a .pok beside the image, for the emulators poke screen); The Rooms, Castle of Shadows, MSX Robotron, Starvein (an MSX1 cave shooter with SCC music) and Boot to Shell (a commented example for learners, on all four machines) among the examples; Knossos (Theseus and the Minotaur, for the 128K and the MSX1) built, in games: a snapshot (.z80), a tape (.tap) and a turbo tape (.tzx), its cheats (.pok), the MSX1 cartridge (.rom) and its manual (PDF); SPEC and LIBRARY say form by form what is built; zasm, a Z80 assembler",
+   "version": "0.23",
+   "description": "Zeta, a language for Z80 games (MSX1, MSX2, ZX Spectrum 48K and 128K, from one source), and its compiler: zt build game.zt makes a cartridge or a snapshot; zt run plays it (msx, zxspectrum, zx128), zt test runs its scenarios on each machine, zt profile times it; MegaROMs with bank auto, the audio bank, Spectrum loading screens and ULAplus palettes and ZX0-compressed pictures, turbo tapes (zt build --tzx: a loader of its own, a labyrinth drawn as it loads), the MSX2 bitmap worlds and hardware scrollers, isometric rooms on the Spectrum and the MSX1; AY songs with tones (Vortex Tracker samples), an echo, packed with ZX0; cheats (a .pok beside the image, for the emulators poke screen); The Rooms, Castle of Shadows, MSX Robotron, Starvein (an MSX1 cave shooter with SCC music) and Boot to Shell (a commented example for learners, on all four machines) among the examples; Knossos (Theseus and the Minotaur, for the 128K and the MSX1) built, in games: a snapshot (.z80), a tape (.tap) and a turbo tape (.tzx), its cheats (.pok), the MSX1 cartridge (.rom) and its manual (PDF); SPEC and LIBRARY say form by form what is built; zasm, a Z80 assembler",
    "license": "MIT; the runtime: MIT (msxdsl); ZX0 (the compressor, the Spectrum decoder): BSD-3-Clause (Einar Saukas); the documentation: CC-BY-4.0",
-   "archive": "packages/zeta-0.22-ef087101bf1b.tar",
-   "size": 6594560,
-   "blake2b-256": "ef087101bf1b49ee2cf0786288bcb127494380924c239a4720158277ad7d99f4",
-   "mynos": "2.0.1+2535-next-353306e2",
+   "archive": "packages/zeta-0.23-7e6d89c554b0.tar",
+   "size": 6604800,
+   "blake2b-256": "7e6d89c554b03f6475dbc542e2d0c25b3e7af8296765b198ce48c8a127a76258",
+   "mynos": "2.0.1+2631-next-ad112ab7",
    "category": "programming",
    "depends": [
     "msx"
@@ -602,13 +602,13 @@
   },
   {
    "name": "zxspectrum",
-   "version": "1.16",
-   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes (.tap, .tzx, turbo loaders too) played or loaded at once, snapshots, RZX recordings, the Interface 1 and its Microdrives (.mdr), the DivIDE (.hdf, .img; ESXDOS to be added), the Spectranet (its sockets those of MyNOS; its firmware to be added), the beeper, on the 128K its banks and the AY; pokes from a .pok beside the game (F2); two games with it (zxspectrum glazx, zxspectrum snake); its picture crisp, as on a television (scanlines) or an LCD (the Video menu); type zxspectrum [file.tap|.tzx], or zx128",
+   "version": "1.17",
+   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes (.tap, .tzx, turbo loaders too) played or loaded at once, snapshots, RZX recordings, the Interface 1 and its Microdrives (.mdr), the DivIDE (.hdf, .img; ESXDOS to be added), the Spectranet (its sockets those of MyNOS; its firmware to be added), the beeper, on the 128K its banks and the AY; the memory contention as Fuse; ULAplus (64 colours); pokes from a .pok beside the game (F2); two games with it (zxspectrum glazx, zxspectrum snake); its picture crisp, as on a television (scanlines) or an LCD (the Video menu); type zxspectrum [file.tap|.tzx], or zx128",
    "license": "MIT; the ROM: Amstrad; the games: MIT",
-   "archive": "packages/zxspectrum-1.16-4686bba4b16d.tar",
-   "size": 1402880,
-   "blake2b-256": "4686bba4b16d1ecbb2ea4eecea63933049df0bfe41baeb475528a69282a93be5",
-   "mynos": "2.0.1+2575-pub-56632f18",
+   "archive": "packages/zxspectrum-1.17-85ce7bee3565.tar",
+   "size": 1413120,
+   "blake2b-256": "85ce7bee35657cef2be737b33ce4a9209024d3589d056597a5f9f92d858acefb",
+   "mynos": "2.0.1+2631-next-ad112ab7",
    "category": "emulators",
    "depends": [],
    "programs": [
@@ -900,11 +900,11 @@
   },
   {
    "name": "zxspectrum",
-   "version": "1.16",
-   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes (.tap, .tzx, turbo loaders too) played or loaded at once, snapshots, RZX recordings, the Interface 1 and its Microdrives (.mdr), the DivIDE (.hdf, .img; ESXDOS to be added), the Spectranet (its sockets those of MyNOS; its firmware to be added), the beeper, on the 128K its banks and the AY; pokes from a .pok beside the game (F2); two games with it (zxspectrum glazx, zxspectrum snake); its picture crisp, as on a television (scanlines) or an LCD (the Video menu); type zxspectrum [file.tap|.tzx], or zx128",
+   "version": "1.17",
+   "description": "A ZX Spectrum 48K or 128K, in a window and as a service (emu/1: zx<pid>, zx128<pid>): tapes (.tap, .tzx, turbo loaders too) played or loaded at once, snapshots, RZX recordings, the Interface 1 and its Microdrives (.mdr), the DivIDE (.hdf, .img; ESXDOS to be added), the Spectranet (its sockets those of MyNOS; its firmware to be added), the beeper, on the 128K its banks and the AY; the memory contention as Fuse; ULAplus (64 colours); pokes from a .pok beside the game (F2); two games with it (zxspectrum glazx, zxspectrum snake); its picture crisp, as on a television (scanlines) or an LCD (the Video menu); type zxspectrum [file.tap|.tzx], or zx128",
    "license": "MIT; the ROM: Amstrad; the games: MIT",
    "kind": "native",
-   "mynos": "2.0.1+2575-pub-56632f18",
+   "mynos": "2.0.1+2631-next-ad112ab7",
    "category": "emulators",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -915,27 +915,27 @@
    ],
    "archives": {
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/zxspectrum-1.16-aarch64-3df7b4c6b29b.tar.gz",
-     "size": 2300254,
-     "installed": 5957,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/zxspectrum-1.17-aarch64-5a218c2c9d83.tar.gz",
+     "size": 2304658,
+     "installed": 5965,
      "links": 0,
-     "blake2b-256": "3df7b4c6b29b4d7eb995daa59b15c3c84f2e44a084cd9696b95ba277b37950ff",
+     "blake2b-256": "5a218c2c9d834d99577d14ecb583284a216ef86156577665dc4804c0951db50c",
      "compression": "gzip"
     },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/zxspectrum-1.16-x86_64-0e7f64424d3a.tar.gz",
-     "size": 2194044,
-     "installed": 5673,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/zxspectrum-1.17-x86_64-107c5c7b778b.tar.gz",
+     "size": 2198721,
+     "installed": 5685,
      "links": 0,
-     "blake2b-256": "0e7f64424d3a0d4d42d2b69cdb3470cce9585a5632d592f4b2cef1c68655f7e2",
+     "blake2b-256": "107c5c7b778b5803c2dec9db75377c9e6b2c16683608dc3db47af3f6781dd104",
      "compression": "gzip"
     },
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/zxspectrum-1.16-i386-fae5ad96973d.tar.gz",
-     "size": 2142267,
-     "installed": 5212,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/zxspectrum-1.17-i386-bc13c26afc28.tar.gz",
+     "size": 2146391,
+     "installed": 5222,
      "links": 0,
-     "blake2b-256": "fae5ad96973d83d7590c1a56b007de41ac3e1682fc56b4db1bbb346a0a881621",
+     "blake2b-256": "bc13c26afc28ac47de2609dbeb6946daa59ecf5e3d1fd387b0a1ba38ad802898",
      "compression": "gzip"
     }
    }
