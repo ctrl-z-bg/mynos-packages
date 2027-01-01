@@ -434,13 +434,13 @@
   },
   {
    "name": "utils",
-   "version": "1.7",
-   "description": "Commands for text and files: grep, wc, head, tail, sort, uniq, find, du, hexdump, tree, clip, stat, ln, chmod; top and htop, the processes at work",
+   "version": "1.8",
+   "description": "Commands for text and files: grep, wc, head, tail, sort, uniq, find, du, hexdump, tree, clip, stat, ln, chmod; top and htop, the processes at work; gputop, the GPU",
    "license": "MIT",
-   "archive": "packages/utils-1.7-c0edde713da3.tar",
-   "size": 542720,
-   "blake2b-256": "c0edde713da308ff79cad644c0f2578869038110c3607bc7b8a40e761b0ebb1d",
-   "mynos": "2.0.1+1500-ext2-5dc28ef4",
+   "archive": "packages/utils-1.8-a73dc80bf1c7.tar",
+   "size": 563200,
+   "blake2b-256": "a73dc80bf1c7b12d07898ceb2244409489a6285daf73c4c2cbed4c0788bc56fa",
+   "mynos": "2.0.1+2677-a96ab31ff",
    "category": "system",
    "depends": [],
    "programs": [
@@ -459,7 +459,8 @@
     "ln",
     "chmod",
     "top",
-    "htop"
+    "htop",
+    "gputop"
    ],
    "min_mynos": "2.1"
   },
