@@ -4000,6 +4000,14 @@
      "links": 6382,
      "blake2b-256": "9083a4aea62d68fa4de2dd893665df8f95739bb31af5f5ea0738e2ca1dc445a8",
      "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/emacs30-nox11-30.2nb1-aarch64-172854581da7.tgz",
+     "size": 57414826,
+     "installed": 129087,
+     "links": 8253,
+     "blake2b-256": "172854581da7703ae952a229eb93266f0d539e8fc0d58426b7361c8adcd5b18a",
+     "compression": "gzip"
     }
    }
   },
@@ -4052,6 +4060,14 @@
      "installed": 124529,
      "links": 7344,
      "blake2b-256": "9d742c436819cccb22f0a16bc5651f15b95a5ebfa3a763b4ebdbfa571ddbc2a3",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/emacs30-30.2nb14-aarch64-9c6d83930c0f.tgz",
+     "size": 58009535,
+     "installed": 130553,
+     "links": 9136,
+     "blake2b-256": "9c6d83930c0fec928e2043d7b9c7a9a18f9bc1f51b3f7dcfe84e7f72124c8249",
      "compression": "gzip"
     }
    }
@@ -4170,6 +4186,14 @@
      "links": 252,
      "blake2b-256": "1c24dff84ca4266e7c83f6316e25dd413f9c77b96eaf4e059565d20ff71c09d9",
      "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libICE-1.1.2-aarch64-8db6f00d8134.tgz",
+     "size": 148209,
+     "installed": 547,
+     "links": 213,
+     "blake2b-256": "8db6f00d8134c2ae62751baf1f0a6d8c68825d7ec3c6630a34e571377a21c765",
+     "compression": "gzip"
     }
    }
   },
@@ -4203,6 +4227,14 @@
      "installed": 329,
      "links": 93,
      "blake2b-256": "82a397d022860bbf223860230a02ced7c23bb760a21a860549b8e300961195cc",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libSM-1.2.6-aarch64-e5461570aa79.tgz",
+     "size": 76103,
+     "installed": 329,
+     "links": 81,
+     "blake2b-256": "e5461570aa794b5bf447603c322cbc9c8c7132e54e17ad268ac177138b91e66d",
      "compression": "gzip"
     }
    }
@@ -4328,6 +4360,14 @@
      "links": 1744,
      "blake2b-256": "ecc48c00c765064c02970f0667d12dacec47005a04665c1e84b1991a2d87c3c9",
      "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXaw-1.0.16-aarch64-d924229af311.tgz",
+     "size": 957337,
+     "installed": 3099,
+     "links": 1735,
+     "blake2b-256": "d924229af311909689373bbd16de3ef7cdd9fb791671261bef697d239cfaeb61",
+     "compression": "gzip"
     }
    }
   },
@@ -4445,6 +4485,14 @@
      "links": 291,
      "blake2b-256": "6847fdcb9e6b3f187c88f883d093851e4dc90f38e7a8905e406c6ef3076ed7cc",
      "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXmu-1.3.1-aarch64-0ae4fa39ce45.tgz",
+     "size": 163657,
+     "installed": 607,
+     "links": 297,
+     "blake2b-256": "0ae4fa39ce4562e498f542aecb804dc2661c219ac0e3b205b1cad3d26e338619",
+     "compression": "gzip"
     }
    }
   },
@@ -4483,6 +4531,14 @@
      "installed": 372,
      "links": 185,
      "blake2b-256": "3dd5a54f3b01f3e0a89c1b3ecc86f61188dfcbdfef8208ea8e8689ecbbf5822c",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXpm-3.5.19-aarch64-eb47c343d2b0.tgz",
+     "size": 115605,
+     "installed": 341,
+     "links": 146,
+     "blake2b-256": "eb47c343d2b0c383698ae4dbccd916fb53fbcbbad444f0eee1aa15d03f1cbb05",
      "compression": "gzip"
     }
    }
@@ -4562,6 +4618,14 @@
      "installed": 3071,
      "links": 923,
      "blake2b-256": "6be43334c1a3864a25105087b9110bdd432a1e48ca7c63ca32650c77a770dea5",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/libXt-1.3.1-aarch64-b50263935449.tgz",
+     "size": 760993,
+     "installed": 3151,
+     "links": 894,
+     "blake2b-256": "b50263935449b93d802ee36ddc3cdb06295ffaf1b5dfddc6b1778bc2a1589457",
      "compression": "gzip"
     }
    }
@@ -4706,6 +4770,14 @@
      "installed": 75964,
      "links": 3829,
      "blake2b-256": "99828026336cf92a247cd75b9ec8a4ed1919412b7bfa67ae06ad85189f6dee40",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/perl-5.44.0nb2-aarch64-2b5c477ef5c8.tgz",
+     "size": 22169524,
+     "installed": 84869,
+     "links": 4174,
+     "blake2b-256": "2b5c477ef5c836ca8932a431af4377cf6edf846f9143ee8f6cfd492f3b8a6005",
      "compression": "gzip"
     }
    }
@@ -5018,6 +5090,14 @@
      "links": 4710,
      "blake2b-256": "8dc5943012cfe3560886e98dc45c905a47f040135b281d651da957c9dd3082f5",
      "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/gmp-6.3.0-aarch64-4514fe1166ec.tgz",
+     "size": 1295211,
+     "installed": 4495,
+     "links": 4845,
+     "blake2b-256": "4514fe1166ece32cf352c2cb334590b7a0b57b26c357303a3e92e1577cc1dcc6",
+     "compression": "gzip"
     }
    }
   },
@@ -5189,6 +5269,14 @@
      "links": 657,
      "blake2b-256": "89d05b27495ff8b8db9f9ac4c9051341b741b46fc7cb3979f62cabb4ae33583c",
      "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/ossp-uuid-1.6.2nb11-aarch64-fa955433cd93.tgz",
+     "size": 258177,
+     "installed": 748,
+     "links": 752,
+     "blake2b-256": "fa955433cd93d877dcb161c9065731884fba8fee3d14c2dae6d936f2fcccc55b",
+     "compression": "gzip"
     }
    }
   },
@@ -5230,6 +5318,14 @@
      "installed": 12283,
      "links": 3380,
      "blake2b-256": "9073e5f245d8600222c9c0dc11d86e4797675a1b376b42a84566308d231792ce",
+     "compression": "gzip"
+    },
+    "aarch64": {
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/pkgsrc-2.1/swi-prolog-lite-8.0.2nb3-aarch64-3dfb2b323c35.tgz",
+     "size": 3385588,
+     "installed": 14044,
+     "links": 3295,
+     "blake2b-256": "3dfb2b323c35a37f946151ed340fc4f92e0b2c10519dd42df3139af0e67489bc",
      "compression": "gzip"
     }
    }
