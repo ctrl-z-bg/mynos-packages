@@ -259,13 +259,13 @@
   },
   {
    "name": "msx",
-   "version": "2.15",
+   "version": "2.16",
    "description": "An MSX1 or an MSX2, in a window and as a service (emu/1: msx<pid>, msx2<pid>): cartridges (MegaROMs too), the TMS9918A or the V9938, the PSG and the Konami SCC, on the MSX2 a memory mapper and the clock; pokes from a .pok beside the game (F2); C-BIOS with it, a real BIOS if you have one; its picture crisp, as on a television (scanlines) or an LCD (the Video menu); a game with it (msx westen); type msx or msx2 [cartridge.rom]",
    "license": "MIT; C-BIOS: BSD; the game: Apache-2.0",
-   "archive": "packages/msx-2.15-6e73c6508e6f.tar",
-   "size": 1331200,
-   "blake2b-256": "6e73c6508e6ff1cbff0bac405f09fa624c8fa1b8d053f7d87a15d1b5818f9f79",
-   "mynos": "2.0.1+2223-pub-f0718fba",
+   "archive": "packages/msx-2.16-a454cce345d2.tar",
+   "size": 1372160,
+   "blake2b-256": "a454cce345d220de61cf3536e3d974168c51eaa459ba140d12d596a0e6b36408",
+   "mynos": "2.0.1+2643-next-ce50006f",
    "category": "emulators",
    "depends": [],
    "programs": [
@@ -858,11 +858,11 @@
   },
   {
    "name": "msx",
-   "version": "2.15",
+   "version": "2.16",
    "description": "An MSX1 or an MSX2, in a window and as a service (emu/1: msx<pid>, msx2<pid>): cartridges (MegaROMs too), the TMS9918A or the V9938, the PSG and the Konami SCC, on the MSX2 a memory mapper and the clock; pokes from a .pok beside the game (F2); C-BIOS with it, a real BIOS if you have one; its picture crisp, as on a television (scanlines) or an LCD (the Video menu); a game with it (msx westen); type msx or msx2 [cartridge.rom]",
    "license": "MIT; C-BIOS: BSD; the game: Apache-2.0",
    "kind": "native",
-   "mynos": "2.0.1+2223-pub-f0718fba",
+   "mynos": "2.0.1+2643-next-ce50006f",
    "category": "emulators",
    "generation": "2.1",
    "min_mynos": "2.1",
@@ -873,27 +873,27 @@
    ],
    "archives": {
     "aarch64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/msx-2.15-aarch64-45896b1bf71b.tar.gz",
-     "size": 2200730,
-     "installed": 5731,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/msx-2.16-aarch64-f656fc51a889.tar.gz",
+     "size": 2245665,
+     "installed": 5846,
      "links": 0,
-     "blake2b-256": "45896b1bf71bc03f2e9e853921ecd3fb81067d10128f802c5f51c4d0037d741c",
+     "blake2b-256": "f656fc51a8895007c053289d5958250d8fd1ba4f2ec1f78066d5ff55c41dac76",
      "compression": "gzip"
     },
     "x86_64": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/msx-2.15-x86_64-fd1ead0b5d05.tar.gz",
-     "size": 2100742,
-     "installed": 5457,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/msx-2.16-x86_64-5fee625d408a.tar.gz",
+     "size": 2145673,
+     "installed": 5575,
      "links": 0,
-     "blake2b-256": "fd1ead0b5d0505b35592345de5b2cd55a029c349b95f2118f7f1004f2d459fe6",
+     "blake2b-256": "5fee625d408a41977b81e2cbfe9efcae8c495f8ec6cebd27c7c4e41ba2435d2c",
      "compression": "gzip"
     },
     "i386": {
-     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/msx-2.15-i386-bda1e9d3e05b.tar.gz",
-     "size": 2052195,
-     "installed": 5015,
+     "url": "https://github.com/ctrl-z-bg/mynos-packages/releases/download/native-2.1/msx-2.16-i386-699e4f4cdcef.tar.gz",
+     "size": 2093163,
+     "installed": 5124,
      "links": 0,
-     "blake2b-256": "bda1e9d3e05b015fd940f30971e4d5907331a2fd7f6afdde1e96aa4c5523277e",
+     "blake2b-256": "699e4f4cdcefcff488d8310e0b070863b734ada630e7a25b6d45a4d1ad8bb3c9",
      "compression": "gzip"
     }
    }
